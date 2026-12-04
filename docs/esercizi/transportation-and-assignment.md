@@ -57,7 +57,7 @@ title: "Esercizi · Trasporto e assegnamento"
 
     Usiamo le regole (F1)–(F5) del riquadro all'inizio di questi esercizi.
 
-    1. L'offerta totale è $30+40+20=90$ e la domanda totale è $15+25+40=80$: l'istanza non è bilanciata, con un eccesso di $10$ unità. Aggiungiamo la destinazione fittizia $7$ con domanda $d_{7}=10$ e costi $c_{17}=c_{27}=c_{37}=0$:
+    1. L'offerta totale è $30+40+20=90$ e la domanda totale è $15+25+40=80$: l'istanza non è bilanciata, con un eccesso di $10$ unità. Aggiungiamo la destinazione fittizia $7$ con domanda $d_{7}=10$ e costi $c_{1,7}=c_{2,7}=c_{3,7}=0$:
 
         $$
         \begin{array}{c|cccc|c}
@@ -389,7 +389,7 @@ title: "Esercizi · Trasporto e assegnamento"
 
         con costo $4 \cdot 15+6 \cdot 5+8 \cdot 10+7 \cdot 15+3 \cdot 20+2 \cdot 5=345$.
 
-    2. Da $\pi_7=0$ lungo le celle di base: $\pi_{1}=7,\ \pi_{2}=6,\ \pi_{3}=2,\ \pi_{4}=3,\ \pi_{5}=1,\ \pi_{6}=-1,\ \pi_{7}=0$. I costi ridotti delle celle fuori base sono nella prima tabella della risposta successiva; $\bar{c}_{25}=-3$ e $\bar{c}_{24}=-1$ sono negativi, quindi la soluzione non è ottima.
+    2. Da $\pi_7=0$ lungo le celle di base: $\pi_{1}=7,\ \pi_{2}=6,\ \pi_{3}=2,\ \pi_{4}=3,\ \pi_{5}=1,\ \pi_{6}=-1,\ \pi_{7}=0$. I costi ridotti delle celle fuori base sono nella prima tabella della risposta successiva; $\bar{c}_{2,5}=-3$ e $\bar{c}_{2,4}=-1$ sono negativi, quindi la soluzione non è ottima.
 
     3. Le tabelle contengono le quantità delle celle di base (blu, in grassetto) e i costi ridotti delle altre celle; i potenziali sono sui margini. <br><strong>Iterazione 1</strong><br> Potenziali: $\pi_{1}=7,\ \pi_{2}=6,\ \pi_{3}=2,\ \pi_{4}=3,\ \pi_{5}=1,\ \pi_{6}=-1,\ \pi_{7}=0$.
 
@@ -436,11 +436,11 @@ title: "Esercizi · Trasporto e assegnamento"
         </tr>
         </table></div>
 
-        - I costi ridotti negativi sono $\bar{c}_{25}=-3$, $\bar{c}_{24}=-1$; la cella $(2,5)$ entra in base.
+        - I costi ridotti negativi sono $\bar{c}_{2,5}=-3$, $\bar{c}_{2,4}=-1$; la cella $(2,5)$ entra in base.
 
         - Il ciclo è $\,(2,5)^{+},\ (2,6)^{-},\ (1,6)^{+},\ (1,5)^{-}$.
 
-        - Le celle con segno $-$ hanno $\bar{x}_{26}=15$ e $\bar{x}_{15}=5$: $\theta=5$, e la cella $(1,5)$ esce dalla base.
+        - Le celle con segno $-$ hanno $\bar{x}_{2,6}=15$ e $\bar{x}_{1,5}=5$: $\theta=5$, e la cella $(1,5)$ esce dalla base.
 
         - Il costo passa da $345$ a $345+5\cdot(-3)=330$.
 
@@ -489,11 +489,11 @@ title: "Esercizi · Trasporto e assegnamento"
         </tr>
         </table></div>
 
-        - L'unico costo ridotto negativo è $\bar{c}_{24}=-1$: la cella $(2,4)$ entra in base.
+        - L'unico costo ridotto negativo è $\bar{c}_{2,4}=-1$: la cella $(2,4)$ entra in base.
 
         - Il ciclo è $\,(2,4)^{+},\ (2,6)^{-},\ (1,6)^{+},\ (1,4)^{-}$.
 
-        - Le celle con segno $-$ hanno $\bar{x}_{26}=10$ e $\bar{x}_{14}=15$: $\theta=10$, e la cella $(2,6)$ esce dalla base.
+        - Le celle con segno $-$ hanno $\bar{x}_{2,6}=10$ e $\bar{x}_{1,4}=15$: $\theta=10$, e la cella $(2,6)$ esce dalla base.
 
         - Il costo passa da $330$ a $330+10\cdot(-1)=320$.
 
@@ -554,7 +554,7 @@ title: "Esercizi · Trasporto e assegnamento"
 
     !!! chiave ""
 
-        Dall'angolo nord-ovest (costo $345$) il metodo dei potenziali fa $2$ pivot e raggiunge l'unico ottimo $\tilde{x}_{14}=5$, $\tilde{x}_{16}=25$, $\tilde{x}_{24}=10$, $\tilde{x}_{25}=5$, $\tilde{x}_{36}=20$, $\tilde{x}_{37}=5$, con costo $320$.
+        Dall'angolo nord-ovest (costo $345$) il metodo dei potenziali fa $2$ pivot e raggiunge l'unico ottimo $\tilde{x}_{1,4}=5$, $\tilde{x}_{1,6}=25$, $\tilde{x}_{2,4}=10$, $\tilde{x}_{2,5}=5$, $\tilde{x}_{3,6}=20$, $\tilde{x}_{3,7}=5$, con costo $320$.
 
 <a id="esercizio-7-3"></a>
 
@@ -710,11 +710,11 @@ title: "Esercizi · Trasporto e assegnamento"
         </tr>
         </table></div>
 
-        - I costi ridotti negativi sono $\bar{c}_{34}=-8$, $\bar{c}_{35}=-3$, $\bar{c}_{24}=-2$; la cella $(3,4)$ entra in base.
+        - I costi ridotti negativi sono $\bar{c}_{3,4}=-8$, $\bar{c}_{3,5}=-3$, $\bar{c}_{2,4}=-2$; la cella $(3,4)$ entra in base.
 
         - Il ciclo è $\,(3,4)^{+},\ (3,6)^{-},\ (2,6)^{+},\ (2,5)^{-},\ (1,5)^{+},\ (1,4)^{-}$.
 
-        - Le celle con segno $-$ hanno $\bar{x}_{36}=25$, $\bar{x}_{25}=0$ e $\bar{x}_{14}=10$: $\theta=0$, e la cella $(2,5)$ esce dalla base.
+        - Le celle con segno $-$ hanno $\bar{x}_{3,6}=25$, $\bar{x}_{2,5}=0$ e $\bar{x}_{1,4}=10$: $\theta=0$, e la cella $(2,5)$ esce dalla base.
 
         - Il pivot è degenere: la soluzione e il suo costo $z=310$ non cambiano, cambia solo la base.
 
@@ -758,11 +758,11 @@ title: "Esercizi · Trasporto e assegnamento"
         </tr>
         </table></div>
 
-        - L'unico costo ridotto negativo è $\bar{c}_{16}=-2$: la cella $(1,6)$ entra in base.
+        - L'unico costo ridotto negativo è $\bar{c}_{1,6}=-2$: la cella $(1,6)$ entra in base.
 
         - Il ciclo è $\,(1,6)^{+},\ (1,4)^{-},\ (3,4)^{+},\ (3,6)^{-}$.
 
-        - Le celle con segno $-$ hanno $\bar{x}_{14}=10$ e $\bar{x}_{36}=25$: $\theta=10$, e la cella $(1,4)$ esce dalla base.
+        - Le celle con segno $-$ hanno $\bar{x}_{1,4}=10$ e $\bar{x}_{3,6}=25$: $\theta=10$, e la cella $(1,4)$ esce dalla base.
 
         - Il costo passa da $310$ a $310+10\cdot(-2)=290$.
 
@@ -808,7 +808,7 @@ title: "Esercizi · Trasporto e assegnamento"
 
         - Tutti i costi ridotti sono non negativi: la soluzione ammissibile di base è ottima, con costo $z=290$.
 
-    3. Il primo pivot ha $\theta=0$: la cella $(3,4)$ entra con valore $0$ ed esce $(2,5)$; la soluzione e il suo costo non cambiano, ma i nuovi potenziali mostrano un costo ridotto negativo. La soluzione ottima è $\tilde{x}_{15}=10$, $\tilde{x}_{16}=10$, $\tilde{x}_{26}=10$, $\tilde{x}_{34}=10$, $\tilde{x}_{36}=15$, con costo $290$, ed è unica, perché ogni cella fuori base ha $\bar{c}_{ij}>0$.
+    3. Il primo pivot ha $\theta=0$: la cella $(3,4)$ entra con valore $0$ ed esce $(2,5)$; la soluzione e il suo costo non cambiano, ma i nuovi potenziali mostrano un costo ridotto negativo. La soluzione ottima è $\tilde{x}_{1,5}=10$, $\tilde{x}_{1,6}=10$, $\tilde{x}_{2,6}=10$, $\tilde{x}_{3,4}=10$, $\tilde{x}_{3,6}=15$, con costo $290$, ed è unica, perché ogni cella fuori base ha $\bar{c}_{ij}>0$.
 
     !!! chiave ""
 
@@ -1131,9 +1131,9 @@ title: "Esercizi · Trasporto e assegnamento"
 
     1. Ogni insieme ha $m+n-1=5$ celle, quindi è una base esattamente quando non contiene cicli (F2).
 
-        - $T_1$ non ha cicli: è un albero ricoprente. Foglia per foglia, la foglia $1$ dà $x_{14}=30$, la foglia $4$ dà $x_{24}=5$, la foglia $2$ dà $x_{26}=15$, la foglia $5$ dà $x_{35}=10$, la foglia $3$ dà $x_{36}=5$: la soluzione di base è ammissibile.
+        - $T_1$ non ha cicli: è un albero ricoprente. Foglia per foglia, la foglia $1$ dà $x_{1,4}=30$, la foglia $4$ dà $x_{2,4}=5$, la foglia $2$ dà $x_{2,6}=15$, la foglia $5$ dà $x_{3,5}=10$, la foglia $3$ dà $x_{3,6}=5$: la soluzione di base è ammissibile.
 
-        - $T_2$ non ha cicli: è un albero ricoprente. Foglia per foglia, la foglia $1$ dà $x_{16}=30$, la foglia $4$ dà $x_{24}=35$, la foglia $2$ dà $x_{26}=-15$, la foglia $5$ dà $x_{35}=10$, la foglia $3$ dà $x_{36}=5$: il valore $-15$ è negativo, e la soluzione di base non è ammissibile.
+        - $T_2$ non ha cicli: è un albero ricoprente. Foglia per foglia, la foglia $1$ dà $x_{1,6}=30$, la foglia $4$ dà $x_{2,4}=35$, la foglia $2$ dà $x_{2,6}=-15$, la foglia $5$ dà $x_{3,5}=10$, la foglia $3$ dà $x_{3,6}=5$: il valore $-15$ è negativo, e la soluzione di base non è ammissibile.
 
         - $T_3$ contiene le celle $(2,5)$, $(3,5)$, $(3,6)$, $(2,6)$, che formano il ciclo $2,5,3,6,2$ alternando righe e colonne: le loro colonne sono linearmente dipendenti, e $T_3$ non è una base.
 
@@ -1264,11 +1264,11 @@ title: "Esercizi · Trasporto e assegnamento"
         </tr>
         </table></div>
 
-        - L'unico costo ridotto negativo è $\bar{c}_{36}=-7$: la cella $(3,6)$ entra in base.
+        - L'unico costo ridotto negativo è $\bar{c}_{3,6}=-7$: la cella $(3,6)$ entra in base.
 
         - Il ciclo è $\,(3,6)^{+},\ (3,4)^{-},\ (1,4)^{+},\ (1,6)^{-}$.
 
-        - Le celle con segno $-$ hanno $\bar{x}_{34}=5$ e $\bar{x}_{16}=20$: $\theta=5$, e la cella $(3,4)$ esce dalla base.
+        - Le celle con segno $-$ hanno $\bar{x}_{3,4}=5$ e $\bar{x}_{1,6}=20$: $\theta=5$, e la cella $(3,4)$ esce dalla base.
 
         - Il costo passa da $175$ a $175+5\cdot(-7)=140$.
 

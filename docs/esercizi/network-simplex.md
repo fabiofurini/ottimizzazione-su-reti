@@ -120,25 +120,25 @@ title: "Esercizi · Il simplesso su reti"
         <tr>
         <td><span class="arithmatex">\(2\)</span></td>
         <td><span class="arithmatex">\((2,4)\)</span></td>
-        <td><span class="arithmatex">\(x_{24}=\hat{b}_{2}=2\)</span></td>
+        <td><span class="arithmatex">\(x_{2,4}=\hat{b}_{2}=2\)</span></td>
         <td><span class="arithmatex">\(\hat{b}_{4}=-8+2=-6\)</span></td>
         </tr>
         <tr>
         <td><span class="arithmatex">\(3\)</span></td>
         <td><span class="arithmatex">\((1,3)\)</span></td>
-        <td><span class="arithmatex">\(x_{13}=-\hat{b}_{3}=2\)</span></td>
+        <td><span class="arithmatex">\(x_{1,3}=-\hat{b}_{3}=2\)</span></td>
         <td><span class="arithmatex">\(\hat{b}_{1}=7-2=5\)</span></td>
         </tr>
         <tr>
         <td><span class="arithmatex">\(1\)</span></td>
         <td><span class="arithmatex">\((1,4)\)</span></td>
-        <td><span class="arithmatex">\(x_{14}=\hat{b}_{1}=5\)</span></td>
+        <td><span class="arithmatex">\(x_{1,4}=\hat{b}_{1}=5\)</span></td>
         <td><span class="arithmatex">\(\hat{b}_{4}=-6+5=-1\)</span></td>
         </tr>
         <tr>
         <td><span class="arithmatex">\(4\)</span></td>
         <td><span class="arithmatex">\((5,4)\)</span></td>
-        <td><span class="arithmatex">\(x_{54}=-\hat{b}_{4}=1\)</span></td>
+        <td><span class="arithmatex">\(x_{5,4}=-\hat{b}_{4}=1\)</span></td>
         <td><span class="arithmatex">\(\hat{b}_{5}=1-1=0\)</span></td>
         </tr>
         </table></div>
@@ -181,7 +181,7 @@ title: "Esercizi · Il simplesso su reti"
         </tr>
         </table></div>
 
-    3. Ogni arco dell'albero ha $0 \le x_{ij} \le u_{ij}$, quindi la struttura ad albero è ammissibile. L'arco $(2,4)$ dell'albero ha $x_{24}=2$, a un limite: la struttura ad albero è degenere. Il suo costo è
+    3. Ogni arco dell'albero ha $0 \le x_{ij} \le u_{ij}$, quindi la struttura ad albero è ammissibile. L'arco $(2,4)$ dell'albero ha $x_{2,4}=2$, a un limite: la struttura ad albero è degenere. Il suo costo è
 
         $$
         1 \cdot 2+7 \cdot 5+1 \cdot 2+6 \cdot 5+7 \cdot 4+1 \cdot 1=98 .
@@ -280,7 +280,7 @@ title: "Esercizi · Il simplesso su reti"
 
     2. Calcolare i costi ridotti degli archi fuori base. La soluzione ad albero è ottima? È l'unico ottimo?
 
-    3. Scrivere il ciclo fondamentale di $(4,3)$, percorso nella sua direzione, e verificare che il suo costo è uguale a $\bar{c}_{43}$.
+    3. Scrivere il ciclo fondamentale di $(4,3)$, percorso nella sua direzione, e verificare che il suo costo è uguale a $\bar{c}_{4,3}$.
 
     4. Dare una soluzione ottima $(\vet{\pi},\vet{\alpha})$ del modello duale del [Capitolo 4 «Modelli di flusso su reti»](../flussi/network-flow-models/index.md), con $\alpha_{ij}=\max\{0,-\bar{c}_{ij}\}$, e verificare che il valore duale è uguale al costo del flusso.
 
@@ -292,8 +292,8 @@ title: "Esercizi · Il simplesso su reti"
 
         $$
         \begin{gathered}
-        \pi_{1}=\pi_{5}-c_{51}=-6, \qquad \pi_{2}=\pi_{5}-c_{52}=-4, \qquad \pi_{3}=\pi_{1}-c_{13}=-12\\
-        \pi_{4}=\pi_{2}+c_{42}=0 .
+        \pi_{1}=\pi_{5}-c_{5,1}=-6, \qquad \pi_{2}=\pi_{5}-c_{5,2}=-4, \qquad \pi_{3}=\pi_{1}-c_{1,3}=-12\\
+        \pi_{4}=\pi_{2}+c_{4,2}=0 .
         \end{gathered}
         $$
 
@@ -348,17 +348,17 @@ title: "Esercizi · Il simplesso su reti"
         </tr>
         </table></div>
 
-        Gli archi di $L$ hanno $\bar{c}_{21}=5, \bar{c}_{54}=7$, tutti positivi, e gli archi di $U$ hanno $\bar{c}_{23}=-2, \bar{c}_{43}=-8$, tutti negativi. Per (N3) la soluzione ad albero è ottima, con costo $80$, ed è l'unico ottimo perché le disuguaglianze sono strette (Gurobi conferma il valore).
+        Gli archi di $L$ hanno $\bar{c}_{2,1}=5, \bar{c}_{5,4}=7$, tutti positivi, e gli archi di $U$ hanno $\bar{c}_{2,3}=-2, \bar{c}_{4,3}=-8$, tutti negativi. Per (N3) la soluzione ad albero è ottima, con costo $80$, ed è l'unico ottimo perché le disuguaglianze sono strette (Gurobi conferma il valore).
 
         ![Figura 4](../img/es-network-simplex/fig04.svg){ .fig loading=lazy  }
 
     3. Il ciclo è $4,3,1,5,2,4$: $(4,3)$ in avanti, $(1,3)$ all'indietro, $(5,1)$ all'indietro, $(5,2)$ in avanti, $(4,2)$ all'indietro. Il suo costo è
 
         $$
-        c_{43}-c_{13}-c_{51}+c_{52}-c_{42}=4-6-6+4-4=-8=\bar{c}_{43} .
+        c_{4,3}-c_{1,3}-c_{5,1}+c_{5,2}-c_{4,2}=4-6-6+4-4=-8=\bar{c}_{4,3} .
         $$
 
-    4. Con $\alpha_{ij}=\max\{0,-\bar{c}_{ij}\}$ valgono i vincoli duali $\pi_i-\pi_j-\alpha_{ij} \le c_{ij}$, e $\alpha_{ij}>0$ solo sugli archi di $U$: $\alpha_{23}=2$, $\alpha_{43}=8$. Il valore duale è
+    4. Con $\alpha_{ij}=\max\{0,-\bar{c}_{ij}\}$ valgono i vincoli duali $\pi_i-\pi_j-\alpha_{ij} \le c_{ij}$, e $\alpha_{ij}>0$ solo sugli archi di $U$: $\alpha_{2,3}=2$, $\alpha_{4,3}=8$. Il valore duale è
 
         $$
         \sum_{i \in N} b_i\pi_i-\sum_{(i,j) \in A} u_{ij}\alpha_{ij}=102-22=80,
@@ -511,7 +511,7 @@ title: "Esercizi · Il simplesso su reti"
         </tr>
         </table></div>
 
-        - Gli archi ammissibili per l'ingresso sono $(2,4)$ e $(6,2)$; l'arco entrante è $e=(6,2)$, con $\bar{c}_{62}=-4$, in $L$: $C$ lo segue.
+        - Gli archi ammissibili per l'ingresso sono $(2,4)$ e $(6,2)$; l'arco entrante è $e=(6,2)$, con $\bar{c}_{6,2}=-4$, in $L$: $C$ lo segue.
 
         - I cammini nell'albero fino alla radice sono $6$ e $2,1,6$: l'apice è $w=6$, e $C$ è $6,2,1,6$.
 
@@ -538,7 +538,7 @@ title: "Esercizi · Il simplesso su reti"
 
         - $\theta=4$: l'unico arco bloccante è $(1,2)$; esce dall'albero e va in $L$. Il costo diventa $83-4 \cdot 4=67$.
 
-        - Togliendo $(1,2)$ si stacca $S=\{2,3,4,5\}$, che contiene $l=2$: questi potenziali cambiano di $-\bar{c}_{62}=4$.
+        - Togliendo $(1,2)$ si stacca $S=\{2,3,4,5\}$, che contiene $l=2$: questi potenziali cambiano di $-\bar{c}_{6,2}=4$.
 
         <strong>Iterazione 2</strong><br> I potenziali sono $\vet{\pi}=(-5,-2,-6,-10,-12,0)$ e il costo è $67$.
 
@@ -593,7 +593,7 @@ title: "Esercizi · Il simplesso su reti"
         </tr>
         </table></div>
 
-        - L'unico arco ammissibile per l'ingresso è $e=(2,4)$, con $\bar{c}_{24}=-1$, in $L$: $C$ lo segue.
+        - L'unico arco ammissibile per l'ingresso è $e=(2,4)$, con $\bar{c}_{2,4}=-1$, in $L$: $C$ lo segue.
 
         - I cammini nell'albero fino alla radice sono $2,6$ e $4,3,2,6$: l'apice è $w=2$, e $C$ è $2,4,3,2$.
 
@@ -620,7 +620,7 @@ title: "Esercizi · Il simplesso su reti"
 
         - $\theta=2$: l'unico arco bloccante è $(3,4)$; esce dall'albero e va in $L$. Il costo diventa $67-2 \cdot 1=65$.
 
-        - Togliendo $(3,4)$ si stacca $S=\{4\}$, che contiene $l=4$: questi potenziali cambiano di $-\bar{c}_{24}=1$.
+        - Togliendo $(3,4)$ si stacca $S=\{4\}$, che contiene $l=4$: questi potenziali cambiano di $-\bar{c}_{2,4}=1$.
 
         <strong>Iterazione 3</strong><br> I potenziali sono $\vet{\pi}=(-5,-2,-6,-9,-12,0)$ e il costo è $65$.
 
@@ -820,7 +820,7 @@ title: "Esercizi · Il simplesso su reti"
         </tr>
         </table></div>
 
-        Il suo costo è $121$. Gli archi dell'albero a un limite sono: $(1,4)$, con $x_{14}=0$, che punta verso la radice; $(1,2)$, con $x_{12}=5=u_{12}$, che punta in senso opposto alla radice. Per (N5) la struttura ad albero è fortemente ammissibile.
+        Il suo costo è $121$. Gli archi dell'albero a un limite sono: $(1,4)$, con $x_{1,4}=0$, che punta verso la radice; $(1,2)$, con $x_{1,2}=5=u_{1,2}$, che punta in senso opposto alla radice. Per (N5) la struttura ad albero è fortemente ammissibile.
 
     2. <strong>Iterazione 1</strong><br> I potenziali sono $\vet{\pi}=(9,3,16,7,0)$ e il costo è $121$.
 
@@ -871,7 +871,7 @@ title: "Esercizi · Il simplesso su reti"
         </tr>
         </table></div>
 
-        - L'unico arco ammissibile per l'ingresso è $e=(5,3)$, con $\bar{c}_{53}=22$, in $U$: $C$ è percorso contro di esso.
+        - L'unico arco ammissibile per l'ingresso è $e=(5,3)$, con $\bar{c}_{5,3}=22$, in $U$: $C$ è percorso contro di esso.
 
         - I cammini nell'albero fino alla radice sono $5$ e $3,1,4,5$: l'apice è $w=5$, e $C$ è $5,4,1,3,5$.
 
@@ -901,7 +901,7 @@ title: "Esercizi · Il simplesso su reti"
 
         - $\theta=0$: l'unico arco bloccante è $(1,4)$; esce dall'albero e va in $L$. Il pivot è degenere, e il costo resta $121$.
 
-        - Togliendo $(1,4)$ si stacca $S=\{1,2,3\}$, che contiene $l=3$: questi potenziali cambiano di $-\bar{c}_{53}=-22$.
+        - Togliendo $(1,4)$ si stacca $S=\{1,2,3\}$, che contiene $l=3$: questi potenziali cambiano di $-\bar{c}_{5,3}=-22$.
 
         <strong>Iterazione 2</strong><br> I potenziali sono $\vet{\pi}=(-13,-19,-6,7,0)$ e il costo è $121$.
 
@@ -952,7 +952,7 @@ title: "Esercizi · Il simplesso su reti"
         </tr>
         </table></div>
 
-        - Gli archi ammissibili per l'ingresso sono $(1,5)$ e $(3,4)$; l'arco entrante è $e=(1,5)$, con $\bar{c}_{15}=19$, in $U$: $C$ è percorso contro di esso.
+        - Gli archi ammissibili per l'ingresso sono $(1,5)$ e $(3,4)$; l'arco entrante è $e=(1,5)$, con $\bar{c}_{1,5}=19$, in $U$: $C$ è percorso contro di esso.
 
         - I cammini nell'albero fino alla radice sono $1,3,5$ e $5$: l'apice è $w=5$, e $C$ è $5,1,3,5$.
 
@@ -979,7 +979,7 @@ title: "Esercizi · Il simplesso su reti"
 
         - $\theta=2$: l'unico arco bloccante è $(5,3)$; esce dall'albero e va in $L$. Il costo diventa $121-2 \cdot 19=83$.
 
-        - Togliendo $(5,3)$ si stacca $S=\{1,2,3\}$, che contiene $k=1$: questi potenziali cambiano di $\bar{c}_{15}=19$.
+        - Togliendo $(5,3)$ si stacca $S=\{1,2,3\}$, che contiene $k=1$: questi potenziali cambiano di $\bar{c}_{1,5}=19$.
 
         <strong>Iterazione 3</strong><br> I potenziali sono $\vet{\pi}=(6,0,13,7,0)$ e il costo è $83$.
 
@@ -1194,7 +1194,7 @@ title: "Esercizi · Il simplesso su reti"
         </tr>
         </table></div>
 
-        Gli archi dell'albero a un limite sono: $(6,1)$, con $x_{61}=5=u_{61}$, che punta in senso opposto alla radice; $(2,3)$, con $x_{23}=0$, che punta verso la radice; $(1,3)$, con $x_{13}=3=u_{13}$, che punta in senso opposto alla radice. Per (N5) la struttura ad albero è fortemente ammissibile.
+        Gli archi dell'albero a un limite sono: $(6,1)$, con $x_{6,1}=5=u_{6,1}$, che punta in senso opposto alla radice; $(2,3)$, con $x_{2,3}=0$, che punta verso la radice; $(1,3)$, con $x_{1,3}=3=u_{1,3}$, che punta in senso opposto alla radice. Per (N5) la struttura ad albero è fortemente ammissibile.
 
     2. I potenziali sono $\vet{\pi}=(-7,-8,-9,-1,-15,0)$ e il costo è $125$.
 
@@ -1249,7 +1249,7 @@ title: "Esercizi · Il simplesso su reti"
         </tr>
         </table></div>
 
-        Gli archi ammissibili per l'ingresso sono $(5,3)$, $(5,4)$ e $(6,2)$; l'arco entrante è $e=(5,4)$, con $\bar{c}_{54}=22$.
+        Gli archi ammissibili per l'ingresso sono $(5,3)$, $(5,4)$ e $(6,2)$; l'arco entrante è $e=(5,4)$, con $\bar{c}_{5,4}=22$.
 
     3. I cammini nell'albero fino alla radice sono $5,1,6$ e $4,2,3,1,6$: l'apice è $w=1$, e $C$ è $1,3,2,4,5,1$.
 
@@ -1280,7 +1280,7 @@ title: "Esercizi · Il simplesso su reti"
         </tr>
         </table></div>
 
-        Quindi $\theta=0$, e gli archi bloccanti sono $(1,3)$ e $(2,3)$, in questo ordine a partire dall'apice: l'arco uscente è $(2,3)$, e va in $L$. Il flusso non cambia, e il nuovo albero è $T'=\{(1,3),(1,5),(4,2),(5,4),(6,1)\}$. Gli archi dell'albero a un limite sono: $(6,1)$, con $x_{61}=5=u_{61}$, che punta in senso opposto alla radice; $(1,3)$, con $x_{13}=3=u_{13}$, che punta in senso opposto alla radice; $(5,4)$, con $x_{54}=3=u_{54}$, che punta in senso opposto alla radice. Per (N5) la struttura ad albero è fortemente ammissibile.
+        Quindi $\theta=0$, e gli archi bloccanti sono $(1,3)$ e $(2,3)$, in questo ordine a partire dall'apice: l'arco uscente è $(2,3)$, e va in $L$. Il flusso non cambia, e il nuovo albero è $T'=\{(1,3),(1,5),(4,2),(5,4),(6,1)\}$. Gli archi dell'albero a un limite sono: $(6,1)$, con $x_{6,1}=5=u_{6,1}$, che punta in senso opposto alla radice; $(1,3)$, con $x_{1,3}=3=u_{1,3}$, che punta in senso opposto alla radice; $(5,4)$, con $x_{5,4}=3=u_{5,4}$, che punta in senso opposto alla radice. Per (N5) la struttura ad albero è fortemente ammissibile.
 
     4. Con $(1,3)$ uscente, l'albero sarebbe $\{(1,5),(2,3),(4,2),(5,4),(6,1)\}$, e l'arco $(2,3)$ ha flusso nullo e punta in senso opposto alla radice: per (N5) questa struttura ad albero non è fortemente ammissibile.
 
@@ -1350,7 +1350,7 @@ title: "Esercizi · Il simplesso su reti"
 
     Usiamo le regole (N1)–(N6) del riquadro all'inizio di questi esercizi.
 
-    1. Il nodo artificiale è $6$, con $b_{6}=0$, e gli archi artificiali sono $(1,6)$, $(6,2)$, $(3,6)$, $(6,4)$ e $(6,5)$, con capacità $+\infty$ e costo $1$ (gli archi di $A$ costano $0$). L'albero iniziale è formato dagli archi artificiali, con flussi $x_{16}=4$, $x_{62}=4$, $x_{36}=3$, $x_{64}=1$, $x_{65}=2$, e $z_0=14$. La radice è $6$, e i potenziali sono $\vet{\pi}=(1,-1,1,-1,-1,0)$: $1$ per gli archi $(i,6)$, $-1$ per gli archi $(6,i)$.
+    1. Il nodo artificiale è $6$, con $b_{6}=0$, e gli archi artificiali sono $(1,6)$, $(6,2)$, $(3,6)$, $(6,4)$ e $(6,5)$, con capacità $+\infty$ e costo $1$ (gli archi di $A$ costano $0$). L'albero iniziale è formato dagli archi artificiali, con flussi $x_{1,6}=4$, $x_{6,2}=4$, $x_{3,6}=3$, $x_{6,4}=1$, $x_{6,5}=2$, e $z_0=14$. La radice è $6$, e i potenziali sono $\vet{\pi}=(1,-1,1,-1,-1,0)$: $1$ per gli archi $(i,6)$, $-1$ per gli archi $(6,i)$.
 
         ![Figura 11](../img/es-network-simplex/fig11.svg){ .fig loading=lazy  }
 
@@ -1417,7 +1417,7 @@ title: "Esercizi · Il simplesso su reti"
         </tr>
         </table></div>
 
-        - Gli archi ammissibili per l'ingresso sono $(1,4)$, $(1,5)$ e $(3,2)$; l'arco entrante è $e=(1,4)$, con $\bar{c}_{14}=-2$, in $L$: $C$ lo segue.
+        - Gli archi ammissibili per l'ingresso sono $(1,4)$, $(1,5)$ e $(3,2)$; l'arco entrante è $e=(1,4)$, con $\bar{c}_{1,4}=-2$, in $L$: $C$ lo segue.
 
         - I cammini nell'albero fino alla radice sono $1,6$ e $4,6$: l'apice è $w=6$, e $C$ è $6,1,4,6$.
 
@@ -1444,7 +1444,7 @@ title: "Esercizi · Il simplesso su reti"
 
         - $\theta=1$: l'unico arco bloccante è $(6,4)$; esce dall'albero e va in $L$. Il costo diventa $14-1 \cdot 2=12$.
 
-        - Togliendo $(6,4)$ si stacca $S=\{4\}$, che contiene $l=4$: questi potenziali cambiano di $-\bar{c}_{14}=2$.
+        - Togliendo $(6,4)$ si stacca $S=\{4\}$, che contiene $l=4$: questi potenziali cambiano di $-\bar{c}_{1,4}=2$.
 
         <strong>Iterazione 2</strong><br> I potenziali sono $\vet{\pi}=(1,-1,1,1,-1,0)$ e il costo $z_0$ è $12$.
 
@@ -1507,7 +1507,7 @@ title: "Esercizi · Il simplesso su reti"
         </tr>
         </table></div>
 
-        - Gli archi ammissibili per l'ingresso sono $(1,5)$ e $(3,2)$; l'arco entrante è $e=(1,5)$, con $\bar{c}_{15}=-2$, in $L$: $C$ lo segue.
+        - Gli archi ammissibili per l'ingresso sono $(1,5)$ e $(3,2)$; l'arco entrante è $e=(1,5)$, con $\bar{c}_{1,5}=-2$, in $L$: $C$ lo segue.
 
         - I cammini nell'albero fino alla radice sono $1,6$ e $5,6$: l'apice è $w=6$, e $C$ è $6,1,5,6$.
 
@@ -1534,7 +1534,7 @@ title: "Esercizi · Il simplesso su reti"
 
         - $\theta=2$: l'unico arco bloccante è $(6,5)$; esce dall'albero e va in $L$. Il costo diventa $12-2 \cdot 2=8$.
 
-        - Togliendo $(6,5)$ si stacca $S=\{5\}$, che contiene $l=5$: questi potenziali cambiano di $-\bar{c}_{15}=2$.
+        - Togliendo $(6,5)$ si stacca $S=\{5\}$, che contiene $l=5$: questi potenziali cambiano di $-\bar{c}_{1,5}=2$.
 
         <strong>Iterazione 3</strong><br> I potenziali sono $\vet{\pi}=(1,-1,1,1,1,0)$ e il costo $z_0$ è $8$.
 
@@ -1597,7 +1597,7 @@ title: "Esercizi · Il simplesso su reti"
         </tr>
         </table></div>
 
-        - Gli archi ammissibili per l'ingresso sono $(3,2)$ e $(5,2)$; l'arco entrante è $e=(3,2)$, con $\bar{c}_{32}=-2$, in $L$: $C$ lo segue.
+        - Gli archi ammissibili per l'ingresso sono $(3,2)$ e $(5,2)$; l'arco entrante è $e=(3,2)$, con $\bar{c}_{3,2}=-2$, in $L$: $C$ lo segue.
 
         - I cammini nell'albero fino alla radice sono $3,6$ e $2,6$: l'apice è $w=6$, e $C$ è $6,3,2,6$.
 
@@ -1624,7 +1624,7 @@ title: "Esercizi · Il simplesso su reti"
 
         - $\theta=3$: l'unico arco bloccante è $(3,6)$; esce dall'albero e va in $L$. Il costo diventa $8-3 \cdot 2=2$.
 
-        - Togliendo $(3,6)$ si stacca $S=\{3\}$, che contiene $k=3$: questi potenziali cambiano di $\bar{c}_{32}=-2$.
+        - Togliendo $(3,6)$ si stacca $S=\{3\}$, che contiene $k=3$: questi potenziali cambiano di $\bar{c}_{3,2}=-2$.
 
         <strong>Iterazione 4</strong><br> I potenziali sono $\vet{\pi}=(1,-1,-1,1,1,0)$ e il costo $z_0$ è $2$.
 
@@ -1687,7 +1687,7 @@ title: "Esercizi · Il simplesso su reti"
         </tr>
         </table></div>
 
-        - Gli archi ammissibili per l'ingresso sono $(4,3)$ e $(5,2)$; l'arco entrante è $e=(4,3)$, con $\bar{c}_{43}=-2$, in $L$: $C$ lo segue.
+        - Gli archi ammissibili per l'ingresso sono $(4,3)$ e $(5,2)$; l'arco entrante è $e=(4,3)$, con $\bar{c}_{4,3}=-2$, in $L$: $C$ lo segue.
 
         - I cammini nell'albero fino alla radice sono $4,1,6$ e $3,2,6$: l'apice è $w=6$, e $C$ è $6,1,4,3,2,6$.
 
@@ -1720,7 +1720,7 @@ title: "Esercizi · Il simplesso su reti"
 
         - $\theta=1$: gli archi bloccanti sono $(1,6)$ e $(6,2)$, e l'ultimo a partire dall'apice è $(6,2)$; esce dall'albero e va in $L$. Il costo diventa $2-1 \cdot 2=0$.
 
-        - Togliendo $(6,2)$ si stacca $S=\{2,3\}$, che contiene $l=3$: questi potenziali cambiano di $-\bar{c}_{43}=2$.
+        - Togliendo $(6,2)$ si stacca $S=\{2,3\}$, che contiene $l=3$: questi potenziali cambiano di $-\bar{c}_{4,3}=2$.
 
         <strong>Iterazione 5</strong><br> I potenziali sono $\vet{\pi}=(1,1,1,1,1,0)$ e il costo $z_0$ è $0$.
 
@@ -1850,7 +1850,7 @@ title: "Esercizi · Il simplesso su reti"
 
         Gli archi $(6,2)$, $(6,4)$ e $(6,5)$ violano (N3) ma sono fissati e non possono entrare.
 
-        - L'unico arco ammissibile per l'ingresso è $e=(5,2)$, con $\bar{c}_{52}=-4$, in $L$: $C$ lo segue.
+        - L'unico arco ammissibile per l'ingresso è $e=(5,2)$, con $\bar{c}_{5,2}=-4$, in $L$: $C$ lo segue.
 
         - I cammini nell'albero fino alla radice sono $5,1,6$ e $2,3,4,1,6$: l'apice è $w=1$, e $C$ è $1,5,2,3,4,1$.
 
@@ -1883,7 +1883,7 @@ title: "Esercizi · Il simplesso su reti"
 
         - $\theta=1$: gli archi bloccanti sono $(1,5)$ e $(4,3)$, e l'ultimo a partire dall'apice è $(4,3)$; esce dall'albero e va in $L$. Il costo diventa $61-1 \cdot 4=57$.
 
-        - Togliendo $(4,3)$ si stacca $S=\{2,3\}$, che contiene $l=2$: questi potenziali cambiano di $-\bar{c}_{52}=4$.
+        - Togliendo $(4,3)$ si stacca $S=\{2,3\}$, che contiene $l=2$: questi potenziali cambiano di $-\bar{c}_{5,2}=4$.
 
         <strong>Iterazione 2</strong><br> I potenziali sono $\vet{\pi}=(0,-15,-9,-8,-8,0)$ e il costo è $57$.
 

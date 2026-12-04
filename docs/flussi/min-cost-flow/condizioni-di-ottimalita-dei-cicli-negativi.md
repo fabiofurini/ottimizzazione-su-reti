@@ -62,7 +62,7 @@ title: "Condizioni di ottimalità dei cicli negativi"
 
         Per il <span style="color:#1971c2">[Teorema 6.7](#box-9-mc-th-negcycle)</span> $\bar{\vet{x}}$ non è ottimo. Aumentando di $1$ otteniamo $\tilde{\vet{x}}$, di costo $63-3=60$: il gap $3$ di $\bar{\vet{x}}$ calcolato con la soluzione duale nel Capitolo 4.
 
-    - Con $c_{54}=-12$ e $u_{35}=u_{54}=u_{43}=+\infty$, il ciclo orientato $3,5,4,3$ di $G$ costa $3-12+3=-6$ e ha capacità infinite. Per la <span style="color:#1971c2">[Proposizione 6.8](#box-10-mc-prop-unbounded)</span> il modello è illimitato, come conferma Gurobi: ogni unità mandata lungo il ciclo abbassa il costo di $6$.
+    - Con $c_{5,4}=-12$ e $u_{3,5}=u_{5,4}=u_{4,3}=+\infty$, il ciclo orientato $3,5,4,3$ di $G$ costa $3-12+3=-6$ e ha capacità infinite. Per la <span style="color:#1971c2">[Proposizione 6.8](#box-10-mc-prop-unbounded)</span> il modello è illimitato, come conferma Gurobi: ogni unità mandata lungo il ciclo abbassa il costo di $6$.
 
 !!! chiave ""
 

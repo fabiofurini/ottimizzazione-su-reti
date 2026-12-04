@@ -113,7 +113,7 @@ title: "Il modello di programmazione lineare"
 
     - la soluzione ottima del modello $\mathrm{PD}$ non è unica: $\mathit{ES}$ e $\mathit{LS}$ sono entrambe ottime, e differiscono, per esempio, sull'attività $4$, con $\mathit{ES}_4=16$ e $\mathit{LS}_4=20$;
 
-    - con $\vet{t}=\mathit{ES}$ i costi ridotti $\bar{c}_{ij}=\mathit{ES}_j-\mathit{EF}_i$ sono nulli su ogni arco, tranne $\bar{c}_{58}=9$, $\bar{c}_{9,10}=2$, $\bar{c}_{11,14}=1$ e $\bar{c}_{13,15}=4$. Gli archi $(3,4)$, $(4,7)$, $(7,8)$, $(8,13)$ sono stretti, ma gli archi stretti a partire dall'attività $13$ non arrivano a FINISH, quindi la catena $4,7,8,13$ non sta su un cammino critico.
+    - con $\vet{t}=\mathit{ES}$ i costi ridotti $\bar{c}_{ij}=\mathit{ES}_j-\mathit{EF}_i$ sono nulli su ogni arco, tranne $\bar{c}_{5,8}=9$, $\bar{c}_{9,10}=2$, $\bar{c}_{11,14}=1$ e $\bar{c}_{13,15}=4$. Gli archi $(3,4)$, $(4,7)$, $(7,8)$, $(8,13)$ sono stretti, ma gli archi stretti a partire dall'attività $13$ non arrivano a FINISH, quindi la catena $4,7,8,13$ non sta su un cammino critico.
 
 !!! chiave ""
 

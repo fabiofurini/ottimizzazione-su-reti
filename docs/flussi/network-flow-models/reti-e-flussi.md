@@ -98,11 +98,11 @@ title: "Reti e flussi"
     Il flusso $\bar{\vet{x}}$ con
 
     $$
-    \bar{x}_{12}=1,~ \bar{x}_{13}=4,~ \bar{x}_{24}=3,~ \bar{x}_{32}=0,~ \bar{x}_{35}=4,~ \bar{x}_{43}=0,~
-    \bar{x}_{46}=2,~ \bar{x}_{54}=2,~ \bar{x}_{56}=2
+    \bar{x}_{1,2}=1,~ \bar{x}_{1,3}=4,~ \bar{x}_{2,4}=3,~ \bar{x}_{3,2}=0,~ \bar{x}_{3,5}=4,~ \bar{x}_{4,3}=0,~
+    \bar{x}_{4,6}=2,~ \bar{x}_{5,4}=2,~ \bar{x}_{5,6}=2
     $$
 
-    è ammissibile. Per esempio, nel nodo $4$ il flusso uscente è $\bar{x}_{43}+\bar{x}_{46}=2$, il flusso entrante è $\bar{x}_{24}+\bar{x}_{54}=5$, e $2-5=-3=b_4$. Gli archi $(1,3)$, $(3,5)$ e $(5,6)$ sono saturi, e il costo di $\bar{\vet{x}}$ è $63$.
+    è ammissibile. Per esempio, nel nodo $4$ il flusso uscente è $\bar{x}_{4,3}+\bar{x}_{4,6}=2$, il flusso entrante è $\bar{x}_{2,4}+\bar{x}_{5,4}=5$, e $2-5=-3=b_4$. Gli archi $(1,3)$, $(3,5)$ e $(5,6)$ sono saturi, e il costo di $\bar{\vet{x}}$ è $63$.
 
 ## 4.1.1 Flusso attraverso un taglio
 

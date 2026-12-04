@@ -109,7 +109,7 @@ title: "Condizioni di ottimalità e potenziali"
 
     - Tutti i costi ridotti sono non negativi, e gli archi stretti sono gli archi dell'albero dei cammini minimi. Il cammino $1,3,2,4,6$ è stretto, quindi è minimo, con lunghezza $\pi_1-\pi_6=13$.
 
-    - L'albero della visita in ampiezza, $(1,2)$, $(1,3)$, $(2,4)$, $(3,5)$, $(4,6)$, dà le etichette $(0,7,2,10,10,15)$. Con i loro potenziali, $\bar{c}_{32}=3-(-2)+(-7)=-2<0$: i potenziali non sono ammissibili, ed entrare nel nodo $2$ attraverso $(3,2)$ accorcia il suo cammino di $2$.
+    - L'albero della visita in ampiezza, $(1,2)$, $(1,3)$, $(2,4)$, $(3,5)$, $(4,6)$, dà le etichette $(0,7,2,10,10,15)$. Con i loro potenziali, $\bar{c}_{3,2}=3-(-2)+(-7)=-2<0$: i potenziali non sono ammissibili, ed entrare nel nodo $2$ attraverso $(3,2)$ accorcia il suo cammino di $2$.
 
 !!! chiave ""
 

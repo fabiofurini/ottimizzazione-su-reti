@@ -311,7 +311,7 @@ title: "Esercizi · Cammini minimi"
 
         Il cammino minimo da $1$ a $6$ è $1,5,4,2,6$, di lunghezza $9$.
 
-    3. L'algoritmo di Dijkstra rende permanenti i nodi nell'ordine $1,5,3,2,4,6$ e restituisce $(0,\,4,\,7,\,7,\,4,\,10)$: le etichette dei nodi $2,6$ sono sbagliate. L'arco negativo $(4,2)$ termina in un nodo che è già permanente quando la sua coda viene scelta, quindi (S1) non lo usa mai, sebbene $\tilde{d}(4)+d_{42}=7-4=3<4$.
+    3. L'algoritmo di Dijkstra rende permanenti i nodi nell'ordine $1,5,3,2,4,6$ e restituisce $(0,\,4,\,7,\,7,\,4,\,10)$: le etichette dei nodi $2,6$ sono sbagliate. L'arco negativo $(4,2)$ termina in un nodo che è già permanente quando la sua coda viene scelta, quindi (S1) non lo usa mai, sebbene $\tilde{d}(4)+d_{4,2}=7-4=3<4$.
 
     !!! chiave ""
 
@@ -681,7 +681,7 @@ title: "Esercizi · Cammini minimi"
         </tr>
         </table></div>
 
-        L'arco $(5,4)$ ha $\bar{c}_{54}=3-(-4)+(-13)=-6<0$: i potenziali non sono ammissibili, ed entrare nel nodo $4$ attraverso $(5,4)$ dà un cammino di lunghezza $7<13=\bar{d}(4)$. Il cammino $1,3,4,6$ di $\bar{T}$ ha lunghezza $20$, maggiore della distanza $14$: non è minimo.
+        L'arco $(5,4)$ ha $\bar{c}_{5,4}=3-(-4)+(-13)=-6<0$: i potenziali non sono ammissibili, ed entrare nel nodo $4$ attraverso $(5,4)$ dà un cammino di lunghezza $7<13=\bar{d}(4)$. Il cammino $1,3,4,6$ di $\bar{T}$ ha lunghezza $20$, maggiore della distanza $14$: non è minimo.
 
     3. I costi ridotti di $\tilde{\vet{\pi}}$ sono tutti non negativi:
 

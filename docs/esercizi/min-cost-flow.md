@@ -1154,7 +1154,7 @@ title: "Esercizi · Flusso di costo minimo"
     2. Per il lemma sulla differenza di due flussi ammissibili, $\vet{y}$ è positivo sull'arco in avanti $(i,j)$, con $y_{ij}=\tilde{x}_{ij}-x^0_{ij}$, quando $\tilde{x}_{ij}>x^0_{ij}$, e sull'arco all'indietro $(j,i)$, con $y_{ji}=x^0_{ij}-\tilde{x}_{ij}$, quando $\tilde{x}_{ij}<x^0_{ij}$:
 
         $$
-        y_{12}=3,\qquad y_{24}=1,\qquad y_{25}=3,\qquad y_{32}=1,\qquad y_{41}=3,\qquad y_{43}=1,\qquad y_{54}=3.
+        y_{1,2}=3,\quad y_{2,4}=1,\quad y_{2,5}=3,\quad y_{3,2}=1,\quad y_{4,1}=3,\quad y_{4,3}=1,\quad y_{5,4}=3.
         $$
 
         Partendo dal primo arco con $y>0$ e lasciando ogni nodo lungo il suo arco con $y>0$ di testa più piccola:

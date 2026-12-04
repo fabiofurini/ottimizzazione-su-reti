@@ -77,7 +77,7 @@ title: "Un esempio senza capacità"
     </tr>
     </table></div>
 
-    - Gli archi ammissibili per l'ingresso sono $(1,2)$, $(3,2)$ e $(5,6)$; l'arco entrante è $e=(5,6)$, con $\bar{c}_{56}=-7$. È in $L$, quindi $C$ segue $(5,6)$.
+    - Gli archi ammissibili per l'ingresso sono $(1,2)$, $(3,2)$ e $(5,6)$; l'arco entrante è $e=(5,6)$, con $\bar{c}_{5,6}=-7$. È in $L$, quindi $C$ segue $(5,6)$.
 
     - I cammini nell'albero fino alla radice sono $5,4,6$ e $6$: l'apice è $w=6$, e $C$ è $6,4,5,6$.
 
@@ -104,7 +104,7 @@ title: "Un esempio senza capacità"
 
     - $\theta=4$, e $(4,6)$ esce dall'albero e va in $L$. Le $4$ unità per il nodo $6$ viaggiano ora su $(5,6)$ invece che lungo $5,4,6$, e il costo diventa $80-4 \cdot 7=52$.
 
-    - Togliendo $(4,6)$ si stacca $S=\{1,2,3,4,5\}$, che contiene $k=5$: questi potenziali cambiano di $\bar{c}_{56}=-7$.
+    - Togliendo $(4,6)$ si stacca $S=\{1,2,3,4,5\}$, che contiene $k=5$: questi potenziali cambiano di $\bar{c}_{5,6}=-7$.
 
     ![Figura 3](../../img/network-simplex/fig03.svg){ .fig loading=lazy  }
 
@@ -161,7 +161,7 @@ title: "Un esempio senza capacità"
     </tr>
     </table></div>
 
-    - Gli archi ammissibili per l'ingresso sono $(1,2)$ e $(3,2)$; l'arco entrante è $e=(1,2)$, con $\bar{c}_{12}=-3$, in $L$.
+    - Gli archi ammissibili per l'ingresso sono $(1,2)$ e $(3,2)$; l'arco entrante è $e=(1,2)$, con $\bar{c}_{1,2}=-3$, in $L$.
 
     - I cammini nell'albero fino alla radice sono $1,3,5,6$ e $2,4,5,6$: l'apice è $w=5$, e $C$ è $5,3,1,2,4,5$.
 
@@ -194,7 +194,7 @@ title: "Un esempio senza capacità"
 
     - $\theta=1$, e $(5,4)$ esce dall'albero e va in $L$. L'unità per il nodo $4$ che viaggiava lungo $1,3,5,4$, a costo $10$, viaggia ora lungo $1,2,4$, a costo $7$: il costo diventa $52-1 \cdot 3=49$.
 
-    - Togliendo $(5,4)$ si stacca $S=\{2,4\}$, che contiene $l=2$: questi potenziali cambiano di $-\bar{c}_{12}=3$.
+    - Togliendo $(5,4)$ si stacca $S=\{2,4\}$, che contiene $l=2$: questi potenziali cambiano di $-\bar{c}_{1,2}=3$.
 
     ![Figura 4](../../img/network-simplex/fig04.svg){ .fig loading=lazy  }
 
@@ -251,7 +251,7 @@ title: "Un esempio senza capacità"
     </tr>
     </table></div>
 
-    Tutti gli archi di $L$ hanno $\bar{c}_{ij}>0$: <code>STOP</code>. Per il <span style="color:#1971c2">[Teorema 8.10](potenziali-e-ottimalita.md#box-12-ns-th-optimality)</span> il flusso $x_{12}=1$, $x_{13}=4$, $x_{24}=3$, $x_{35}=4$, $x_{56}=4$ è l'unico flusso ottimo, con valore
+    Tutti gli archi di $L$ hanno $\bar{c}_{ij}>0$: <code>STOP</code>. Per il <span style="color:#1971c2">[Teorema 8.10](potenziali-e-ottimalita.md#box-12-ns-th-optimality)</span> il flusso $x_{1,2}=1$, $x_{1,3}=4$, $x_{2,4}=3$, $x_{3,5}=4$, $x_{5,6}=4$ è l'unico flusso ottimo, con valore
 
     $$
     2 \cdot 1+2 \cdot 4+5 \cdot 3+3 \cdot 4+3 \cdot 4=49 .
@@ -261,7 +261,7 @@ title: "Un esempio senza capacità"
 
 - Gurobi (gurobipy) conferma il valore ottimo $49$ e il flusso ottimo; l'enumerazione di tutte le strutture ad albero ammissibili dà lo stesso ottimo unico.
 
-- Il flusso ottimo invia $4$ unità su $(5,6)$, la cui capacità nel Capitolo 4 è $u_{56}=2$: con le capacità questo flusso non è ammissibile, e il valore ottimo sale da $49$ a $60$.
+- Il flusso ottimo invia $4$ unità su $(5,6)$, la cui capacità nel Capitolo 4 è $u_{5,6}=2$: con le capacità questo flusso non è ammissibile, e il valore ottimo sale da $49$ a $60$.
 
 !!! chiave ""
 

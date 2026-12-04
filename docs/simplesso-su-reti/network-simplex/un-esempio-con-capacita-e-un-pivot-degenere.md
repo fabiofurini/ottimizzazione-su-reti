@@ -130,7 +130,7 @@ title: "Un esempio con capacità e un pivot degenere"
     </tr>
     </table></div>
 
-    - L'unico arco ammissibile per l'ingresso è $e=(3,5) \in U$, con $\bar{c}_{35}=3$: $C$ è percorso contro di esso, con $p=5$ e $q=3$.
+    - L'unico arco ammissibile per l'ingresso è $e=(3,5) \in U$, con $\bar{c}_{3,5}=3$: $C$ è percorso contro di esso, con $p=5$ e $q=3$.
 
     - I cammini nell'albero fino alla radice sono $3,1,2,4,6$ e $5,4,6$: l'apice è $w=4$, e $C$ è $4,5,3,1,2,4$.
 
@@ -163,7 +163,7 @@ title: "Un esempio con capacità e un pivot degenere"
 
     - $\theta=1$, e l'arco bloccante $(2,4)$, in avanti, esce dall'albero e va in $U$. Un'unità passa dal cammino $1,3,5,4$ al cammino $1,2,4$, e il costo diventa $63-1 \cdot 3=60$.
 
-    - Togliendo $(2,4)$ si stacca $S=\{1,2,3\}$, che contiene $k=3$: questi potenziali cambiano di $\bar{c}_{35}=3$.
+    - Togliendo $(2,4)$ si stacca $S=\{1,2,3\}$, che contiene $k=3$: questi potenziali cambiano di $\bar{c}_{3,5}=3$.
 
     ![Figura 6](../../img/network-simplex/fig06.svg){ .fig loading=lazy  }
 
@@ -220,13 +220,13 @@ title: "Un esempio con capacità e un pivot degenere"
     </tr>
     </table></div>
 
-    Gli archi di $L$ hanno $\bar{c}_{32}=2>0$ e $\bar{c}_{43}=11>0$, gli archi di $U$ hanno $\bar{c}_{24}=-3<0$ e $\bar{c}_{56}=-7<0$: <code>STOP</code>. Il flusso è l'unico flusso ottimo del Capitolo 4, con valore $60$, e i potenziali sono quelli del suo certificato.
+    Gli archi di $L$ hanno $\bar{c}_{3,2}=2>0$ e $\bar{c}_{4,3}=11>0$, gli archi di $U$ hanno $\bar{c}_{2,4}=-3<0$ e $\bar{c}_{5,6}=-7<0$: <code>STOP</code>. Il flusso è l'unico flusso ottimo del Capitolo 4, con valore $60$, e i potenziali sono quelli del suo certificato.
 
     ![Figura 7](../../img/network-simplex/fig07.svg){ .fig loading=lazy  }
 
 - Le tre strutture ad albero sono fortemente ammissibili. Nella seconda l'arco di base $(1,3)$ è alla sua capacità e punta in senso opposto alla radice, come richiede la definizione.
 
-- Il pivot degenere non riduce il costo: sostituisce soltanto $(3,2)$ con $(1,3)$ nella base. Viene per primo perché la regola di ingresso preferisce $|\bar{c}_{13}|=2$ a $|\bar{c}_{35}|=1$.
+- Il pivot degenere non riduce il costo: sostituisce soltanto $(3,2)$ con $(1,3)$ nella base. Viene per primo perché la regola di ingresso preferisce $|\bar{c}_{1,3}|=2$ a $|\bar{c}_{3,5}|=1$.
 
 - Gurobi conferma il valore ottimo $60$, e l'enumerazione delle strutture ad albero ammissibili dà lo stesso ottimo unico.
 

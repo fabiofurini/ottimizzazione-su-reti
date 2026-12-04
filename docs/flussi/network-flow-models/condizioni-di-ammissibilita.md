@@ -61,7 +61,7 @@ title: "Condizioni di ammissibilità"
 
     1. Con $b_5=-1$, $b_6=1$ e $b_i=0$ per gli altri nodi, la rete è bilanciata. Ma il nodo $6$ non ha archi uscenti: per $S=\{6\}$ si ha $\delta^+(S)=\emptyset$, e la condizione di taglio non vale, perché $b_6=1>0$.
 
-    2. Con $b_1=9$, $b_6=-8$ e gli altri bilanci come nell'<span style="color:#1971c2">[Esempio 4.1](reti-e-flussi.md#box-3-nf-ex-ref)</span>, la rete è bilanciata, perché $9+2-3-8=0$. Per $S=\{1\}$ si ha $u(\delta^+(S))=u_{12}+u_{13}=8<9=b_1$: il nodo $1$ non può inviare la sua offerta.
+    2. Con $b_1=9$, $b_6=-8$ e gli altri bilanci come nell'<span style="color:#1971c2">[Esempio 4.1](reti-e-flussi.md#box-3-nf-ex-ref)</span>, la rete è bilanciata, perché $9+2-3-8=0$. Per $S=\{1\}$ si ha $u(\delta^+(S))=u_{1,2}+u_{1,3}=8<9=b_1$: il nodo $1$ non può inviare la sua offerta.
 
     Per la rete di riferimento originale, tutti i $62$ insiemi $S$ con $\emptyset \neq S \neq N$ soddisfano la condizione di taglio, e il flusso $\bar{\vet{x}}$ dell'<span style="color:#1971c2">[Esempio 4.1](reti-e-flussi.md#box-3-nf-ex-ref)</span> è ammissibile.
 

@@ -104,7 +104,7 @@ title: "Esercizi · Flusso massimo"
     1. Tutti i flussi sono compresi fra $0$ e la capacità. Nei nodi $2,\dots,5$ l'afflusso è uguale al deflusso: nodo $2$: $3=2+1+0$, nodo $3$: $0+2+0=2$, nodo $4$: $1=0+1$, nodo $5$: $0+2=2$. Il valore è il deflusso netto di $s=1$:
 
         $$
-        v=\bar{x}_{12}+\bar{x}_{13}=3+0=3.
+        v=\bar{x}_{1,2}+\bar{x}_{1,3}=3+0=3.
         $$
 
     2. Ogni arco con $\bar{x}_{ij}<u_{ij}$ dà un arco in avanti con $r_{ij}=u_{ij}-\bar{x}_{ij}$, ogni arco con $\bar{x}_{ij}>0$ un arco all'indietro $(j,i)$ con $r_{ji}=\bar{x}_{ij}$. La rete residua ha $13$ archi; quelli all'indietro, tratteggiati, sono $(2,1)$, $(3,2)$, $(4,2)$, $(5,3)$, $(6,4)$, $(6,5)$.
@@ -219,13 +219,13 @@ title: "Esercizi · Flusso massimo"
 
     Usiamo le regole (M1)–(M6) del riquadro all'inizio di questi esercizi.
 
-    1. <strong>Iterazione 1</strong><br> La visita etichetta i nodi $1,2,4,3,6,7$, in questo ordine. Il cammino aumentante è $P=1,2,4,3,6,7$; le sue capacità residue sono $6,5,8,2,5$, quindi $\delta=2$. Nuovi flussi: $x_{12}=0+2=2$, $x_{24}=0+2=2$, $x_{43}=0+2=2$, $x_{36}=0+2=2$, $x_{67}=0+2=2$; il valore diventa $v=2$.
+    1. <strong>Iterazione 1</strong><br> La visita etichetta i nodi $1,2,4,3,6,7$, in questo ordine. Il cammino aumentante è $P=1,2,4,3,6,7$; le sue capacità residue sono $6,5,8,2,5$, quindi $\delta=2$. Nuovi flussi: $x_{1,2}=0+2=2$, $x_{2,4}=0+2=2$, $x_{4,3}=0+2=2$, $x_{3,6}=0+2=2$, $x_{6,7}=0+2=2$; il valore diventa $v=2$.
 
-        <strong>Iterazione 2</strong><br> La visita etichetta i nodi $1,2,4,3,5,6,7$, in questo ordine. Il cammino aumentante è $P=1,2,4,5,6,7$; le sue capacità residue sono $4,3,5,1,3$, quindi $\delta=1$. Nuovi flussi: $x_{12}=2+1=3$, $x_{24}=2+1=3$, $x_{45}=0+1=1$, $x_{56}=0+1=1$, $x_{67}=2+1=3$; il valore diventa $v=3$.
+        <strong>Iterazione 2</strong><br> La visita etichetta i nodi $1,2,4,3,5,6,7$, in questo ordine. Il cammino aumentante è $P=1,2,4,5,6,7$; le sue capacità residue sono $4,3,5,1,3$, quindi $\delta=1$. Nuovi flussi: $x_{1,2}=2+1=3$, $x_{2,4}=2+1=3$, $x_{4,5}=0+1=1$, $x_{5,6}=0+1=1$, $x_{6,7}=2+1=3$; il valore diventa $v=3$.
 
-        <strong>Iterazione 3</strong><br> La visita etichetta i nodi $1,2,4,3,5,7$, in questo ordine. Il cammino aumentante è $P=1,2,4,5,7$; le sue capacità residue sono $3,2,4,4$, quindi $\delta=2$. Nuovi flussi: $x_{12}=3+2=5$, $x_{24}=3+2=5$, $x_{45}=1+2=3$, $x_{57}=0+2=2$; il valore diventa $v=5$.
+        <strong>Iterazione 3</strong><br> La visita etichetta i nodi $1,2,4,3,5,7$, in questo ordine. Il cammino aumentante è $P=1,2,4,5,7$; le sue capacità residue sono $3,2,4,4$, quindi $\delta=2$. Nuovi flussi: $x_{1,2}=3+2=5$, $x_{2,4}=3+2=5$, $x_{4,5}=1+2=3$, $x_{5,7}=0+2=2$; il valore diventa $v=5$.
 
-        <strong>Iterazione 4</strong><br> La visita etichetta i nodi $1,2,3,4,5,7$, in questo ordine. Il cammino aumentante è $P=1,3,4,5,7$; le sue capacità residue sono $9,2,2,2$, quindi $\delta=2$. Usa l'arco all'indietro $(3,4)$. Nuovi flussi: $x_{13}=0+2=2$, $x_{43}=2-2=0$, $x_{45}=3+2=5$, $x_{57}=2+2=4$; il valore diventa $v=7$.
+        <strong>Iterazione 4</strong><br> La visita etichetta i nodi $1,2,3,4,5,7$, in questo ordine. Il cammino aumentante è $P=1,3,4,5,7$; le sue capacità residue sono $9,2,2,2$, quindi $\delta=2$. Usa l'arco all'indietro $(3,4)$. Nuovi flussi: $x_{1,3}=0+2=2$, $x_{4,3}=2-2=0$, $x_{4,5}=3+2=5$, $x_{5,7}=2+2=4$; il valore diventa $v=7$.
 
         <strong>Iterazione 5</strong><br> La visita etichetta solo i nodi di $S=\{1,2,3\}$: $t$ non è etichettato, e l'algoritmo si ferma con $v=7$.
 
@@ -328,7 +328,7 @@ title: "Esercizi · Flusso massimo"
 
         ![Figura 5](../img/es-maximum-flow/fig05.svg){ .fig loading=lazy  }
 
-        <strong>Unicità.</strong> I tagli minimi, di capacità $7$, sono $S=\{1,2,3\}$, $S=\{1,2,3,4\}$, $S=\{1,2,3,4,5\}$. Per (M1) ogni flusso massimo satura i loro archi in avanti e svuota i loro archi all'indietro: $x_{24}=5$, $x_{36}=2$, $x_{43}=0$, $x_{45}=5$, $x_{52}=0$, $x_{56}=1$, $x_{57}=4$. La conservazione fissa allora gli altri archi: nel nodo $2$, $x_{12}=5$; nel nodo $3$, $x_{13}=2$; nel nodo $6$, $x_{67}=3$. Quindi $\tilde{\vet{x}}$ è l'unico flusso massimo.
+        <strong>Unicità.</strong> I tagli minimi, di capacità $7$, sono $S=\{1,2,3\}$, $S=\{1,2,3,4\}$, $S=\{1,2,3,4,5\}$. Per (M1) ogni flusso massimo satura i loro archi in avanti e svuota i loro archi all'indietro: $x_{2,4}=5$, $x_{3,6}=2$, $x_{4,3}=0$, $x_{4,5}=5$, $x_{5,2}=0$, $x_{5,6}=1$, $x_{5,7}=4$. La conservazione fissa allora gli altri archi: nel nodo $2$, $x_{1,2}=5$; nel nodo $3$, $x_{1,3}=2$; nel nodo $6$, $x_{6,7}=3$. Quindi $\tilde{\vet{x}}$ è l'unico flusso massimo.
 
     3. L'iterazione $4$ usa l'arco all'indietro $(3,4)$: il flusso su $(4,3)$ diminuisce di $\delta=2$, e annulla in parte una scelta precedente della visita in profondità.
 
@@ -393,11 +393,11 @@ title: "Esercizi · Flusso massimo"
 
     Usiamo le regole (M1)–(M6) del riquadro all'inizio di questi esercizi.
 
-    1. <strong>Iterazione 1</strong><br> La visita etichetta i nodi $1,2,3,4,5,6,7$, in questo ordine. Il cammino aumentante è $P=1,2,5,7$, con $3$ archi; le sue capacità residue sono $5,7,9$, quindi $\delta=5$. Nuovi flussi: $x_{12}=0+5=5$, $x_{25}=0+5=5$, $x_{57}=0+5=5$; il valore diventa $v=5$.
+    1. <strong>Iterazione 1</strong><br> La visita etichetta i nodi $1,2,3,4,5,6,7$, in questo ordine. Il cammino aumentante è $P=1,2,5,7$, con $3$ archi; le sue capacità residue sono $5,7,9$, quindi $\delta=5$. Nuovi flussi: $x_{1,2}=0+5=5$, $x_{2,5}=0+5=5$, $x_{5,7}=0+5=5$; il valore diventa $v=5$.
 
-        <strong>Iterazione 2</strong><br> La visita etichetta i nodi $1,3,4,6,7$, in questo ordine. Il cammino aumentante è $P=1,3,6,7$, con $3$ archi; le sue capacità residue sono $5,1,2$, quindi $\delta=1$. Nuovi flussi: $x_{13}=0+1=1$, $x_{36}=0+1=1$, $x_{67}=0+1=1$; il valore diventa $v=6$.
+        <strong>Iterazione 2</strong><br> La visita etichetta i nodi $1,3,4,6,7$, in questo ordine. Il cammino aumentante è $P=1,3,6,7$, con $3$ archi; le sue capacità residue sono $5,1,2$, quindi $\delta=1$. Nuovi flussi: $x_{1,3}=0+1=1$, $x_{3,6}=0+1=1$, $x_{6,7}=0+1=1$; il valore diventa $v=6$.
 
-        <strong>Iterazione 3</strong><br> La visita etichetta i nodi $1,3,4,6,7$, in questo ordine. Il cammino aumentante è $P=1,3,4,6,7$, con $4$ archi; le sue capacità residue sono $4,1,2,1$, quindi $\delta=1$. Nuovi flussi: $x_{13}=1+1=2$, $x_{34}=0+1=1$, $x_{46}=0+1=1$, $x_{67}=1+1=2$; il valore diventa $v=7$.
+        <strong>Iterazione 3</strong><br> La visita etichetta i nodi $1,3,4,6,7$, in questo ordine. Il cammino aumentante è $P=1,3,4,6,7$, con $4$ archi; le sue capacità residue sono $4,1,2,1$, quindi $\delta=1$. Nuovi flussi: $x_{1,3}=1+1=2$, $x_{3,4}=0+1=1$, $x_{4,6}=0+1=1$, $x_{6,7}=1+1=2$; il valore diventa $v=7$.
 
         <strong>Iterazione 4</strong><br> La visita etichetta solo i nodi di $S=\{1,3\}$: $t$ non è etichettato, e l'algoritmo si ferma con $v=7$.
 
@@ -514,7 +514,7 @@ title: "Esercizi · Flusso massimo"
 
         Edmonds–Karp richiede $3$ aumenti, contro i $4$ di Ford–Fulkerson; entrambi sono molto sotto il limite $n\,m=70$ di (M5).
 
-        <strong>Unicità.</strong> I tagli minimi, di capacità $7$, sono $S=\{1,3\}$, $S=\{1,3,4,6\}$. Per (M1) ogni flusso massimo satura i loro archi in avanti e svuota i loro archi all'indietro: $x_{12}=5$, $x_{24}=0$, $x_{34}=1$, $x_{36}=1$, $x_{54}=0$, $x_{67}=2$. La conservazione fissa allora gli altri archi: nel nodo $1$, $x_{13}=2$; nel nodo $2$, $x_{25}=5$; nel nodo $4$, $x_{46}=1$; nel nodo $5$, $x_{57}=5$. Quindi $\tilde{\vet{x}}$ è l'unico flusso massimo.
+        <strong>Unicità.</strong> I tagli minimi, di capacità $7$, sono $S=\{1,3\}$, $S=\{1,3,4,6\}$. Per (M1) ogni flusso massimo satura i loro archi in avanti e svuota i loro archi all'indietro: $x_{1,2}=5$, $x_{2,4}=0$, $x_{3,4}=1$, $x_{3,6}=1$, $x_{5,4}=0$, $x_{6,7}=2$. La conservazione fissa allora gli altri archi: nel nodo $1$, $x_{1,3}=2$; nel nodo $2$, $x_{2,5}=5$; nel nodo $4$, $x_{4,6}=1$; nel nodo $5$, $x_{5,7}=5$. Quindi $\tilde{\vet{x}}$ è l'unico flusso massimo.
 
     !!! chiave ""
 
@@ -711,11 +711,11 @@ title: "Esercizi · Flusso massimo"
 
     1. La rete ha gli archi $(s,i)$ per $i \in V_1$, gli archi $(i,j)$ per i $7$ spigoli, e gli archi $(j,t)$ per $j \in V_2$, tutti con capacità $1$: $15$ archi in tutto.
 
-    2. <strong>Iterazione 1</strong><br> La visita etichetta i nodi $s,1,2,3,4,5,6,7,8,t$, in questo ordine. Il cammino aumentante è $P=s,1,5,t$, con $3$ archi; le sue capacità residue sono $1,1,1$, quindi $\delta=1$. Nuovi flussi: $x_{s1}=0+1=1$, $x_{15}=0+1=1$, $x_{5t}=0+1=1$; il valore diventa $v=1$.
+    2. <strong>Iterazione 1</strong><br> La visita etichetta i nodi $s,1,2,3,4,5,6,7,8,t$, in questo ordine. Il cammino aumentante è $P=s,1,5,t$, con $3$ archi; le sue capacità residue sono $1,1,1$, quindi $\delta=1$. Nuovi flussi: $x_{s1}=0+1=1$, $x_{1,5}=0+1=1$, $x_{5t}=0+1=1$; il valore diventa $v=1$.
 
-        <strong>Iterazione 2</strong><br> La visita etichetta i nodi $s,2,3,4,6,7,8,5,t$, in questo ordine. Il cammino aumentante è $P=s,2,6,t$, con $3$ archi; le sue capacità residue sono $1,1,1$, quindi $\delta=1$. Nuovi flussi: $x_{s2}=0+1=1$, $x_{26}=0+1=1$, $x_{6t}=0+1=1$; il valore diventa $v=2$.
+        <strong>Iterazione 2</strong><br> La visita etichetta i nodi $s,2,3,4,6,7,8,5,t$, in questo ordine. Il cammino aumentante è $P=s,2,6,t$, con $3$ archi; le sue capacità residue sono $1,1,1$, quindi $\delta=1$. Nuovi flussi: $x_{s2}=0+1=1$, $x_{2,6}=0+1=1$, $x_{6t}=0+1=1$; il valore diventa $v=2$.
 
-        <strong>Iterazione 3</strong><br> La visita etichetta i nodi $s,3,4,5,6,1,2,7,8,t$, in questo ordine. Il cammino aumentante è $P=s,4,6,2,7,t$, con $5$ archi; le sue capacità residue sono $1,1,1,1,1$, quindi $\delta=1$. Usa l'arco all'indietro $(6,2)$. Nuovi flussi: $x_{s4}=0+1=1$, $x_{46}=0+1=1$, $x_{26}=1-1=0$, $x_{27}=0+1=1$, $x_{7t}=0+1=1$; il valore diventa $v=3$.
+        <strong>Iterazione 3</strong><br> La visita etichetta i nodi $s,3,4,5,6,1,2,7,8,t$, in questo ordine. Il cammino aumentante è $P=s,4,6,2,7,t$, con $5$ archi; le sue capacità residue sono $1,1,1,1,1$, quindi $\delta=1$. Usa l'arco all'indietro $(6,2)$. Nuovi flussi: $x_{s4}=0+1=1$, $x_{4,6}=0+1=1$, $x_{2,6}=1-1=0$, $x_{2,7}=0+1=1$, $x_{7t}=0+1=1$; il valore diventa $v=3$.
 
         <strong>Iterazione 4</strong><br> La visita etichetta solo i nodi di $S=\{s,1,3,5\}$: $t$ non è etichettato, e l'algoritmo si ferma con $v=3$.
 
@@ -757,9 +757,9 @@ title: "Esercizi · Flusso massimo"
 
     Usiamo le regole (M1)–(M6) del riquadro all'inizio di questi esercizi.
 
-    1. <strong>Iterazione 1</strong><br> La visita etichetta i nodi $1,2,3,4,5,7,6,8$, in questo ordine. Il cammino aumentante è $P=1,2,5,8$, con $3$ archi; le sue capacità residue sono $1,1,1$, quindi $\delta=1$. Nuovi flussi: $x_{12}=0+1=1$, $x_{25}=0+1=1$, $x_{58}=0+1=1$; il valore diventa $v=1$.
+    1. <strong>Iterazione 1</strong><br> La visita etichetta i nodi $1,2,3,4,5,7,6,8$, in questo ordine. Il cammino aumentante è $P=1,2,5,8$, con $3$ archi; le sue capacità residue sono $1,1,1$, quindi $\delta=1$. Nuovi flussi: $x_{1,2}=0+1=1$, $x_{2,5}=0+1=1$, $x_{5,8}=0+1=1$; il valore diventa $v=1$.
 
-        <strong>Iterazione 2</strong><br> La visita etichetta i nodi $1,3,4,7,8$, in questo ordine. Il cammino aumentante è $P=1,3,7,8$, con $3$ archi; le sue capacità residue sono $1,1,1$, quindi $\delta=1$. Nuovi flussi: $x_{13}=0+1=1$, $x_{37}=0+1=1$, $x_{78}=0+1=1$; il valore diventa $v=2$.
+        <strong>Iterazione 2</strong><br> La visita etichetta i nodi $1,3,4,7,8$, in questo ordine. Il cammino aumentante è $P=1,3,7,8$, con $3$ archi; le sue capacità residue sono $1,1,1$, quindi $\delta=1$. Nuovi flussi: $x_{1,3}=0+1=1$, $x_{3,7}=0+1=1$, $x_{7,8}=0+1=1$; il valore diventa $v=2$.
 
         <strong>Iterazione 3</strong><br> La visita etichetta solo i nodi di $S=\{1,3,4,7\}$: $t$ non è etichettato, e l'algoritmo si ferma con $v=2$.
 

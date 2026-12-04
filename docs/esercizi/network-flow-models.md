@@ -143,9 +143,9 @@ title: "Esercizi · Modelli di flusso su reti"
 
         e il modello $\mathrm{MCF}$ ha un'equazione per nodo (una riga di $\mat{B}$):
 
-        $\begin{array}{rrrrrrrrcr} \min & 6x_{12} & +2x_{23} & +2x_{35} & +x_{41} & +5x_{43} & +3x_{45} & +6x_{52} & & \\[1ex] \text{soggetto a} & x_{12} &  &  & -x_{41} &  &  &  & = & 1\\ & -x_{12} & +x_{23} &  &  &  &  & -x_{52} & = & 0\\ &  & -x_{23} & +x_{35} &  & -x_{43} &  &  & = & -3\\ &  &  &  & x_{41} & +x_{43} & +x_{45} &  & = & 3\\ &  &  & -x_{35} &  &  & -x_{45} & +x_{52} & = & -1\\ \end{array}$
+        $\begin{array}{rrrrrrrrcr} \min & 6x_{1,2} & +2x_{2,3} & +2x_{3,5} & +x_{4,1} & +5x_{4,3} & +3x_{4,5} & +6x_{5,2} & & \\[1ex] \text{soggetto a} & x_{1,2} &  &  & -x_{4,1} &  &  &  & = & 1\\ & -x_{1,2} & +x_{2,3} &  &  &  &  & -x_{5,2} & = & 0\\ &  & -x_{2,3} & +x_{3,5} &  & -x_{4,3} &  &  & = & -3\\ &  &  &  & x_{4,1} & +x_{4,3} & +x_{4,5} &  & = & 3\\ &  &  & -x_{3,5} &  &  & -x_{4,5} & +x_{5,2} & = & -1\\ \end{array}$
 
-        insieme a $0 \le x_{12} \le 1$, $0 \le x_{23} \le 3$, $0 \le x_{35} \le 4$, $0 \le x_{41} \le 2$, $0 \le x_{43} \le 2$, $0 \le x_{45} \le 3$, $0 \le x_{52} \le 3$.
+        insieme a $0 \le x_{1,2} \le 1$, $0 \le x_{2,3} \le 3$, $0 \le x_{3,5} \le 4$, $0 \le x_{4,1} \le 2$, $0 \le x_{4,3} \le 2$, $0 \le x_{4,5} \le 3$, $0 \le x_{5,2} \le 3$.
 
     3. Calcoliamo il flusso uscente meno il flusso entrante di ogni nodo, e lo confrontiamo con $\vet{b}$:
 
@@ -234,11 +234,11 @@ title: "Esercizi · Modelli di flusso su reti"
 
         e i limiti inferiori di $\delta^-(S)$ sono nulli. Poiché $5>3$, la condizione di taglio non vale: i nodi di $S$ hanno $5$ unità da inviare e gli archi uscenti da $S$ ne trasportano al più $3$. La rete è bilanciata ma non ha flussi ammissibili.
 
-    3. La capacità mancante è $5-3=2$, quindi $u_{34}$ deve passare da $3$ a $5$. Allora $u(\delta^+(S))=5=5$ e la condizione vale per $S$ con l'uguaglianza: ogni arco uscente da $S$ deve essere saturo. Con questa capacità valgono tutte le condizioni di taglio e la rete ha un flusso ammissibile.
+    3. La capacità mancante è $5-3=2$, quindi $u_{3,4}$ deve passare da $3$ a $5$. Allora $u(\delta^+(S))=5=5$ e la condizione vale per $S$ con l'uguaglianza: ogni arco uscente da $S$ deve essere saturo. Con questa capacità valgono tutte le condizioni di taglio e la rete ha un flusso ammissibile.
 
     !!! chiave ""
 
-        $\sum_i b_i=0$ non basta: l'insieme $S=\{1,2,3,5,6\}$ viola la condizione di taglio di $2$ unità, e portare $u_{34}$ a $5$ ripara la rete.
+        $\sum_i b_i=0$ non basta: l'insieme $S=\{1,2,3,5,6\}$ viola la condizione di taglio di $2$ unità, e portare $u_{3,4}$ a $5$ ripara la rete.
 
 <a id="esercizio-4-3"></a>
 
@@ -340,7 +340,7 @@ title: "Esercizi · Modelli di flusso su reti"
 
     Usiamo le regole (F1)–(F5) del riquadro all'inizio di questi esercizi.
 
-    1. Ogni arco con $l_{ij}>0$ toglie $l_{ij}$ unità alla sua coda e le dà alla sua testa: $(3,4)$ con $l_{34}=1$, $(4,5)$ con $l_{45}=1$, $(5,2)$ con $l_{52}=2$. Quindi
+    1. Ogni arco con $l_{ij}>0$ toglie $l_{ij}$ unità alla sua coda e le dà alla sua testa: $(3,4)$ con $l_{3,4}=1$, $(4,5)$ con $l_{4,5}=1$, $(5,2)$ con $l_{5,2}=2$. Quindi
 
         $$
         \mat{B}\vet{l}=(0,\,-2,\,1,\,0,\,1)', \qquad \vet{b}'=\vet{b}-\mat{B}\vet{l}=(3,\,-4,\,0,\,0,\,1)',
@@ -603,15 +603,15 @@ title: "Esercizi · Modelli di flusso su reti"
 
         $$
         \begin{aligned}
-        -x_{16}-x_{46}&=-3,\\
-        x_{14}+x_{15}+x_{16}&=7,\\
-        x_{42}+x_{43}+x_{45}+x_{46}-x_{14}&=3.
+        -x_{1,6}-x_{4,6}&=-3,\\
+        x_{1,4}+x_{1,5}+x_{1,6}&=7,\\
+        x_{4,2}+x_{4,3}+x_{4,5}+x_{4,6}-x_{1,4}&=3.
         \end{aligned}
         $$
 
         Il flusso sull'arco fittizio è l'offerta che il nodo $i$ non invia.
 
-    4. I flussi sugli archi fittizi sono $\tilde{x}_{16}=3$, $\tilde{x}_{46}=0$: il nodo $1$ invia $4$ delle sue $7$ unità e ne lascia $3$ inutilizzate; il nodo $4$ invia $3$ delle sue $3$ unità e ne lascia $0$ inutilizzate. Gli archi fittizi costano zero, quindi il costo ottimo è quello degli archi originali, $26$.
+    4. I flussi sugli archi fittizi sono $\tilde{x}_{1,6}=3$, $\tilde{x}_{4,6}=0$: il nodo $1$ invia $4$ delle sue $7$ unità e ne lascia $3$ inutilizzate; il nodo $4$ invia $3$ delle sue $3$ unità e ne lascia $0$ inutilizzate. Gli archi fittizi costano zero, quindi il costo ottimo è quello degli archi originali, $26$.
 
     !!! chiave ""
 

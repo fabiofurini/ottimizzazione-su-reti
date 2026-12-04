@@ -66,19 +66,19 @@ title: "La rete residua"
 
     Per il flusso $\bar{\vet{x}}$ dell'<span style="color:#1971c2">[Esempio 5.1](il-problema-del-flusso-massimo.md#box-2-mf-ex-ref)</span>, di valore $3$, la rete residua $G(\bar{\vet{x}})$ ha $13$ archi. I sei archi all'indietro, tratteggiati nella figura, sono $(2,1)$, $(3,4)$, $(4,2)$, $(5,3)$, $(6,4)$, $(6,5)$.
 
-    - L'arco $(2,4)$ è saturo, quindi dà solo l'arco all'indietro $(4,2)$, con $r_{42}=\bar{x}_{24}=3$.
+    - L'arco $(2,4)$ è saturo, quindi dà solo l'arco all'indietro $(4,2)$, con $r_{4,2}=\bar{x}_{2,4}=3$.
 
-    - L'arco $(1,2)$ ha $0<\bar{x}_{12}=3<5$, quindi dà l'arco in avanti $(1,2)$, con $r_{12}=2$, e l'arco all'indietro $(2,1)$, con $r_{21}=3$.
+    - L'arco $(1,2)$ ha $0<\bar{x}_{1,2}=3<5$, quindi dà l'arco in avanti $(1,2)$, con $r_{1,2}=2$, e l'arco all'indietro $(2,1)$, con $r_{2,1}=3$.
 
     ![Figura 3](../../img/maximum-flow/fig03.svg){ .fig loading=lazy  }
 
     La visita in profondità del Capitolo 1 dal nodo $1$, con gli archi residui di ogni nodo esaminati per indice crescente della testa, etichetta i nodi $1,2,3,4,6$: da $2$ l'unico arco residuo torna a $1$, da $3$ la visita prende l'arco all'indietro $(3,4)$ ($2$ è già etichettato), e da $4$ l'arco $(4,6)$. Il cammino aumentante è $P=1,3,4,6$ (viola), con collo di bottiglia
 
     $$
-    \delta=\min\{r_{13},\,r_{34},\,r_{46}\}=\min\{4,\,2,\,3\}=2 .
+    \delta=\min\{r_{1,3},\,r_{3,4},\,r_{4,6}\}=\min\{4,\,2,\,3\}=2 .
     $$
 
-    L'aumento dà $x_{13}=0+2=2$, $x_{43}=2-2=0$ (arco all'indietro) e $x_{46}=1+2=3$, con valore $3+2=5$. Le due unità che andavano da $4$ a $3$ ora vanno da $4$ a $6$, e il nodo $3$ riceve due nuove unità da $1$, che proseguono lungo $3,5,6$.
+    L'aumento dà $x_{1,3}=0+2=2$, $x_{4,3}=2-2=0$ (arco all'indietro) e $x_{4,6}=1+2=3$, con valore $3+2=5$. Le due unità che andavano da $4$ a $3$ ora vanno da $4$ a $6$, e il nodo $3$ riceve due nuove unità da $1$, che proseguono lungo $3,5,6$.
 
 <a id="box-11-mf-ex-backward"></a>
 

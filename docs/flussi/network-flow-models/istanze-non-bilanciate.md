@@ -64,7 +64,7 @@ title: "Istanze non bilanciate"
 
     - La rete bilanciata aggiunge il nodo $7$ con $b_7=-2$, e gli archi $(1,7)$ e $(2,7)$ con costo $0$ e capacità $+\infty$ (tratteggiati nella figura).
 
-    - Il suo flusso ottimo, calcolato con Gurobi, spedisce tutte le $4$ unità del nodo $2$ e solo $3$ unità del nodo $1$: $x_{17}=2$, $x_{27}=0$, con valore ottimo $56$.
+    - Il suo flusso ottimo, calcolato con Gurobi, spedisce tutte le $4$ unità del nodo $2$ e solo $3$ unità del nodo $1$: $x_{1,7}=2$, $x_{2,7}=0$, con valore ottimo $56$.
 
     ![Figura 2](../../img/network-flow-models/fig02.svg){ .fig loading=lazy  }
 

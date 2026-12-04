@@ -108,25 +108,25 @@ title: "Potenziali e ottimalità"
 
     $$
     \begin{gathered}
-    \pi_6=0, \qquad \pi_4=\pi_6+c_{46}=5, \qquad \pi_2=\pi_4+c_{24}=10,\\
-    \pi_5=\pi_4+c_{54}=10, \qquad \pi_1=\pi_2+c_{12}=12, \qquad \pi_3=\pi_2+c_{32}=12 .
+    \pi_6=0, \qquad \pi_4=\pi_6+c_{4,6}=5, \qquad \pi_2=\pi_4+c_{2,4}=10,\\
+    \pi_5=\pi_4+c_{5,4}=10, \qquad \pi_1=\pi_2+c_{1,2}=12, \qquad \pi_3=\pi_2+c_{3,2}=12 .
     \end{gathered}
     $$
 
-    Per esempio, $\pi_1=c_{12}+c_{24}+c_{46}=12$ è il costo del cammino nell'albero $1,2,4,6$. I costi ridotti degli archi fuori base sono
+    Per esempio, $\pi_1=c_{1,2}+c_{2,4}+c_{4,6}=12$ è il costo del cammino nell'albero $1,2,4,6$. I costi ridotti degli archi fuori base sono
 
     $$
     \begin{gathered}
-    \bar{c}_{13}=2-12+12=2, \qquad \bar{c}_{35}=3-12+10=1,\\
-    \bar{c}_{43}=3-5+12=10, \qquad \bar{c}_{56}=3-10+0=-7 .
+    \bar{c}_{1,3}=2-12+12=2, \qquad \bar{c}_{3,5}=3-12+10=1,\\
+    \bar{c}_{4,3}=3-5+12=10, \qquad \bar{c}_{5,6}=3-10+0=-7 .
     \end{gathered}
     $$
 
-    - L'arco $(4,3) \in L$ ha $\bar{c}_{43} \ge 0$, e l'arco $(5,6) \in U$ ha $\bar{c}_{56} \le 0$.
+    - L'arco $(4,3) \in L$ ha $\bar{c}_{4,3} \ge 0$, e l'arco $(5,6) \in U$ ha $\bar{c}_{5,6} \le 0$.
 
     - Gli archi $(1,3)$ e $(3,5)$ sono in $U$ con costo ridotto positivo: le condizioni del <span style="color:#1971c2">[Teorema 8.10](#box-12-ns-th-optimality)</span> non valgono.
 
-    - Il ciclo fondamentale di $(1,3)$, nella sua direzione, è $1,3,2,1$: percorre $(1,3)$ e $(3,2)$ in avanti e $(1,2)$ all'indietro, e il suo costo è $c_{13}+c_{32}-c_{12}=2+2-2=2=\bar{c}_{13}$. Diminuire $x_{13}$ e inviare il flusso lungo il ciclo nella direzione opposta riduce il costo di $2$ per unità.
+    - Il ciclo fondamentale di $(1,3)$, nella sua direzione, è $1,3,2,1$: percorre $(1,3)$ e $(3,2)$ in avanti e $(1,2)$ all'indietro, e il suo costo è $c_{1,3}+c_{3,2}-c_{1,2}=2+2-2=2=\bar{c}_{1,3}$. Diminuire $x_{1,3}$ e inviare il flusso lungo il ciclo nella direzione opposta riduce il costo di $2$ per unità.
 
 !!! chiave ""
 

@@ -728,7 +728,7 @@ title: "Esercizi · Alberi ricoprenti di costo minimo"
 
         ![Figura 10](../img/es-minimum-spanning-trees/fig10.svg){ .fig loading=lazy  }
 
-    2. Ogni albero ricoprente che contiene $\{2,6\}$ cambia peso della stessa quantità se cambia $w_{26}$. Ponendo $w_{26}=0$, sotto ogni altro peso, l'algoritmo di Kruskal accetta per primo $\{2,6\}$ e restituisce l'albero più economico che lo contiene: $\{\{1,2\},\allowbreak \{1,4\},\allowbreak \{1,5\},\allowbreak \{2,3\},\allowbreak \{2,6\}\}$, che con i costi originali ha $w=59$, cioè $3$ in più di $T$.
+    2. Ogni albero ricoprente che contiene $\{2,6\}$ cambia peso della stessa quantità se cambia $w_{2,6}$. Ponendo $w_{2,6}=0$, sotto ogni altro peso, l'algoritmo di Kruskal accetta per primo $\{2,6\}$ e restituisce l'albero più economico che lo contiene: $\{\{1,2\},\allowbreak \{1,4\},\allowbreak \{1,5\},\allowbreak \{2,3\},\allowbreak \{2,6\}\}$, che con i costi originali ha $w=59$, cioè $3$ in più di $T$.
 
     3. La rete funziona con probabilità $\prod_{e \in T} p_e$. Massimizzarla equivale a minimizzare $\sum_{e \in T} (-\log p_e)$, un problema di albero ricoprente di costo minimo con pesi $-\log p_e$. Questi pesi sono ordinati come i $-p_e$, e l'algoritmo di Kruskal usa solo l'ordine: esamina i collegamenti per affidabilità non crescente e dà
 

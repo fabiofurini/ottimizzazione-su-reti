@@ -127,15 +127,15 @@ title: "La formulazione di programmazione lineare"
 
     Risolviamo i modelli con le lunghezze dell'<span style="color:#1971c2">[Esempio 3.1](problemi-di-cammino-minimo.md#box-2-sp-ex-ref)</span>, $s=1$ e $t=6$ (valori verificati con Gurobi).
 
-    - $\mathrm{SP}(1,6)$: $z(\mathrm{SP}(1,6))=13$, con $x_{13}=x_{32}=x_{24}=x_{46}=1$ e tutte le altre variabili a $0$: il cammino $1,3,2,4,6$. Il valore duale è $\pi_1-\pi_6=13$.
+    - $\mathrm{SP}(1,6)$: $z(\mathrm{SP}(1,6))=13$, con $x_{1,3}=x_{3,2}=x_{2,4}=x_{4,6}=1$ e tutte le altre variabili a $0$: il cammino $1,3,2,4,6$. Il valore duale è $\pi_1-\pi_6=13$.
 
     - $\mathrm{SP}(1)$: $z(\mathrm{SP}(1))=0+5+2+8+10+13=38$, con i flussi sull'albero dei cammini minimi
 
         $$
-        x_{13}=5, \qquad x_{32}=3, \qquad x_{24}=2, \qquad x_{46}=1, \qquad x_{35}=1 .
+        x_{1,3}=5, \qquad x_{3,2}=3, \qquad x_{2,4}=2, \qquad x_{4,6}=1, \qquad x_{3,5}=1 .
         $$
 
-        Per esempio $T_3=\{2,3,4,5,6\}$, quindi $x_{13}=5$; il costo è $2\cdot 5+3\cdot 3+3\cdot 2+5+8=38$. I duali ottimi, normalizzati con $\pi_1=0$, sono $\vet{\pi}=(0,-5,-2,-8,-10,-13)$.
+        Per esempio $T_3=\{2,3,4,5,6\}$, quindi $x_{1,3}=5$; il costo è $2\cdot 5+3\cdot 3+3\cdot 2+5+8=38$. I duali ottimi, normalizzati con $\pi_1=0$, sono $\vet{\pi}=(0,-5,-2,-8,-10,-13)$.
 
     - Con le lunghezze $d''$ dell'<span style="color:#1971c2">[Esempio 3.2](problemi-di-cammino-minimo.md#box-5-sp-ex-negcycle)</span> il modello $\mathrm{SP}(1,6)$ è illimitato: ogni unità di flusso lungo il ciclo $3,5,4,3$ abbassa il valore di $1$.
 

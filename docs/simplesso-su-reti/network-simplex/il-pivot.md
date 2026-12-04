@@ -96,7 +96,7 @@ title: "Il pivot"
 
 !!! esempio "Esempio 8.4: un pivot dall'albero di $\bar{\vet{x}}$"
 
-    Continuiamo l'<span style="color:#1971c2">[Esempio 8.3](potenziali-e-ottimalita.md#box-13-ns-ex-potentials)</span>. Gli archi ammissibili per l'ingresso sono $(1,3)$ e $(3,5)$, entrambi in $U$, con $\bar{c}_{13}=2$ e $\bar{c}_{35}=1$.
+    Continuiamo l'<span style="color:#1971c2">[Esempio 8.3](potenziali-e-ottimalita.md#box-13-ns-ex-potentials)</span>. Gli archi ammissibili per l'ingresso sono $(1,3)$ e $(3,5)$, entrambi in $U$, con $\bar{c}_{1,3}=2$ e $\bar{c}_{3,5}=1$.
 
     - <em>Arco entrante.</em> Il massimo $|\bar{c}_{ij}|$ è $2$: $e=(1,3)$. È in $U$, quindi $C$ è percorso contro $(1,3)$: $p=3$ e $q=1$.
 
@@ -125,7 +125,7 @@ title: "Il pivot"
 
     - <em>Passo e arco uscente.</em> $\theta=\min\{0,4,3\}=0$, e l'unico arco bloccante è $(3,2)$: esce dall'albero, è all'indietro, quindi va in $L$. Il pivot è degenere.
 
-    - <em>Aggiornamento.</em> Il flusso non cambia e il costo resta $63$. Il nuovo albero è $T'=\{(1,2),(1,3),(2,4),(4,6),(5,4)\}$, dove $(1,3)$ è un arco di base alla sua capacità. Togliendo $(3,2)$ da $T$ si stacca $S=\{3\}$, che contiene $l=3$: $\pi'_3=\pi_3-\bar{c}_{13}=12-2=10$.
+    - <em>Aggiornamento.</em> Il flusso non cambia e il costo resta $63$. Il nuovo albero è $T'=\{(1,2),(1,3),(2,4),(4,6),(5,4)\}$, dove $(1,3)$ è un arco di base alla sua capacità. Togliendo $(3,2)$ da $T$ si stacca $S=\{3\}$, che contiene $l=3$: $\pi'_3=\pi_3-\bar{c}_{1,3}=12-2=10$.
 
     Nella figura gli archi di $C$ sono viola, l'arco entrante è tratteggiato; accanto a ogni nodo c'è il suo potenziale.
 

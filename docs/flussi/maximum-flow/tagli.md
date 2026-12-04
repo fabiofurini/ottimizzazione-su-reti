@@ -100,12 +100,12 @@ title: "Tagli"
     - Per $S=\{1,2,3\}$ gli archi in avanti sono $(2,4)$, $(3,5)$, e l'arco all'indietro è $(4,3)$. Con il flusso $\bar{\vet{x}}$ dell'<span style="color:#1971c2">[Esempio 5.1](il-problema-del-flusso-massimo.md#box-2-mf-ex-ref)</span>,
 
         $$
-        \bar{x}_{24}+\bar{x}_{35}-\bar{x}_{43}=3+2-2=3=v, \qquad u(S,N \setminus S)=u_{24}+u_{35}=3+4=7 .
+        \bar{x}_{2,4}+\bar{x}_{3,5}-\bar{x}_{4,3}=3+2-2=3=v, \qquad u(S,N \setminus S)=u_{2,4}+u_{3,5}=3+4=7 .
         $$
 
 !!! attenzione "La capacità di un taglio"
 
-    La capacità $u(S,N \setminus S)$ somma solo le capacità degli archi in avanti. Per $S=\{1,2,3\}$ vale $u_{24}+u_{35}=7$; aggiungendo la capacità dell'arco all'indietro $(4,3)$ si otterrebbe $9$, che non limita nulla. Un flusso su un arco all'indietro riporta unità in $S$ e abbassa il flusso netto attraverso il taglio.
+    La capacità $u(S,N \setminus S)$ somma solo le capacità degli archi in avanti. Per $S=\{1,2,3\}$ vale $u_{2,4}+u_{3,5}=7$; aggiungendo la capacità dell'arco all'indietro $(4,3)$ si otterrebbe $9$, che non limita nulla. Un flusso su un arco all'indietro riporta unità in $S$ e abbassa il flusso netto attraverso il taglio.
 
 !!! chiave ""
 

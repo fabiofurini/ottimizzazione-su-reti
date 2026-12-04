@@ -58,11 +58,11 @@ title: "Unicità dell'albero ricoprente di costo minimo"
 
 !!! esempio "Esempio 2.9: pesi uguali sul grafo di riferimento"
 
-    - Poniamo $w_{12}=3$ invece di $4$, in modo che $w_{12}=w_{23}=3$. Il ciclo fondamentale di $\{1,2\}$ in $\tilde{F}$ è $1,3,2,1$, con $w_{23}=w_{12}$: per la <span style="color:#1971c2">[Proposizione 2.16](#box-24-mst-prop-ties)</span>(b), anche l'albero $\{1,2\},\{1,3\},\{3,4\},\{4,5\},\{5,6\}$ è ottimo, con peso $18$.
+    - Poniamo $w_{1,2}=3$ invece di $4$, in modo che $w_{1,2}=w_{2,3}=3$. Il ciclo fondamentale di $\{1,2\}$ in $\tilde{F}$ è $1,3,2,1$, con $w_{2,3}=w_{1,2}$: per la <span style="color:#1971c2">[Proposizione 2.16](#box-24-mst-prop-ties)</span>(b), anche l'albero $\{1,2\},\{1,3\},\{3,4\},\{4,5\},\{5,6\}$ è ottimo, con peso $18$.
 
     - L'enumerazione conferma che questi sono gli unici due alberi ricoprenti di costo minimo. L'algoritmo di Kruskal, che esamina $\{1,2\}$ prima di $\{2,3\}$, restituisce quello con $\{1,2\}$.
 
-    - I pesi uguali non creano sempre più alberi ottimi: con $w_{35}=w_{46}=9$ l'albero $\tilde{F}$ è ancora l'unico albero ricoprente di costo minimo, perché ciascuno dei quattro spigoli fuori dall'albero resta strettamente il più pesante del suo ciclo.
+    - I pesi uguali non creano sempre più alberi ottimi: con $w_{3,5}=w_{4,6}=9$ l'albero $\tilde{F}$ è ancora l'unico albero ricoprente di costo minimo, perché ciascuno dei quattro spigoli fuori dall'albero resta strettamente il più pesante del suo ciclo.
 
 !!! chiave ""
 

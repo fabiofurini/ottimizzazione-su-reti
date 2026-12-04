@@ -157,14 +157,14 @@ title: "Il metodo dei potenziali"
     Nella prima iterazione i potenziali della base nord-ovest si ricavano da $\pi_7=0$, lungo l'albero:
 
     $$
-    \pi_2=\pi_7+c_{27}=2,\qquad \pi_3=\pi_7+c_{37}=6,\qquad \pi_5=\pi_2-c_{25}=-2,
+    \pi_2=\pi_7+c_{2,7}=2,\qquad \pi_3=\pi_7+c_{3,7}=6,\qquad \pi_5=\pi_2-c_{2,5}=-2,
     $$
 
     $$
-    \pi_6=\pi_2-c_{26}=0,\qquad \pi_1=\pi_5+c_{15}=7,\qquad \pi_4=\pi_1-c_{14}=6 .
+    \pi_6=\pi_2-c_{2,6}=0,\qquad \pi_1=\pi_5+c_{1,5}=7,\qquad \pi_4=\pi_1-c_{1,4}=6 .
     $$
 
-    Per esempio, $\bar{c}_{35}=c_{35}-\pi_3+\pi_5=1-6-2=-7$.
+    Per esempio, $\bar{c}_{3,5}=c_{3,5}-\pi_3+\pi_5=1-6-2=-7$.
 
     <div class="tabella" markdown="0"><table>
     <tr>
@@ -212,11 +212,11 @@ title: "Il metodo dei potenziali"
     </tr>
     </table></div>
 
-    - I costi ridotti negativi sono $\bar{c}_{35}=-7$, $\bar{c}_{16}=-5$, $\bar{c}_{17}=-4$, $\bar{c}_{36}=-2$; la cella $(3,5)$ entra in base.
+    - I costi ridotti negativi sono $\bar{c}_{3,5}=-7$, $\bar{c}_{1,6}=-5$, $\bar{c}_{1,7}=-4$, $\bar{c}_{3,6}=-2$; la cella $(3,5)$ entra in base.
 
     - Il ciclo è $\,(3,5)^{+},\ (3,7)^{-},\ (2,7)^{+},\ (2,5)^{-}$.
 
-    - Le celle con segno $-$ hanno $\bar{x}_{37}=30$ e $\bar{x}_{25}=5$: $\theta=5$, e la cella $(2,5)$ esce dalla base.
+    - Le celle con segno $-$ hanno $\bar{x}_{3,7}=30$ e $\bar{x}_{2,5}=5$: $\theta=5$, e la cella $(2,5)$ esce dalla base.
 
     - Il costo passa da $440$ a $440+5\cdot(-7)=405$.
 
@@ -272,11 +272,11 @@ title: "Il metodo dei potenziali"
     </tr>
     </table></div>
 
-    - I costi ridotti negativi sono $\bar{c}_{16}=-12$, $\bar{c}_{17}=-11$, $\bar{c}_{36}=-2$; la cella $(1,6)$ entra in base.
+    - I costi ridotti negativi sono $\bar{c}_{1,6}=-12$, $\bar{c}_{1,7}=-11$, $\bar{c}_{3,6}=-2$; la cella $(1,6)$ entra in base.
 
     - Il ciclo è $\,(1,6)^{+},\ (1,5)^{-},\ (3,5)^{+},\ (3,7)^{-},\ (2,7)^{+},\ (2,6)^{-}$.
 
-    - Le celle con segno $-$ hanno $\bar{x}_{15}=20$, $\bar{x}_{37}=25$ e $\bar{x}_{26}=15$: $\theta=15$, e la cella $(2,6)$ esce dalla base.
+    - Le celle con segno $-$ hanno $\bar{x}_{1,5}=20$, $\bar{x}_{3,7}=25$ e $\bar{x}_{2,6}=15$: $\theta=15$, e la cella $(2,6)$ esce dalla base.
 
     - Il costo passa da $405$ a $405+15\cdot(-12)=225$.
 
@@ -326,11 +326,11 @@ title: "Il metodo dei potenziali"
     </tr>
     </table></div>
 
-    - L'unico costo ridotto negativo è $\bar{c}_{17}=-11$: la cella $(1,7)$ entra in base.
+    - L'unico costo ridotto negativo è $\bar{c}_{1,7}=-11$: la cella $(1,7)$ entra in base.
 
     - Il ciclo è $\,(1,7)^{+},\ (1,5)^{-},\ (3,5)^{+},\ (3,7)^{-}$.
 
-    - Le celle con segno $-$ hanno $\bar{x}_{15}=5$ e $\bar{x}_{37}=10$: $\theta=5$, e la cella $(1,5)$ esce dalla base.
+    - Le celle con segno $-$ hanno $\bar{x}_{1,5}=5$ e $\bar{x}_{3,7}=10$: $\theta=5$, e la cella $(1,5)$ esce dalla base.
 
     - Il costo passa da $225$ a $225+5\cdot(-11)=170$.
 
@@ -380,11 +380,11 @@ title: "Il metodo dei potenziali"
     </tr>
     </table></div>
 
-    - L'unico costo ridotto negativo è $\bar{c}_{36}=-1$: la cella $(3,6)$ entra in base.
+    - L'unico costo ridotto negativo è $\bar{c}_{3,6}=-1$: la cella $(3,6)$ entra in base.
 
     - Il ciclo è $\,(3,6)^{+},\ (3,7)^{-},\ (1,7)^{+},\ (1,6)^{-}$.
 
-    - Le celle con segno $-$ hanno $\bar{x}_{37}=5$ e $\bar{x}_{16}=15$: $\theta=5$, e la cella $(3,7)$ esce dalla base.
+    - Le celle con segno $-$ hanno $\bar{x}_{3,7}=5$ e $\bar{x}_{1,6}=15$: $\theta=5$, e la cella $(3,7)$ esce dalla base.
 
     - Il costo passa da $170$ a $170+5\cdot(-1)=165$.
 
@@ -439,8 +439,8 @@ title: "Il metodo dei potenziali"
 - La soluzione ottima è
 
     $$
-    \tilde{x}_{14}=10,\quad \tilde{x}_{16}=10,\quad \tilde{x}_{17}=10,\quad \tilde{x}_{27}=30,\quad \tilde{x}_{35}=25,\quad
-    \tilde{x}_{36}=5, \qquad z(\mathrm{TP})=165 .
+    \tilde{x}_{1,4}=10,\quad \tilde{x}_{1,6}=10,\quad \tilde{x}_{1,7}=10,\quad \tilde{x}_{2,7}=30,\quad \tilde{x}_{3,5}=25,\quad
+    \tilde{x}_{3,6}=5, \qquad z(\mathrm{TP})=165 .
     $$
 
     Ogni cella fuori dalla base ha $\bar{c}_{ij}>0$, quindi per il <span style="color:#1971c2">[Teorema 7.10](#box-16-ta-th-opt)</span> l'ottimo è unico.
@@ -556,15 +556,15 @@ title: "Il metodo dei potenziali"
     </tr>
     </table></div>
 
-    - L'unico costo ridotto negativo è $\bar{c}_{34}=-10$: la cella $(3,4)$ entra in base.
+    - L'unico costo ridotto negativo è $\bar{c}_{3,4}=-10$: la cella $(3,4)$ entra in base.
 
     - Il ciclo è $\,(3,4)^{+},\ (3,5)^{-},\ (2,5)^{+},\ (2,4)^{-}$.
 
-    - Le celle con segno $-$ hanno $\bar{x}_{35}=5$ e $\bar{x}_{24}=0$: $\theta=0$, e la cella $(2,4)$ esce dalla base.
+    - Le celle con segno $-$ hanno $\bar{x}_{3,5}=5$ e $\bar{x}_{2,4}=0$: $\theta=0$, e la cella $(2,4)$ esce dalla base.
 
     - Il pivot è degenere: la soluzione e il suo costo $z=250$ non cambiano, cambia solo la base.
 
-    Nella seconda iterazione la base è cambiata, quindi sono cambiati anche i potenziali: ora $\bar{c}_{15}<0$.
+    Nella seconda iterazione la base è cambiata, quindi sono cambiati anche i potenziali: ora $\bar{c}_{1,5}<0$.
 
     <div class="tabella" markdown="0"><table>
     <tr>
@@ -607,11 +607,11 @@ title: "Il metodo dei potenziali"
     </tr>
     </table></div>
 
-    - L'unico costo ridotto negativo è $\bar{c}_{15}=-3$: la cella $(1,5)$ entra in base.
+    - L'unico costo ridotto negativo è $\bar{c}_{1,5}=-3$: la cella $(1,5)$ entra in base.
 
     - Il ciclo è $\,(1,5)^{+},\ (1,4)^{-},\ (3,4)^{+},\ (3,5)^{-}$.
 
-    - Le celle con segno $-$ hanno $\bar{x}_{14}=30$ e $\bar{x}_{35}=5$: $\theta=5$, e la cella $(3,5)$ esce dalla base.
+    - Le celle con segno $-$ hanno $\bar{x}_{1,4}=30$ e $\bar{x}_{3,5}=5$: $\theta=5$, e la cella $(3,5)$ esce dalla base.
 
     - Il costo passa da $250$ a $250+5\cdot(-3)=235$.
 

@@ -311,7 +311,7 @@
       if (t === "rel") {
         const { i, j, w, prima, nuovo, agg } = P;
         if (P.permanente) return `${j} \\text{ ${T("è permanente: l'arco", "is permanent: the arc")} } (${i},${j}) \\text{ ${T("non si usa", "is not used")}}`;
-        return `d(${i}) + d_{${i}${j}} = ${somma(P.d[i], w)} = ${nuovo} ` +
+        return `d(${i}) + d_{${i},${j}} = ${somma(P.d[i], w)} = ${nuovo} ` +
           (agg ? `< d(${j}) = ${vTex(prima)} \\;\\Rightarrow\\; d(${j}) := ${nuovo},\\ ${PRED}(${j}) := ${i}` : `\\ge d(${j}) = ${vTex(prima)}`);
       }
       if (t === "bf") {
@@ -589,9 +589,9 @@
       const S = mfStato(st), { R, P } = S, A = R.A, t = P.tipo;
       if (t === "init") return `x_{ij} = 0 \\ \\ \\forall (i,j) \\in A, \\quad v = 0`;
       if (t === "cammino") return `P = ${camminoTex(P.cammino)}`;
-      if (t === "collo") return `\\delta = \\min\\{${P.cammino.map((e) => `r_{${e.da}${e.a}}`).join(",\\ ")}\\} = \\min\\{${P.cammino.map((e) => e.r).join(",\\ ")}\\} = ${P.delta}`;
-      if (t === "agg") return P.cammino.map((e) => (e.dir > 0 ? `x_{${e.da}${e.a}} = ${P.prima[e.q]} + ${P.delta}` : `x_{${e.a}${e.da}} = ${P.prima[e.q]} - ${P.delta}`)).join(",\\ ") + `, \\quad v = ${P.v}`;
-      return `v = ${P.v} = u(S, N \\setminus S) = ${P.avanti.map((q) => `u_{${A[q][0]}${A[q][1]}}`).join(" + ")} = ${P.cap}`;
+      if (t === "collo") return `\\delta = \\min\\{${P.cammino.map((e) => `r_{${e.da},${e.a}}`).join(",\\ ")}\\} = \\min\\{${P.cammino.map((e) => e.r).join(",\\ ")}\\} = ${P.delta}`;
+      if (t === "agg") return P.cammino.map((e) => (e.dir > 0 ? `x_{${e.da},${e.a}} = ${P.prima[e.q]} + ${P.delta}` : `x_{${e.a},${e.da}} = ${P.prima[e.q]} - ${P.delta}`)).join(",\\ ") + `, \\quad v = ${P.v}`;
+      return `v = ${P.v} = u(S, N \\setminus S) = ${P.avanti.map((q) => `u_{${A[q][0]},${A[q][1]}}`).join(" + ")} = ${P.cap}`;
     },
     letture(p, st) {
       const S = mfStato(st), { R, P, modo } = S, A = R.A, C = M.COL(st), t = P.tipo;

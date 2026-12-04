@@ -47,13 +47,13 @@ title: "Degenerazione e alberi fortemente ammissibili"
     </tr>
     <tr>
     <td><span class="arithmatex">\((1,3)\)</span></td>
-    <td><span class="arithmatex">\(4=u_{13}\)</span></td>
+    <td><span class="arithmatex">\(4=u_{1,3}\)</span></td>
     <td><span class="arithmatex">\(3,1,2,4,6\)</span>: l'arco punta in senso opposto alla radice</td>
     <td>sì</td>
     </tr>
     <tr>
     <td><span class="arithmatex">\((3,5)\)</span></td>
-    <td><span class="arithmatex">\(4=u_{35}\)</span></td>
+    <td><span class="arithmatex">\(4=u_{3,5}\)</span></td>
     <td><span class="arithmatex">\(3,5,4,6\)</span>: l'arco punta verso la radice</td>
     <td>no</td>
     </tr>

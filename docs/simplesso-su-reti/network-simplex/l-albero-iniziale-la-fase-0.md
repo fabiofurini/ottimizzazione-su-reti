@@ -177,7 +177,7 @@ title: "L'albero iniziale: la Fase 0"
 
     - La Fase 0 termina con $z_0=0$, l'albero $(1,2)$, $(1,3)$, $(1,7)$, $(3,5)$, $(4,6)$, $(5,4)$ e $U=\{(2,4)\}$. Tutti i potenziali di $N$ valgono $1$, quindi $\bar{c}^0_{ij}=0$ su ogni arco tranne $(7,4)$ e $(7,6)$, che hanno $\bar{c}^0_{ij}=2$ e sono fissati.
 
-    Con i costi $c_{ij}$ la soluzione ad albero costa $74$. Gli archi $(7,4)$ e $(7,6)$ hanno costi ridotti $-10$ e $-15$, ma sono fissati: l'unico arco che può entrare è $(5,6)$, con $\bar{c}_{56}=-7$. La sua capacità residua $u_{56}=2$ è la minima lungo il suo ciclo, quindi $(5,6)$ stesso è l'arco uscente e passa in $U$, e il costo diventa $74-2 \cdot 7=60$: l'ottimo dell'<span style="color:#1971c2">[Esempio 8.7](un-esempio-con-capacita-e-un-pivot-degenere.md#box-26-ns-ex-b)</span>. Se $(7,6)$ potesse entrare, $3$ unità viaggerebbero da $1$ a $6$ attraverso il nodo artificiale, a costo $29$: non sarebbe un flusso di $G$.
+    Con i costi $c_{ij}$ la soluzione ad albero costa $74$. Gli archi $(7,4)$ e $(7,6)$ hanno costi ridotti $-10$ e $-15$, ma sono fissati: l'unico arco che può entrare è $(5,6)$, con $\bar{c}_{5,6}=-7$. La sua capacità residua $u_{5,6}=2$ è la minima lungo il suo ciclo, quindi $(5,6)$ stesso è l'arco uscente e passa in $U$, e il costo diventa $74-2 \cdot 7=60$: l'ottimo dell'<span style="color:#1971c2">[Esempio 8.7](un-esempio-con-capacita-e-un-pivot-degenere.md#box-26-ns-ex-b)</span>. Se $(7,6)$ potesse entrare, $3$ unità viaggerebbero da $1$ a $6$ attraverso il nodo artificiale, a costo $29$: non sarebbe un flusso di $G$.
 
 !!! chiave ""
 

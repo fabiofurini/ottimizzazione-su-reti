@@ -104,7 +104,7 @@ title: "Il problema di trasporto"
 
     ![Figura 1](../../img/transportation-and-assignment/fig01.svg){ .fig loading=lazy  }
 
-    Le quantità proporzionali $x_{ij}=a_i\,d_j/90$ della <span style="color:#1971c2">[Proposizione 7.2](#box-2-ta-prop-exist)</span> sono ammissibili, per esempio $x_{14}=30 \cdot 10/90=\frac{10}{3}$, ma frazionarie; i vertici della regione ammissibile sono interi.
+    Le quantità proporzionali $x_{ij}=a_i\,d_j/90$ della <span style="color:#1971c2">[Proposizione 7.2](#box-2-ta-prop-exist)</span> sono ammissibili, per esempio $x_{1,4}=30 \cdot 10/90=\frac{10}{3}$, ma frazionarie; i vertici della regione ammissibile sono interi.
 
 ## 7.1.2 Istanze non bilanciate
 
@@ -123,8 +123,8 @@ title: "Il problema di trasporto"
     - La soluzione ottima, calcolata con Gurobi, è unica:
 
         $$
-        \tilde{x}_{14}=10,~ \tilde{x}_{16}=15,~ \tilde{x}_{17}=10,~ \tilde{x}_{18}=5,~ \tilde{x}_{27}=30,~ \tilde{x}_{35}=25,~
-        \tilde{x}_{38}=5,
+        \tilde{x}_{1,4}=10,~ \tilde{x}_{1,6}=15,~ \tilde{x}_{1,7}=10,~ \tilde{x}_{1,8}=5,~ \tilde{x}_{2,7}=30,~ \tilde{x}_{3,5}=25,~
+        \tilde{x}_{3,8}=5,
         $$
 
         con costo $155$. I magazzini $1$ e $3$ tengono $5$ unità ciascuno, e il magazzino $2$ spedisce tutta la sua offerta.
@@ -169,15 +169,15 @@ title: "Il problema di trasporto"
 
     - Le distanze sono $\tilde{d}(1,4)=7$ lungo $1,2,4$, $\tilde{d}(1,6)=8$ lungo $1,3,5,6$, $\tilde{d}(2,4)=5$ lungo $2,4$, e $\tilde{d}(2,6)=10$ lungo $2,4,6$.
 
-    - L'istanza di trasporto $2 \times 2$ ha $a_1=5$, $a_2=2$, $d_4=3$, $d_6=4$. Con $y_{24}=t \in [0,2]$ le altre quantità sono $y_{14}=3-t$, $y_{16}=2+t$, $y_{26}=2-t$, e il costo è
+    - L'istanza di trasporto $2 \times 2$ ha $a_1=5$, $a_2=2$, $d_4=3$, $d_6=4$. Con $y_{2,4}=t \in [0,2]$ le altre quantità sono $y_{1,4}=3-t$, $y_{1,6}=2+t$, $y_{2,6}=2-t$, e il costo è
 
         $$
         7(3-t)+8(2+t)+5t+10(2-t)=57-4t,
         $$
 
-        minimo per $t=2$: $y_{14}=1$, $y_{16}=4$, $y_{24}=2$, $y_{26}=0$, con costo $49$.
+        minimo per $t=2$: $y_{1,4}=1$, $y_{1,6}=4$, $y_{2,4}=2$, $y_{2,6}=0$, con costo $49$.
 
-    - Lungo i cammini minimi si ottiene il flusso $x_{12}=1$, $x_{13}=4$, $x_{24}=3$, $x_{35}=4$, $x_{56}=4$ (blu), di costo $49$, l'ottimo calcolato da Gurobi. Con le capacità del Capitolo 4 questo flusso non è ammissibile, perché l'arco $(5,6)$ ha capacità $2$, e l'ottimo è $60$.
+    - Lungo i cammini minimi si ottiene il flusso $x_{1,2}=1$, $x_{1,3}=4$, $x_{2,4}=3$, $x_{3,5}=4$, $x_{5,6}=4$ (blu), di costo $49$, l'ottimo calcolato da Gurobi. Con le capacità del Capitolo 4 questo flusso non è ammissibile, perché l'arco $(5,6)$ ha capacità $2$, e l'ottimo è $60$.
 
     ![Figura 2](../../img/transportation-and-assignment/fig02.svg){ .fig loading=lazy  }
 

@@ -92,7 +92,7 @@ title: "Circolazioni e loro scomposizione"
     quindi $\vet{y}$ è positivo su otto archi di $G(\vet{x}^0)$: gli archi in avanti $(1,2)$ e $(5,6)$, con $y=1$, e gli archi all'indietro
 
     $$
-    y_{31}=1, \qquad y_{23}=1, \qquad y_{53}=1, \qquad y_{34}=1, \qquad y_{64}=1, \qquad y_{45}=2 .
+    y_{3,1}=1, \qquad y_{2,3}=1, \qquad y_{5,3}=1, \qquad y_{3,4}=1, \qquad y_{6,4}=1, \qquad y_{4,5}=2 .
     $$
 
     Seguiamo la dimostrazione del <span style="color:#1971c2">[Lemma 6.5](#box-6-mc-lem-decomp)</span>, partendo ogni volta dal primo arco con $y>0$ in ordine lessicografico e lasciando ogni nodo lungo il suo arco con $y>0$ di testa più piccola:

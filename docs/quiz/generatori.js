@@ -219,7 +219,7 @@
     }
     return { ordine: ord, F: F };
   }
-  function testoSpigoli(E) { return E.map(function (e) { return M("w_{" + e[0] + e[1] + "}=" + e[2]); }).join(", "); }
+  function testoSpigoli(E) { return E.map(function (e) { return M("w_{" + e[0] + "," + e[1] + "}=" + e[2]); }).join(", "); }
 
   // ------------------------------------------------------------------ 4. Kruskal: peso dell'albero ricoprente di costo minimo
   GEN.push({
@@ -321,7 +321,7 @@
     }
     return range(1, n).map(function (j) { return d[j] === undefined ? INF : d[j]; });
   }
-  function testoArchiPesati(A, sim) { return A.map(function (a) { return M(sim + "_{" + a[0] + a[1] + "}=" + a[2]); }).join(", "); }
+  function testoArchiPesati(A, sim) { return A.map(function (a) { return M(sim + "_{" + a[0] + "," + a[1] + "}=" + a[2]); }).join(", "); }
 
   // ------------------------------------------------------------------ 6. Dijkstra: distanze
   GEN.push({
@@ -431,7 +431,7 @@
         return pacchetto(sc, function (v) { return M(vec(v)); },
           T(l, "Una rete con nodi $1,\\dots,5$ ha gli archi ", "A network with nodes $1,\\dots,5$ has the arcs ") + arcs.map(function (a) { return M(arc(a)); }).join(", ") +
           T(l, ", bilanci $\\vet{b}=" + vec(b) + "$ e i limiti inferiori ", ", balances $\\vet{b}=" + vec(b) + "$ and the lower bounds ") +
-          lb.map(function (a) { return M("l_{" + a[0] + a[1] + "}=" + a[2]); }).join(T(l, " e ", " and ")) +
+          lb.map(function (a) { return M("l_{" + a[0] + "," + a[1] + "}=" + a[2]); }).join(T(l, " e ", " and ")) +
           T(l, " (gli altri sono nulli). Con la sostituzione $\\vet{x}=\\vet{l}+\\vet{x}'$, quali sono i bilanci $\\vet{b}'=\\vet{b}-\\mat{B}\\vet{l}$ ($\\mat{B}$: matrice di incidenza, $+1$ nella coda e $-1$ nella testa)?",
             " (the others are zero). With the substitution $\\vet{x}=\\vet{l}+\\vet{x}'$, what are the balances $\\vet{b}'=\\vet{b}-\\mat{B}\\vet{l}$ ($\\mat{B}$: incidence matrix, $+1$ in the tail and $-1$ in the head)?"),
           T(l, "La coda di $(i,j)$ perde $l_{ij}$ unità di bilancio e la testa le guadagna: $\\vet{b}'=" + vec(giusto) + "$.",
@@ -493,7 +493,7 @@
           tab + T(l, ". Con i costi ridotti $\\bar{c}_{ij}=c_{ij}-\\pi_i+\\pi_j$, quale arco viola le condizioni degli scarti complementari ($\\bar{c}_{ij}>0 \\Rightarrow x_{ij}=0$, $\\bar{c}_{ij}<0 \\Rightarrow x_{ij}=u_{ij}$)?",
             ". With the reduced costs $\\bar{c}_{ij}=c_{ij}-\\pi_i+\\pi_j$, which arc violates the complementary slackness conditions ($\\bar{c}_{ij}>0 \\Rightarrow x_{ij}=0$, $\\bar{c}_{ij}<0 \\Rightarrow x_{ij}=u_{ij}$)?"),
           T(l, "Costi ridotti $\\bar{c}_{ij}=c_{ij}-\\pi_i+\\pi_j$: ", "Reduced costs $\\bar{c}_{ij}=c_{ij}-\\pi_i+\\pi_j$: ") +
-          A.map(function (a) { return M("\\bar{c}_{" + a[0] + a[1] + "}=" + (a[2] - pi[a[0] - 1] + pi[a[1] - 1])); }).join(", ") +
+          A.map(function (a) { return M("\\bar{c}_{" + a[0] + "," + a[1] + "}=" + (a[2] - pi[a[0] - 1] + pi[a[1] - 1])); }).join(", ") +
           T(l, ". Solo " + M(arc(A[viola])) + " ha un costo ridotto non nullo senza stare al limite giusto.", ". Only " + M(arc(A[viola])) + " has a nonzero reduced cost without sitting at the right bound."),
           { pi: pi, A: A });
       });
@@ -541,7 +541,7 @@
     }
     return null;
   }
-  function testoCapacita(A) { return A.map(function (a) { return M("u_{" + a[0] + a[1] + "}=" + a[2]); }).join(", "); }
+  function testoCapacita(A) { return A.map(function (a) { return M("u_{" + a[0] + "," + a[1] + "}=" + a[2]); }).join(", "); }
   function somma(a) { return a.reduce(function (s, v) { return s + v; }, 0); }
 
   // ------------------------------------------------------------------ 12. capacità di un taglio
@@ -608,7 +608,7 @@
           T(l, ". Quanto vale il collo di bottiglia $\\delta$ (minima capacità residua degli archi) del cammino aumentante " + M(seq(nodiP)) + " della rete residua $G(\\vet{x})$?",
             ". What is the bottleneck $\\delta$ (minimum residual capacity of its arcs) of the augmenting path " + M(seq(nodiP)) + " of the residual network $G(\\vet{x})$?"),
           T(l, "Capacità residue lungo il cammino: ", "Residual capacities along the path: ") +
-          P.map(function (r) { return M("r_{" + r[0] + r[1] + "}=" + r[2]) + (r[4] === -1 ? T(l, " (all'indietro, $=x_{" + r[1] + r[0] + "}$)", " (backward, $=x_{" + r[1] + r[0] + "}$)") : ""); }).join(", ") +
+          P.map(function (r) { return M("r_{" + r[0] + "," + r[1] + "}=" + r[2]) + (r[4] === -1 ? T(l, " (all'indietro, $=x_{" + r[1] + "," + r[0] + "}$)", " (backward, $=x_{" + r[1] + "," + r[0] + "}$)") : ""); }).join(", ") +
           T(l, "; il minimo è $\\delta=" + dl + "$. Un arco all'indietro ha $r_{ji}=x_{ij}$, non $u_{ij}$.", "; the minimum is $\\delta=" + dl + "$. A backward arc has $r_{ji}=x_{ij}$, not $u_{ij}$."),
           { n: n, A: A, x: x, P: nodiP });
       });
@@ -1000,7 +1000,7 @@
         if (!sc) return null;
         return pacchetto(sc, function (v) { return M(vec(v)); },
           T(l, "L'albero ricoprente $T$ di una rete con nodi $1,\\dots,5$ ha gli archi con costi ", "The spanning tree $T$ of a network with nodes $1,\\dots,5$ has the arcs with costs ") +
-          Tr.map(function (a, k) { return M("c_{" + a[0] + a[1] + "}=" + c[k]); }).join(", ") +
+          Tr.map(function (a, k) { return M("c_{" + a[0] + "," + a[1] + "}=" + c[k]); }).join(", ") +
           T(l, ". Quali sono i potenziali $\\vet{\\pi}$ dell'albero, con $\\bar{c}_{ij}=c_{ij}-\\pi_i+\\pi_j=0$ sugli archi di $T$ e radice $\\pi_5=0$?",
             ". What are the potentials $\\vet{\\pi}$ of the tree, with $\\bar{c}_{ij}=c_{ij}-\\pi_i+\\pi_j=0$ on the arcs of $T$ and root $\\pi_5=0$?"),
           T(l, "$\\pi_i$ è il costo del cammino nell'albero da $i$ alla radice, con $+c_{ij}$ sugli archi percorsi dalla coda alla testa e $-c_{ij}$ sugli altri: $\\vet{\\pi}=" + vec(pi) + "$.",
@@ -1077,7 +1077,7 @@
         if (!sc) return null;
         return pacchetto(sc, function (v) { return T(l, "entra ", "enters ") + M("(" + v[0] + "," + v[1] + ")") + T(l, ", esce ", ", leaves ") + M("(" + v[2] + "," + v[3] + ")") + T(l, ", costo ", ", cost ") + M(v[4]); },
           T(l, "Una rete senza capacità ha nodi $1,\\dots,5$, bilanci $\\vet{b}=" + vec(b) + "$ e gli archi con costi ", "An uncapacitated network has nodes $1,\\dots,5$, balances $\\vet{b}=" + vec(b) + "$ and the arcs with costs ") +
-          A.map(function (a) { return M("c_{" + a[0] + a[1] + "}=" + a[2]); }).join(", ") +
+          A.map(function (a) { return M("c_{" + a[0] + "," + a[1] + "}=" + a[2]); }).join(", ") +
           T(l, ". L'albero corrente è $T=\\{", ". The current tree is $T=\\{") + Tr.map(function (k) { return arc(A[k]); }).join(",") +
           T(l, "\\}$ (radice $5$, gli altri archi in $L$), con soluzione ad albero di costo $" + z + "$. Si fa un pivot del simplesso su reti (potenziali con $\\pi_5=0$, $\\bar{c}_{ij}=c_{ij}-\\pi_i+\\pi_j$; entra, fra gli archi di $L$ con $\\bar{c}_{ij}<0$, quello con il massimo $|\\bar{c}_{ij}|$). Quali sono l'arco entrante, l'arco uscente e il nuovo costo?",
             "\\}$ (root $5$, the other arcs in $L$), with a tree solution of cost $" + z + "$. Perform one pivot of the network simplex (potentials with $\\pi_5=0$, $\\bar{c}_{ij}=c_{ij}-\\pi_i+\\pi_j$; among the arcs of $L$ with $\\bar{c}_{ij}<0$, the one with the largest $|\\bar{c}_{ij}|$ enters). What are the entering arc, the leaving arc and the new cost?"),
@@ -1377,7 +1377,7 @@
         if (!sc) return null;
         return pacchetto(sc, function (w) { return M(w); },
           T(l, "Il grafo orientato con nodi $1,\\dots,5$ ha gli archi con i valori ", "The directed graph with nodes $1,\\dots,5$ has the arcs with the values ") +
-          arcs.map(function (a, k) { return M("x_{" + a[0] + a[1] + "}=" + x[k]); }).join(", ") +
+          arcs.map(function (a, k) { return M("x_{" + a[0] + "," + a[1] + "}=" + x[k]); }).join(", ") +
           T(l, ". Sia $\\mat{B}$ la sua matrice di incidenza nodo–arco ($+1$ nella riga della coda, $-1$ in quella della testa di ogni arco). Quanto vale la componente $" + v + "$ del vettore $\\mat{B}\\vet{x}$?",
             ". Let $\\mat{B}$ be its node–arc incidence matrix ($+1$ in the row of the tail, $-1$ in that of the head of every arc). What is component $" + v + "$ of the vector $\\mat{B}\\vet{x}$?"),
           T(l, "La riga $" + v + "$ di $\\mat{B}\\vet{x}$ è ciò che esce dal nodo meno ciò che vi entra: $" + out + "-" + inn + "=" + (out - inn) + "$. Con il segno opposto si ottiene entrante meno uscente.",
@@ -1497,11 +1497,11 @@
         if (!sc) return null;
         return pacchetto(sc, function (w) { return M(w); },
           T(l, "Nel simplesso su reti, l'albero ricoprente $T$ di una rete con nodi $1,\\dots,5$ ha gli archi con costi ", "In the network simplex, the spanning tree $T$ of a network with nodes $1,\\dots,5$ has the arcs with costs ") +
-          Tr.map(function (a, t) { return M("c_{" + a[0] + a[1] + "}=" + c[t]); }).join(", ") +
-          T(l, ". I potenziali dell'albero hanno $\\pi_5=0$ e $\\bar{c}_{ij}=c_{ij}-\\pi_i+\\pi_j=0$ sugli archi di $T$. Quanto vale il costo ridotto dell'arco fuori base $(" + k + "," + q + ")$, che ha costo $c_{" + k + q + "}=" + ce + "$?",
-            ". The tree potentials have $\\pi_5=0$ and $\\bar{c}_{ij}=c_{ij}-\\pi_i+\\pi_j=0$ on the arcs of $T$. What is the reduced cost of the nonbasic arc $(" + k + "," + q + ")$, whose cost is $c_{" + k + q + "}=" + ce + "$?"),
-          T(l, "Potenziali $\\vet{\\pi}=" + vec(pi) + "$ (costo del cammino nell'albero verso la radice); quindi $\\bar{c}_{" + k + q + "}=" + ce + "-(" + pi[k - 1] + ")+(" + pi[q - 1] + ")=" + cb + "$, il costo del ciclo fondamentale dell'arco.",
-            "Potentials $\\vet{\\pi}=" + vec(pi) + "$ (cost of the tree path to the root); hence $\\bar{c}_{" + k + q + "}=" + ce + "-(" + pi[k - 1] + ")+(" + pi[q - 1] + ")=" + cb + "$, the cost of the arc's fundamental cycle."),
+          Tr.map(function (a, t) { return M("c_{" + a[0] + "," + a[1] + "}=" + c[t]); }).join(", ") +
+          T(l, ". I potenziali dell'albero hanno $\\pi_5=0$ e $\\bar{c}_{ij}=c_{ij}-\\pi_i+\\pi_j=0$ sugli archi di $T$. Quanto vale il costo ridotto dell'arco fuori base $(" + k + "," + q + ")$, che ha costo $c_{" + k + "," + q + "}=" + ce + "$?",
+            ". The tree potentials have $\\pi_5=0$ and $\\bar{c}_{ij}=c_{ij}-\\pi_i+\\pi_j=0$ on the arcs of $T$. What is the reduced cost of the nonbasic arc $(" + k + "," + q + ")$, whose cost is $c_{" + k + "," + q + "}=" + ce + "$?"),
+          T(l, "Potenziali $\\vet{\\pi}=" + vec(pi) + "$ (costo del cammino nell'albero verso la radice); quindi $\\bar{c}_{" + k + "," + q + "}=" + ce + "-(" + pi[k - 1] + ")+(" + pi[q - 1] + ")=" + cb + "$, il costo del ciclo fondamentale dell'arco.",
+            "Potentials $\\vet{\\pi}=" + vec(pi) + "$ (cost of the tree path to the root); hence $\\bar{c}_{" + k + "," + q + "}=" + ce + "-(" + pi[k - 1] + ")+(" + pi[q - 1] + ")=" + cb + "$, the cost of the arc's fundamental cycle."),
           { n: n, T: Tr, c: c, e: [k, q, ce] });
       });
     }
@@ -1607,11 +1607,11 @@
         function lista(st) { return A.filter(function (a) { return a[3] === st; }).map(function (a) { return arc(a); }).join(","); }
         return pacchetto(sc, function (w) { return M(arc(w)); },
           T(l, "Nel simplesso su reti per il flusso di costo minimo, una rete con nodi $1,\\dots,5$ ha gli archi con costi ", "In the network simplex for minimum cost flow, a network with nodes $1,\\dots,5$ has the arcs with costs ") +
-          A.map(function (a) { return M("c_{" + a[0] + a[1] + "}=" + a[2]); }).join(", ") +
+          A.map(function (a) { return M("c_{" + a[0] + "," + a[1] + "}=" + a[2]); }).join(", ") +
           T(l, ". La struttura ad albero corrente ha $T=\\{" + lista(1) + "\\}$ (radice $5$, $\\pi_5=0$), $L=\\{" + lista(0) + "\\}$ (fuori base a flusso $0$) e $U=\\{" + lista(2) + "\\}$ (fuori base alla capacità). Con $\\bar{c}_{ij}=c_{ij}-\\pi_i+\\pi_j$, entra l'arco ammissibile ($L$ con $\\bar{c}_{ij}<0$, oppure $U$ con $\\bar{c}_{ij}>0$) con il massimo $|\\bar{c}_{ij}|$. Quale arco entra?",
             ". The current tree structure has $T=\\{" + lista(1) + "\\}$ (root $5$, $\\pi_5=0$), $L=\\{" + lista(0) + "\\}$ (nonbasic at flow $0$) and $U=\\{" + lista(2) + "\\}$ (nonbasic at capacity). With $\\bar{c}_{ij}=c_{ij}-\\pi_i+\\pi_j$, the eligible arc ($L$ with $\\bar{c}_{ij}<0$, or $U$ with $\\bar{c}_{ij}>0$) with the largest $|\\bar{c}_{ij}|$ enters. Which arc enters?"),
-          T(l, "Potenziali $\\vet{\\pi}=" + vec(pi) + "$; costi ridotti fuori base: " + fuori.map(function (f) { return M("\\bar{c}_{" + f.a[0] + f.a[1] + "}=" + f.cb); }).join(", ") + ". Entra " + M(arc(elig[0].a)) + ". Un arco di $U$ con $\\bar{c}<0$ o di $L$ con $\\bar{c}>0$ è già nella posizione migliore.",
-            "Potentials $\\vet{\\pi}=" + vec(pi) + "$; nonbasic reduced costs: " + fuori.map(function (f) { return M("\\bar{c}_{" + f.a[0] + f.a[1] + "}=" + f.cb); }).join(", ") + ". " + M(arc(elig[0].a)) + " enters. An arc of $U$ with $\\bar{c}<0$ or of $L$ with $\\bar{c}>0$ is already in its best position."),
+          T(l, "Potenziali $\\vet{\\pi}=" + vec(pi) + "$; costi ridotti fuori base: " + fuori.map(function (f) { return M("\\bar{c}_{" + f.a[0] + "," + f.a[1] + "}=" + f.cb); }).join(", ") + ". Entra " + M(arc(elig[0].a)) + ". Un arco di $U$ con $\\bar{c}<0$ o di $L$ con $\\bar{c}>0$ è già nella posizione migliore.",
+            "Potentials $\\vet{\\pi}=" + vec(pi) + "$; nonbasic reduced costs: " + fuori.map(function (f) { return M("\\bar{c}_{" + f.a[0] + "," + f.a[1] + "}=" + f.cb); }).join(", ") + ". " + M(arc(elig[0].a)) + " enters. An arc of $U$ with $\\bar{c}<0$ or of $L$ with $\\bar{c}>0$ is already in its best position."),
           { n: n, A: A });
       });
     }

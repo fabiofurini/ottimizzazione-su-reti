@@ -313,7 +313,7 @@ title: "L'algoritmo dei cammini minimi successivi"
 
     - <em>Iterazione $1$.</em> I costi ridotti sono i costi. I nodi in deficit $4$ e $6$ sono a distanza $7$ e $8$: $t=4$, e $\delta=\min\{5,3,4,4\}=3$. Il nodo $6$ è più lontano di $t$ e il suo potenziale diminuisce di $7$, non di $8$.
 
-    - <em>Iterazione $2$.</em> Gli archi $(1,2)$, $(2,4)$ del primo cammino hanno ora costo ridotto $0$, e così i loro archi all'indietro. Il cammino $1,3,5,6$ ha costo ridotto $1$ e costo $8$; $\delta=\min\{2,4,4,4,2\}=2$ è fissato da $e_1$ e da $u_{56}$.
+    - <em>Iterazione $2$.</em> Gli archi $(1,2)$, $(2,4)$ del primo cammino hanno ora costo ridotto $0$, e così i loro archi all'indietro. Il cammino $1,3,5,6$ ha costo ridotto $1$ e costo $8$; $\delta=\min\{2,4,4,4,2\}=2$ è fissato da $e_1$ e da $u_{5,6}$.
 
     - <em>Iterazione $3$.</em> $s=2$, e $d(1)=0$ attraverso l'arco all'indietro $(2,1)$. Il cammino $2,4,6$ usa l'ultima unità di $(2,4)$.
 

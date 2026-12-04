@@ -65,7 +65,7 @@ title: "Cammini minimi nei grafi aciclici"
 
 !!! esempio "Esempio 3.6: un'istanza aciclica"
 
-    Invertendo l'arco $(4,3)$ del grafo di riferimento in $(3,4)$, con $d_{34}=1$, si ottiene un grafo aciclico. Gli diamo le lunghezze dell'<span style="color:#1971c2">[Esempio 3.1](problemi-di-cammino-minimo.md#box-2-sp-ex-ref)</span>, tranne $d_{54}=-3$ (in rosso).
+    Invertendo l'arco $(4,3)$ del grafo di riferimento in $(3,4)$, con $d_{3,4}=1$, si ottiene un grafo aciclico. Gli diamo le lunghezze dell'<span style="color:#1971c2">[Esempio 3.1](problemi-di-cammino-minimo.md#box-2-sp-ex-ref)</span>, tranne $d_{5,4}=-3$ (in rosso).
 
     ![Figura 3](../../img/shortest-paths/fig03.svg){ .fig loading=lazy  }
 

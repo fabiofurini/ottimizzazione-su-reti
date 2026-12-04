@@ -74,12 +74,12 @@ title: "Soluzioni di base"
 
     Nell'<span style="color:#1971c2">[Esempio 7.1](il-problema-di-trasporto.md#box-3-ta-ex-tp)</span> una base ha $m+n-1=3+4-1=6$ celle.
 
-    - Le celle $(1,4)$, $(1,5)$, $(2,4)$, $(2,5)$, $(3,6)$, $(3,7)$ non sono una base: $(1,4)$, $(2,4)$, $(2,5)$, $(1,5)$ formano il ciclo $1,4,2,5,1$, e infatti $\mat{A}_{14}-\mat{A}_{24}+\mat{A}_{25}-\mat{A}_{15}=\vet{0}$ per le loro colonne $\mat{A}_{ij}$.
+    - Le celle $(1,4)$, $(1,5)$, $(2,4)$, $(2,5)$, $(3,6)$, $(3,7)$ non sono una base: $(1,4)$, $(2,4)$, $(2,5)$, $(1,5)$ formano il ciclo $1,4,2,5,1$, e infatti $\mat{A}_{1,4}-\mat{A}_{2,4}+\mat{A}_{2,5}-\mat{A}_{1,5}=\vet{0}$ per le loro colonne $\mat{A}_{ij}$.
 
-    - Le celle $(1,4)$, $(1,5)$, $(1,6)$, $(1,7)$, $(2,7)$, $(3,7)$ formano un albero ricoprente. Le sue foglie $2,3,4,5,6$ fissano $x_{27}=30$, $x_{37}=30$, $x_{14}=10$, $x_{15}=25$, $x_{16}=15$; poi la riga dell'origine $1$ dà
+    - Le celle $(1,4)$, $(1,5)$, $(1,6)$, $(1,7)$, $(2,7)$, $(3,7)$ formano un albero ricoprente. Le sue foglie $2,3,4,5,6$ fissano $x_{2,7}=30$, $x_{3,7}=30$, $x_{1,4}=10$, $x_{1,5}=25$, $x_{1,6}=15$; poi la riga dell'origine $1$ dà
 
         $$
-        x_{17}=30-10-25-15=-20 .
+        x_{1,7}=30-10-25-15=-20 .
         $$
 
         La soluzione di base esiste, ma non è ammissibile.

@@ -468,11 +468,11 @@
           + `<p style="margin:.4em 0">\\(w(F) = ${P.z}\\)</p>`;
       }
       // Prim
-      if (k === 0) nota = T(`Passo 0: \\(S = \\{${S.r}\\}\\), \\(F = \\emptyset\\); \\(d(v) = w_{${S.r}v}\\) e \\(\\mathit{pred}(v) = ${S.r}\\) per i vicini di ${S.r}, \\(d(v) = +\\infty\\) per gli altri. A ogni iterazione entra in \\(S\\) il vertice con \\(d(v)\\) minimo (a pari merito l'indice più piccolo), con il lato \\(\\{\\mathit{pred}(v), v\\}\\), il più leggero del taglio \\(\\delta(S)\\).`,
-        `Step 0: \\(S = \\{${S.r}\\}\\), \\(F = \\emptyset\\); \\(d(v) = w_{${S.r}v}\\) and \\(\\mathit{pred}(v) = ${S.r}\\) for the neighbours of ${S.r}, \\(d(v) = +\\infty\\) for the others. At each iteration the vertex with minimum \\(d(v)\\) (ties: smallest index) enters \\(S\\), with the edge \\(\\{\\mathit{pred}(v), v\\}\\), the lightest of the cut \\(\\delta(S)\\).`);
+      if (k === 0) nota = T(`Passo 0: \\(S = \\{${S.r}\\}\\), \\(F = \\emptyset\\); \\(d(v) = w_{${S.r},v}\\) e \\(\\mathit{pred}(v) = ${S.r}\\) per i vicini di ${S.r}, \\(d(v) = +\\infty\\) per gli altri. A ogni iterazione entra in \\(S\\) il vertice con \\(d(v)\\) minimo (a pari merito l'indice più piccolo), con il lato \\(\\{\\mathit{pred}(v), v\\}\\), il più leggero del taglio \\(\\delta(S)\\).`,
+        `Step 0: \\(S = \\{${S.r}\\}\\), \\(F = \\emptyset\\); \\(d(v) = w_{${S.r},v}\\) and \\(\\mathit{pred}(v) = ${S.r}\\) for the neighbours of ${S.r}, \\(d(v) = +\\infty\\) for the others. At each iteration the vertex with minimum \\(d(v)\\) (ties: smallest index) enters \\(S\\), with the edge \\(\\{\\mathit{pred}(v), v\\}\\), the lightest of the cut \\(\\delta(S)\\).`);
       else {
         nota = T(`Iterazione ${k}: il minimo fuori da \\(S\\) è \\(d(${P.v}) = ${P.dv}\\): ${M.tinta(C.a, String(P.v))} entra in \\(S\\) e \\(F\\) riceve ${M.tinta(C.a, latoTxt(P.e))}. `, `Iteration ${k}: the minimum outside \\(S\\) is \\(d(${P.v}) = ${P.dv}\\): ${M.tinta(C.a, String(P.v))} enters \\(S\\) and \\(F\\) receives ${M.tinta(C.a, latoTxt(P.e))}. `);
-        nota += P.aggiornati.length ? T(`Etichette che scendono (\\(w_{${P.v}u} < d(u)\\)): ${P.aggiornati.map((v) => `\\(d(${v}) = ${P.d[v]}\\)`).join(", ")}, con \\(\\mathit{pred} = ${P.v}\\).`, `Labels that drop (\\(w_{${P.v}u} < d(u)\\)): ${P.aggiornati.map((v) => `\\(d(${v}) = ${P.d[v]}\\)`).join(", ")}, with \\(\\mathit{pred} = ${P.v}\\).`)
+        nota += P.aggiornati.length ? T(`Etichette che scendono (\\(w_{${P.v},u} < d(u)\\)): ${P.aggiornati.map((v) => `\\(d(${v}) = ${P.d[v]}\\)`).join(", ")}, con \\(\\mathit{pred} = ${P.v}\\).`, `Labels that drop (\\(w_{${P.v},u} < d(u)\\)): ${P.aggiornati.map((v) => `\\(d(${v}) = ${P.d[v]}\\)`).join(", ")}, with \\(\\mathit{pred} = ${P.v}\\).`)
           : T("Nessuna etichetta scende.", "No label drops.");
         if (k === K) nota += R.connesso ? T(` \\(S = V\\): STOP. ${M.tinta(C.blu, `Peso minimo \\(${R.z}\\)`)}.`, ` \\(S = V\\): STOP. ${M.tinta(C.blu, `Minimum weight \\(${R.z}\\)`)}.`) : T(" Restano vertici con \\(d = \\infty\\): il grafo non è connesso.", " Some vertices keep \\(d = \\infty\\): the graph is not connected.");
       }
@@ -486,8 +486,8 @@
         + `<p style="margin:.4em 0">\\(S = \\{${P.S.join(",")}\\}\\)` + (taglio.length ? T(`; taglio \\(\\delta(S)\\): ${taglio.map((a) => `\\(${lato(a)}\\)`).join(", ")}`, `; cut \\(\\delta(S)\\): ${taglio.map((a) => `\\(${lato(a)}\\)`).join(", ")}`) : "") + "</p>"
         + `<p style="margin:.4em 0">\\(F\\): ${P.F.length ? P.F.map((e) => `\\(${lato(e)}\\)`).join(", ") : "\\(\\emptyset\\)"}; \\(w(F) = ${P.z}\\)</p>`;
     },
-    domanda: T("Sul grafo di riferimento Kruskal e Prim danno lo stesso albero di peso 18: in che ordine entrano i lati? Perché Kruskal non esamina mai \\(\\{3,5\\}\\) e \\(\\{4,6\\}\\)? Con i pari merito \\(w_{12} = w_{23} = 3\\) quale albero sceglie ciascun algoritmo?",
-      "On the reference graph Kruskal and Prim give the same tree of weight 18: in which order do the edges enter? Why does Kruskal never scan \\(\\{3,5\\}\\) and \\(\\{4,6\\}\\)? With the ties \\(w_{12} = w_{23} = 3\\), which tree does each algorithm pick?"),
+    domanda: T("Sul grafo di riferimento Kruskal e Prim danno lo stesso albero di peso 18: in che ordine entrano i lati? Perché Kruskal non esamina mai \\(\\{3,5\\}\\) e \\(\\{4,6\\}\\)? Con i pari merito \\(w_{1,2} = w_{2,3} = 3\\) quale albero sceglie ciascun algoritmo?",
+      "On the reference graph Kruskal and Prim give the same tree of weight 18: in which order do the edges enter? Why does Kruskal never scan \\(\\{3,5\\}\\) and \\(\\{4,6\\}\\)? With the ties \\(w_{1,2} = w_{2,3} = 3\\), which tree does each algorithm pick?"),
   };
 
   window.GI_NO_A = { ricerca, RIC_ES, kruskal, prim, MST_ES };

@@ -145,31 +145,31 @@ title: "Basi e alberi ricoprenti"
     <tr>
     <td><span class="arithmatex">\(1\)</span></td>
     <td><span class="arithmatex">\((1,2)\)</span></td>
-    <td><span class="arithmatex">\(x_{12}=\hat{b}_1=1\)</span></td>
+    <td><span class="arithmatex">\(x_{1,2}=\hat{b}_1=1\)</span></td>
     <td><span class="arithmatex">\(\hat{b}_2=2+1=3\)</span></td>
     </tr>
     <tr>
     <td><span class="arithmatex">\(3\)</span></td>
     <td><span class="arithmatex">\((3,2)\)</span></td>
-    <td><span class="arithmatex">\(x_{32}=\hat{b}_3=0\)</span></td>
+    <td><span class="arithmatex">\(x_{3,2}=\hat{b}_3=0\)</span></td>
     <td><span class="arithmatex">\(\hat{b}_2=3+0=3\)</span></td>
     </tr>
     <tr>
     <td><span class="arithmatex">\(2\)</span></td>
     <td><span class="arithmatex">\((2,4)\)</span></td>
-    <td><span class="arithmatex">\(x_{24}=\hat{b}_2=3\)</span></td>
+    <td><span class="arithmatex">\(x_{2,4}=\hat{b}_2=3\)</span></td>
     <td><span class="arithmatex">\(\hat{b}_4=-3+3=0\)</span></td>
     </tr>
     <tr>
     <td><span class="arithmatex">\(5\)</span></td>
     <td><span class="arithmatex">\((5,4)\)</span></td>
-    <td><span class="arithmatex">\(x_{54}=\hat{b}_5=2\)</span></td>
+    <td><span class="arithmatex">\(x_{5,4}=\hat{b}_5=2\)</span></td>
     <td><span class="arithmatex">\(\hat{b}_4=0+2=2\)</span></td>
     </tr>
     <tr>
     <td><span class="arithmatex">\(4\)</span></td>
     <td><span class="arithmatex">\((4,6)\)</span></td>
-    <td><span class="arithmatex">\(x_{46}=\hat{b}_4=2\)</span></td>
+    <td><span class="arithmatex">\(x_{4,6}=\hat{b}_4=2\)</span></td>
     <td><span class="arithmatex">\(\hat{b}_6=-2+2=0\)</span></td>
     </tr>
     </table></div>

@@ -130,7 +130,7 @@ title: "L'algoritmo di Ford–Fulkerson"
 
     $$
     \begin{array}{c|ccccccccc}
-    \hline {k} & {x_{12}} & {x_{13}} & {x_{24}} & {x_{32}} & {x_{35}} & {x_{43}} & {x_{46}} & {x_{54}} & {x_{56}} \\
+    \hline {k} & {x_{1,2}} & {x_{1,3}} & {x_{2,4}} & {x_{3,2}} & {x_{3,5}} & {x_{4,3}} & {x_{4,6}} & {x_{5,4}} & {x_{5,6}} \\
     \hline {0} & {0} & {0} & {0} & {0} & {0} & {0} & {0} & {0} & {0} \\
     {1} & {2} & {0} & {2} & {0} & {2} & {2} & {0} & {0} & {2} \\
     {2} & {3} & {0} & {3} & {0} & {2} & {2} & {1} & {0} & {2} \\
@@ -145,7 +145,7 @@ title: "L'algoritmo di Ford–Fulkerson"
 
     - Dopo l'iterazione $2$ il flusso è $\bar{\vet{x}}$ dell'<span style="color:#1971c2">[Esempio 5.1](il-problema-del-flusso-massimo.md#box-2-mf-ex-ref)</span>, e l'iterazione $3$ è l'aumento dell'<span style="color:#1971c2">[Esempio 5.3](la-rete-residua.md#box-10-mf-ex-residual)</span>: l'arco all'indietro $(3,4)$ annulla le due unità inviate su $(4,3)$ nell'iterazione $1$.
 
-    - La sesta visita etichetta solo i nodi $1$ e $2$, e l'algoritmo si ferma: il flusso è $\tilde{\vet{x}}$ dell'<span style="color:#1971c2">[Esempio 5.5](il-teorema-flusso-massimo-taglio-minimo.md#box-13-mf-ex-maxflow)</span>, e $S=\{1,2\}$ dà il taglio minimo di capacità $u_{13}+u_{24}=7$.
+    - La sesta visita etichetta solo i nodi $1$ e $2$, e l'algoritmo si ferma: il flusso è $\tilde{\vet{x}}$ dell'<span style="color:#1971c2">[Esempio 5.5](il-teorema-flusso-massimo-taglio-minimo.md#box-13-mf-ex-maxflow)</span>, e $S=\{1,2\}$ dà il taglio minimo di capacità $u_{1,3}+u_{2,4}=7$.
 
     - L'algoritmo esegue $5$ aumenti, entro il limite $\tilde{v}=7$ del <span style="color:#1971c2">[Teorema 5.9](#box-14-mf-th-ff)</span>.
 

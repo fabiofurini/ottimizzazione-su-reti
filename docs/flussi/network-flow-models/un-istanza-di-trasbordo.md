@@ -71,9 +71,9 @@ title: "Un'istanza di trasbordo"
 
 1. I cinque archi blu $(1,2)$, $(1,3)$, $(3,5)$, $(4,6)$, $(5,4)$ formano un albero ricoprente. Imponiamo costo ridotto nullo su di essi, $\pi_i-\pi_j=c_{ij}$, e normalizziamo con $\pi_6=0$.
 
-2. Procedendo a ritroso dal nodo $6$: $\pi_4=\pi_6+c_{46}=5$, $\pi_5=\pi_4+c_{54}=10$, $\pi_3=\pi_5+c_{35}=13$, $\pi_1=\pi_3+c_{13}=15$ e $\pi_2=\pi_1-c_{12}=13$.
+2. Procedendo a ritroso dal nodo $6$: $\pi_4=\pi_6+c_{4,6}=5$, $\pi_5=\pi_4+c_{5,4}=10$, $\pi_3=\pi_5+c_{3,5}=13$, $\pi_1=\pi_3+c_{1,3}=15$ e $\pi_2=\pi_1-c_{1,2}=13$.
 
-3. Il potenziale $\pi_i$ è il costo del cammino nell'albero da $i$ a $6$: per esempio, $\pi_1=c_{13}+c_{35}+c_{54}+ c_{46}=2+3+5+5=15$.
+3. Il potenziale $\pi_i$ è il costo del cammino nell'albero da $i$ a $6$: per esempio, $\pi_1=c_{1,3}+c_{3,5}+c_{5,4}+ c_{4,6}=2+3+5+5=15$.
 
 <a id="box-30-nf-ex-cert"></a>
 
@@ -124,9 +124,9 @@ title: "Un'istanza di trasbordo"
 
     - Il valore duale è $\sum_{i \in N} b_i\pi_i-\sum_{(i,j) \in A} u_{ij}\alpha_{ij}=86-26=60$, uguale al costo di $\tilde{\vet{x}}$. I potenziali coincidono con i valori duali restituiti da Gurobi, traslati in modo che $\pi_6=0$.
 
-- <strong>Unicità.</strong> Ogni flusso ottimo ha gap nullo con $(\vet{\pi},\vet{\alpha})$, quindi per il <span style="color:#1971c2">[Teorema 4.19](il-modello-duale-e-i-costi-ridotti.md#box-26-nf-th-gap)</span> ha $x_{32}=x_{43}=0$, $x_{24}=4$ e $x_{56}=2$. Il flusso sui cinque archi dell'albero è allora fissato dalla conservazione, perché le loro colonne sono linearmente indipendenti: $\tilde{\vet{x}}$ è l'unico flusso ottimo.
+- <strong>Unicità.</strong> Ogni flusso ottimo ha gap nullo con $(\vet{\pi},\vet{\alpha})$, quindi per il <span style="color:#1971c2">[Teorema 4.19](il-modello-duale-e-i-costi-ridotti.md#box-26-nf-th-gap)</span> ha $x_{3,2}=x_{4,3}=0$, $x_{2,4}=4$ e $x_{5,6}=2$. Il flusso sui cinque archi dell'albero è allora fissato dalla conservazione, perché le loro colonne sono linearmente indipendenti: $\tilde{\vet{x}}$ è l'unico flusso ottimo.
 
-- <strong>Il flusso $\bar{\vet{x}}$.</strong> Il flusso ammissibile $\bar{\vet{x}}$ dell'<span style="color:#1971c2">[Esempio 4.1](reti-e-flussi.md#box-3-nf-ex-ref)</span> costa $63$, e il suo gap con la stessa soluzione duale è $63-60=3=\alpha_{24}(u_{24}-\bar{x}_{24})=3 \cdot (4-3)$: l'arco $(2,4)$ è usato troppo poco.
+- <strong>Il flusso $\bar{\vet{x}}$.</strong> Il flusso ammissibile $\bar{\vet{x}}$ dell'<span style="color:#1971c2">[Esempio 4.1](reti-e-flussi.md#box-3-nf-ex-ref)</span> costa $63$, e il suo gap con la stessa soluzione duale è $63-60=3=\alpha_{2,4}(u_{2,4}-\bar{x}_{2,4})=3 \cdot (4-3)$: l'arco $(2,4)$ è usato troppo poco.
 
 !!! chiave ""
 
@@ -186,12 +186,12 @@ title: "Un'istanza di trasbordo"
     <td><span class="arithmatex">\((3,2)\)</span>, <span class="arithmatex">\((4,3)\)</span> / <span class="arithmatex">\((2,4)\)</span>, <span class="arithmatex">\((5,6)\)</span></td>
     </tr>
     <tr>
-    <td>con <span class="arithmatex">\(l_{32}=1\)</span></td>
+    <td>con <span class="arithmatex">\(l_{3,2}=1\)</span></td>
     <td><span class="arithmatex">\(\vet{b}'=(5,3,-1,-3,0,-4)\)</span>, valore ottimo <span class="arithmatex">\(62\)</span></td>
     </tr>
     <tr>
     <td>con <span class="arithmatex">\(b_2=4\)</span> (nodo fittizio <span class="arithmatex">\(7\)</span>)</td>
-    <td><span class="arithmatex">\(x_{17}=2\)</span>, valore ottimo <span class="arithmatex">\(56\)</span></td>
+    <td><span class="arithmatex">\(x_{1,7}=2\)</span>, valore ottimo <span class="arithmatex">\(56\)</span></td>
     </tr>
     </table></div>
 

@@ -535,10 +535,10 @@
       if (t === "init") return `T = ${insiemeTex(it.T)},\\quad U = ${insiemeTex(it.U)},\\quad \\hat{b} = ${vet(it.bU)}`;
       if (t === "foglia") {
         const f = it.foglie[P.q], a = f.a, alt = a[0] === f.foglia ? a[1] : a[0], seg = a[0] === f.foglia ? "" : "-";
-        return `\\ell = ${f.foglia}:\\ x_{${a[0]}${a[1]}} = ${seg}\\hat{b}_{${f.foglia}} = ${f.flusso},\\quad \\hat{b}_{${alt}} = ${f.bh[alt]} ${f.bh[f.foglia] < 0 ? "-" : "+"} ${Math.abs(f.bh[f.foglia])} = ${f.bh[alt] + f.bh[f.foglia]}`;
+        return `\\ell = ${f.foglia}:\\ x_{${a[0]},${a[1]}} = ${seg}\\hat{b}_{${f.foglia}} = ${f.flusso},\\quad \\hat{b}_{${alt}} = ${f.bh[alt]} ${f.bh[f.foglia] < 0 ? "-" : "+"} ${Math.abs(f.bh[f.foglia])} = ${f.bh[alt] + f.bh[f.foglia]}`;
       }
       if (t === "pot") return `\\pi_{${rad}} = 0,\\ \\ \\pi_i - \\pi_j = c_{ij} \\ \\ \\forall (i,j) \\in T:\\quad \\pi = ${vet(it.pi)},\\ \\ z = ${it.z}`;
-      if (t === "costi") return `\\bar{c}_{ij} = c_{ij} - \\pi_i + \\pi_j:\\quad ` + it.idonei.map((a) => `\\bar{c}_{${a[0]}${a[1]}} = ${it.cb[chiave(a)]}`).join(",\\ ") + `\\ \\Rightarrow\\ e = ${arcoTex(it.e)}`;
+      if (t === "costi") return `\\bar{c}_{ij} = c_{ij} - \\pi_i + \\pi_j:\\quad ` + it.idonei.map((a) => `\\bar{c}_{${a[0]},${a[1]}} = ${it.cb[chiave(a)]}`).join(",\\ ") + `\\ \\Rightarrow\\ e = ${arcoTex(it.e)}`;
       if (t === "entra") return `e = ${arcoTex(it.e)} \\in ${it.inL ? "L" : "U"},\\ \\ w = ${it.apice},\\ \\ C = ${it.nodi.join(",")}`;
       if (t === "illimitato") return `\\theta = \\min\\{${it.residui.map(() => "+\\infty").join(",")}\\} = +\\infty`;
       if (t === "theta") return `\\theta = \\min\\{${it.residui.map((r) => (r === null ? "+\\infty" : r)).join(",")}\\} = ${it.theta},\\ \\ f = ${arcoTex(it.f)} \\to ${it.fIn}`;
@@ -565,8 +565,8 @@
         }
       } else if (t === "foglia") {
         const f = it.foglie[P.q], alt = f.a[0] === f.foglia ? f.a[1] : f.a[0];
-        nota = T(`La foglia di indice più piccolo diversa dalla radice è ${tin(C.a, String(f.foglia))}: il suo arco \\(${arcoTex(f.a)}\\) è l'unica incognita del suo vincolo, quindi \\(x_{${f.a[0]}${f.a[1]}} = ${f.flusso}\\). Il bilancio residuo passa al vicino ${alt}; poi la foglia si toglie.`,
-          `The leaf of smallest index other than the root is ${tin(C.a, String(f.foglia))}: its arc \\(${arcoTex(f.a)}\\) is the only unknown of its constraint, hence \\(x_{${f.a[0]}${f.a[1]}} = ${f.flusso}\\). The residual balance goes to the neighbour ${alt}; then the leaf is removed.`);
+        nota = T(`La foglia di indice più piccolo diversa dalla radice è ${tin(C.a, String(f.foglia))}: il suo arco \\(${arcoTex(f.a)}\\) è l'unica incognita del suo vincolo, quindi \\(x_{${f.a[0]},${f.a[1]}} = ${f.flusso}\\). Il bilancio residuo passa al vicino ${alt}; poi la foglia si toglie.`,
+          `The leaf of smallest index other than the root is ${tin(C.a, String(f.foglia))}: its arc \\(${arcoTex(f.a)}\\) is the only unknown of its constraint, hence \\(x_{${f.a[0]},${f.a[1]}} = ${f.flusso}\\). The residual balance goes to the neighbour ${alt}; then the leaf is removed.`);
         if (P.q === it.foglie.length - 1) nota += T(` Resta solo la radice: la soluzione dell'albero è completa, ${it.T.some((a) => it.x[chiave(a)] === 0 || it.x[chiave(a)] === rete.u[chiave(a)]) ? "degenere (un arco dell'albero è a un limite)" : "non degenere"}.`,
           ` Only the root is left: the tree solution is complete, ${it.T.some((a) => it.x[chiave(a)] === 0 || it.x[chiave(a)] === rete.u[chiave(a)]) ? "degenerate (a tree arc is at a bound)" : "nondegenerate"}.`);
       } else if (t === "pot") {

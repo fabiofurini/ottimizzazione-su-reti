@@ -1571,24 +1571,24 @@
    },
    "corretta": 2,
    "it": {
-    "testo": "Un grafo orientato ha gli archi con lunghezze $d_{12}=4$, $d_{13}=1$, $d_{32}=2$, $d_{24}=3$, $d_{34}=7$. Con i potenziali $\\vet{\\pi}=(\\pi_1,\\dots,\\pi_4)=(0,-3,-1,-6)$, quale arco ha costo ridotto $\\bar{c}_{ij}=d_{ij}-\\pi_i+\\pi_j$ positivo, fra quelli elencati?",
+    "testo": "Un grafo orientato ha gli archi con lunghezze $d_{1,2}=4$, $d_{1,3}=1$, $d_{3,2}=2$, $d_{2,4}=3$, $d_{3,4}=7$. Con i potenziali $\\vet{\\pi}=(\\pi_1,\\dots,\\pi_4)=(0,-3,-1,-6)$, quale arco ha costo ridotto $\\bar{c}_{ij}=d_{ij}-\\pi_i+\\pi_j$ positivo, fra quelli elencati?",
     "opzioni": [
      "$(1,3)$",
      "$(3,2)$",
      "$(1,2)$",
      "$(2,4)$"
     ],
-    "spiegazione": "$\\bar{c}_{12}=4-0-3=1$, $\\bar{c}_{13}=1-0-1=0$, $\\bar{c}_{32}=2+1-3=0$, $\\bar{c}_{24}=3+3-6=0$, $\\bar{c}_{34}=7+1-6=2$. Gli archi stretti $(1,3)$, $(3,2)$, $(2,4)$ formano il cammino minimo $1,3,2,4$ di lunghezza $\\pi_1-\\pi_4=6$."
+    "spiegazione": "$\\bar{c}_{1,2}=4-0-3=1$, $\\bar{c}_{1,3}=1-0-1=0$, $\\bar{c}_{3,2}=2+1-3=0$, $\\bar{c}_{2,4}=3+3-6=0$, $\\bar{c}_{3,4}=7+1-6=2$. Gli archi stretti $(1,3)$, $(3,2)$, $(2,4)$ formano il cammino minimo $1,3,2,4$ di lunghezza $\\pi_1-\\pi_4=6$."
    },
    "en": {
-    "testo": "A directed graph has the arcs with lengths $d_{12}=4$, $d_{13}=1$, $d_{32}=2$, $d_{24}=3$, $d_{34}=7$. With the potentials $\\vet{\\pi}=(\\pi_1,\\dots,\\pi_4)=(0,-3,-1,-6)$, which of the listed arcs has a positive reduced cost $\\bar{c}_{ij}=d_{ij}-\\pi_i+\\pi_j$?",
+    "testo": "A directed graph has the arcs with lengths $d_{1,2}=4$, $d_{1,3}=1$, $d_{3,2}=2$, $d_{2,4}=3$, $d_{3,4}=7$. With the potentials $\\vet{\\pi}=(\\pi_1,\\dots,\\pi_4)=(0,-3,-1,-6)$, which of the listed arcs has a positive reduced cost $\\bar{c}_{ij}=d_{ij}-\\pi_i+\\pi_j$?",
     "opzioni": [
      "$(1,3)$",
      "$(3,2)$",
      "$(1,2)$",
      "$(2,4)$"
     ],
-    "spiegazione": "$\\bar{c}_{12}=4-0-3=1$, $\\bar{c}_{13}=1-0-1=0$, $\\bar{c}_{32}=2+1-3=0$, $\\bar{c}_{24}=3+3-6=0$, $\\bar{c}_{34}=7+1-6=2$. The tight arcs $(1,3)$, $(3,2)$, $(2,4)$ form the shortest path $1,3,2,4$ of length $\\pi_1-\\pi_4=6$."
+    "spiegazione": "$\\bar{c}_{1,2}=4-0-3=1$, $\\bar{c}_{1,3}=1-0-1=0$, $\\bar{c}_{3,2}=2+1-3=0$, $\\bar{c}_{2,4}=3+3-6=0$, $\\bar{c}_{3,4}=7+1-6=2$. The tight arcs $(1,3)$, $(3,2)$, $(2,4)$ form the shortest path $1,3,2,4$ of length $\\pi_1-\\pi_4=6$."
    }
   },
   {
@@ -2261,24 +2261,24 @@
    },
    "corretta": 3,
    "it": {
-    "testo": "Una rete con nodi $1,\\dots,6$ ha bilanci $\\vet{b}=(5,2,0,-3,0,-4)$ e un solo limite inferiore positivo, $l_{32}=1$ sull'arco $(3,2)$. Con la sostituzione $\\vet{x}=\\vet{l}+\\vet{x}'$ i limiti inferiori diventano nulli. Quali sono i nuovi bilanci $\\vet{b}'=\\vet{b}-\\mat{B}\\vet{l}$ ($\\mat{B}$: $+1$ nella coda, $-1$ nella testa)?",
+    "testo": "Una rete con nodi $1,\\dots,6$ ha bilanci $\\vet{b}=(5,2,0,-3,0,-4)$ e un solo limite inferiore positivo, $l_{3,2}=1$ sull'arco $(3,2)$. Con la sostituzione $\\vet{x}=\\vet{l}+\\vet{x}'$ i limiti inferiori diventano nulli. Quali sono i nuovi bilanci $\\vet{b}'=\\vet{b}-\\mat{B}\\vet{l}$ ($\\mat{B}$: $+1$ nella coda, $-1$ nella testa)?",
     "opzioni": [
      "$(5,1,1,-3,0,-4)$",
      "$(5,2,0,-3,0,-4)$",
      "$(5,3,1,-3,0,-4)$",
      "$(5,3,-1,-3,0,-4)$"
     ],
-    "spiegazione": "La coda $3$ ha già mandato $l_{32}=1$ e la testa $2$ l'ha già ricevuto: $b'_3=0-1=-1$, $b'_2=2+1=3$. Le altre opzioni scambiano i segni, dimenticano un estremo o ignorano il limite."
+    "spiegazione": "La coda $3$ ha già mandato $l_{3,2}=1$ e la testa $2$ l'ha già ricevuto: $b'_3=0-1=-1$, $b'_2=2+1=3$. Le altre opzioni scambiano i segni, dimenticano un estremo o ignorano il limite."
    },
    "en": {
-    "testo": "A network with nodes $1,\\dots,6$ has balances $\\vet{b}=(5,2,0,-3,0,-4)$ and a single positive lower bound, $l_{32}=1$ on the arc $(3,2)$. With the substitution $\\vet{x}=\\vet{l}+\\vet{x}'$ the lower bounds become zero. What are the new balances $\\vet{b}'=\\vet{b}-\\mat{B}\\vet{l}$ ($\\mat{B}$: $+1$ in the tail, $-1$ in the head)?",
+    "testo": "A network with nodes $1,\\dots,6$ has balances $\\vet{b}=(5,2,0,-3,0,-4)$ and a single positive lower bound, $l_{3,2}=1$ on the arc $(3,2)$. With the substitution $\\vet{x}=\\vet{l}+\\vet{x}'$ the lower bounds become zero. What are the new balances $\\vet{b}'=\\vet{b}-\\mat{B}\\vet{l}$ ($\\mat{B}$: $+1$ in the tail, $-1$ in the head)?",
     "opzioni": [
      "$(5,1,1,-3,0,-4)$",
      "$(5,2,0,-3,0,-4)$",
      "$(5,3,1,-3,0,-4)$",
      "$(5,3,-1,-3,0,-4)$"
     ],
-    "spiegazione": "The tail $3$ has already sent $l_{32}=1$ and the head $2$ has already received it: $b'_3=0-1=-1$, $b'_2=2+1=3$. The other options swap the signs, forget an endpoint or ignore the bound."
+    "spiegazione": "The tail $3$ has already sent $l_{3,2}=1$ and the head $2$ has already received it: $b'_3=0-1=-1$, $b'_2=2+1=3$. The other options swap the signs, forget an endpoint or ignore the bound."
    }
   },
   {
@@ -3731,24 +3731,24 @@
    },
    "corretta": 1,
    "it": {
-    "testo": "Una circolazione su un grafo orientato è un vettore $\\vet{y} \\ge \\vet{0}$ sugli archi con flusso uscente uguale a flusso entrante in ogni nodo. Sul grafo con archi $(1,2)$, $(2,3)$, $(3,1)$, $(2,1)$, quale vettore $(y_{12},y_{23},y_{31},y_{21})$ è una circolazione?",
+    "testo": "Una circolazione su un grafo orientato è un vettore $\\vet{y} \\ge \\vet{0}$ sugli archi con flusso uscente uguale a flusso entrante in ogni nodo. Sul grafo con archi $(1,2)$, $(2,3)$, $(3,1)$, $(2,1)$, quale vettore $(y_{1,2},y_{2,3},y_{3,1},y_{2,1})$ è una circolazione?",
     "opzioni": [
      "$(1,1,1,1)$",
      "$(3,1,1,2)$",
      "$(2,1,2,1)$",
      "$(1,2,1,0)$"
     ],
-    "spiegazione": "Nodo $1$: esce $y_{12}$, entra $y_{31}+y_{21}$; nodo $2$: esce $y_{23}+y_{21}$, entra $y_{12}$; nodo $3$: esce $y_{31}$, entra $y_{23}$. Con $(3,1,1,2)$: $3=1+2$, $1+2=3$, $1=1$. È la somma dei cicli $1,2,3,1$ (una volta) e $1,2,1$ (due volte)."
+    "spiegazione": "Nodo $1$: esce $y_{1,2}$, entra $y_{3,1}+y_{2,1}$; nodo $2$: esce $y_{2,3}+y_{2,1}$, entra $y_{1,2}$; nodo $3$: esce $y_{3,1}$, entra $y_{2,3}$. Con $(3,1,1,2)$: $3=1+2$, $1+2=3$, $1=1$. È la somma dei cicli $1,2,3,1$ (una volta) e $1,2,1$ (due volte)."
    },
    "en": {
-    "testo": "A circulation on a directed graph is a vector $\\vet{y} \\ge \\vet{0}$ on the arcs with outflow equal to inflow at every node. On the graph with arcs $(1,2)$, $(2,3)$, $(3,1)$, $(2,1)$, which vector $(y_{12},y_{23},y_{31},y_{21})$ is a circulation?",
+    "testo": "A circulation on a directed graph is a vector $\\vet{y} \\ge \\vet{0}$ on the arcs with outflow equal to inflow at every node. On the graph with arcs $(1,2)$, $(2,3)$, $(3,1)$, $(2,1)$, which vector $(y_{1,2},y_{2,3},y_{3,1},y_{2,1})$ is a circulation?",
     "opzioni": [
      "$(1,1,1,1)$",
      "$(3,1,1,2)$",
      "$(2,1,2,1)$",
      "$(1,2,1,0)$"
     ],
-    "spiegazione": "Node $1$: out $y_{12}$, in $y_{31}+y_{21}$; node $2$: out $y_{23}+y_{21}$, in $y_{12}$; node $3$: out $y_{31}$, in $y_{23}$. With $(3,1,1,2)$: $3=1+2$, $1+2=3$, $1=1$. It is the sum of the cycles $1,2,3,1$ (once) and $1,2,1$ (twice)."
+    "spiegazione": "Node $1$: out $y_{1,2}$, in $y_{3,1}+y_{2,1}$; node $2$: out $y_{2,3}+y_{2,1}$, in $y_{1,2}$; node $3$: out $y_{3,1}$, in $y_{2,3}$. With $(3,1,1,2)$: $3=1+2$, $1+2=3$, $1=1$. It is the sum of the cycles $1,2,3,1$ (once) and $1,2,1$ (twice)."
    }
   },
   {
@@ -4871,24 +4871,24 @@
    },
    "corretta": 0,
    "it": {
-    "testo": "Nel simplesso su reti i potenziali correnti sono $\\vet{\\pi}=(7,5,6,2,3,0)$, radice $6$. Entra $(k,l)=(2,5)$ con $\\bar{c}_{25}=-2$; togliendo l'arco uscente, la parte dell'albero senza la radice è $S=\\{2,4\\}$. I potenziali di $S$ cambiano di $+\\bar{c}_{kl}$ se $k \\in S$, di $-\\bar{c}_{kl}$ se $l \\in S$. Quali sono i nuovi potenziali?",
+    "testo": "Nel simplesso su reti i potenziali correnti sono $\\vet{\\pi}=(7,5,6,2,3,0)$, radice $6$. Entra $(k,l)=(2,5)$ con $\\bar{c}_{2,5}=-2$; togliendo l'arco uscente, la parte dell'albero senza la radice è $S=\\{2,4\\}$. I potenziali di $S$ cambiano di $+\\bar{c}_{kl}$ se $k \\in S$, di $-\\bar{c}_{kl}$ se $l \\in S$. Quali sono i nuovi potenziali?",
     "opzioni": [
      "$(7,3,6,0,3,0)$",
      "$(7,7,6,4,3,0)$",
      "$(5,3,4,0,1,0)$",
      "$(7,3,6,2,3,0)$"
     ],
-    "spiegazione": "Qui $k=2 \\in S$, quindi $\\pi_2=5-2=3$, $\\pi_4=2-2=0$; gli altri restano. Verifica: $\\bar{c}_{25}$ diventa $c_{25}-3+3=0$ perché prima era $c_{25}-5+3=-2$."
+    "spiegazione": "Qui $k=2 \\in S$, quindi $\\pi_2=5-2=3$, $\\pi_4=2-2=0$; gli altri restano. Verifica: $\\bar{c}_{2,5}$ diventa $c_{2,5}-3+3=0$ perché prima era $c_{2,5}-5+3=-2$."
    },
    "en": {
-    "testo": "In the network simplex the current potentials are $\\vet{\\pi}=(7,5,6,2,3,0)$, root $6$. The arc $(k,l)=(2,5)$ enters with $\\bar{c}_{25}=-2$; removing the leaving arc, the part of the tree without the root is $S=\\{2,4\\}$. The potentials of $S$ change by $+\\bar{c}_{kl}$ if $k \\in S$, by $-\\bar{c}_{kl}$ if $l \\in S$. What are the new potentials?",
+    "testo": "In the network simplex the current potentials are $\\vet{\\pi}=(7,5,6,2,3,0)$, root $6$. The arc $(k,l)=(2,5)$ enters with $\\bar{c}_{2,5}=-2$; removing the leaving arc, the part of the tree without the root is $S=\\{2,4\\}$. The potentials of $S$ change by $+\\bar{c}_{kl}$ if $k \\in S$, by $-\\bar{c}_{kl}$ if $l \\in S$. What are the new potentials?",
     "opzioni": [
      "$(7,3,6,0,3,0)$",
      "$(7,7,6,4,3,0)$",
      "$(5,3,4,0,1,0)$",
      "$(7,3,6,2,3,0)$"
     ],
-    "spiegazione": "Here $k=2 \\in S$, so $\\pi_2=5-2=3$, $\\pi_4=2-2=0$; the others stay. Check: $\\bar{c}_{25}$ becomes $c_{25}-3+3=0$, since it was $c_{25}-5+3=-2$."
+    "spiegazione": "Here $k=2 \\in S$, so $\\pi_2=5-2=3$, $\\pi_4=2-2=0$; the others stay. Check: $\\bar{c}_{2,5}$ becomes $c_{2,5}-3+3=0$, since it was $c_{2,5}-5+3=-2$."
    }
   },
   {
@@ -6018,7 +6018,7 @@
      "$(0,-2,0)$",
      "$(-8,-2,0)$"
     ],
-    "spiegazione": "$\\bar{c}_{12}=1-5+4=0$, $\\bar{c}_{23}=2-4+0=-2$, $\\bar{c}_{13}=5-5+0=0$. Con un flusso che satura $(2,3)$ e ha flusso fra i limiti sugli altri due archi, questi potenziali certificano l'ottimalità. $(2,6,10)$ scambia i segni dei potenziali."
+    "spiegazione": "$\\bar{c}_{1,2}=1-5+4=0$, $\\bar{c}_{2,3}=2-4+0=-2$, $\\bar{c}_{1,3}=5-5+0=0$. Con un flusso che satura $(2,3)$ e ha flusso fra i limiti sugli altri due archi, questi potenziali certificano l'ottimalità. $(2,6,10)$ scambia i segni dei potenziali."
    },
    "en": {
     "testo": "In the network with nodes $1,2,3$ and arcs $(1,2)$ (cost $1$), $(2,3)$ (cost $2$), $(1,3)$ (cost $5$), take the potentials $\\vet{\\pi}=(5,4,0)$. What are the reduced costs $\\bar{c}_{ij}=c_{ij}-\\pi_i+\\pi_j$ of the arcs $(1,2)$, $(2,3)$, $(1,3)$, in this order?",
@@ -6028,7 +6028,7 @@
      "$(0,-2,0)$",
      "$(-8,-2,0)$"
     ],
-    "spiegazione": "$\\bar{c}_{12}=1-5+4=0$, $\\bar{c}_{23}=2-4+0=-2$, $\\bar{c}_{13}=5-5+0=0$. With a flow that saturates $(2,3)$ and lies between the bounds on the other two arcs, these potentials certify optimality. $(2,6,10)$ swaps the signs of the potentials."
+    "spiegazione": "$\\bar{c}_{1,2}=1-5+4=0$, $\\bar{c}_{2,3}=2-4+0=-2$, $\\bar{c}_{1,3}=5-5+0=0$. With a flow that saturates $(2,3)$ and lies between the bounds on the other two arcs, these potentials certify optimality. $(2,6,10)$ swaps the signs of the potentials."
    }
   },
   {
@@ -6071,7 +6071,7 @@
    },
    "corretta": 3,
    "it": {
-    "testo": "Un flusso su una rete con nodi $1,2,3$ ha $x_{12}=2$, $x_{13}=4$, $x_{32}=1$ (nessun altro arco). La conservazione impone, in ogni nodo, flusso uscente meno entrante uguale al bilancio $b_i$. Per quali bilanci $\\vet{b}=(b_1,b_2,b_3)$ il flusso rispetta la conservazione?",
+    "testo": "Un flusso su una rete con nodi $1,2,3$ ha $x_{1,2}=2$, $x_{1,3}=4$, $x_{3,2}=1$ (nessun altro arco). La conservazione impone, in ogni nodo, flusso uscente meno entrante uguale al bilancio $b_i$. Per quali bilanci $\\vet{b}=(b_1,b_2,b_3)$ il flusso rispetta la conservazione?",
     "opzioni": [
      "$(-6,3,3)$",
      "$(6,-3,3)$",
@@ -6081,7 +6081,7 @@
     "spiegazione": "Nodo $1$: esce $2+4=6$; nodo $2$: entra $2+1=3$, quindi $-3$; nodo $3$: esce $1$ ed entra $4$, quindi $-3$. I bilanci sommano a zero, come in ogni rete con un flusso ammissibile."
    },
    "en": {
-    "testo": "A flow on a network with nodes $1,2,3$ has $x_{12}=2$, $x_{13}=4$, $x_{32}=1$ (no other arc). Conservation requires, at every node, outflow minus inflow equal to the balance $b_i$. For which balances $\\vet{b}=(b_1,b_2,b_3)$ does the flow satisfy conservation?",
+    "testo": "A flow on a network with nodes $1,2,3$ has $x_{1,2}=2$, $x_{1,3}=4$, $x_{3,2}=1$ (no other arc). Conservation requires, at every node, outflow minus inflow equal to the balance $b_i$. For which balances $\\vet{b}=(b_1,b_2,b_3)$ does the flow satisfy conservation?",
     "opzioni": [
      "$(-6,3,3)$",
      "$(6,-3,3)$",
@@ -8141,7 +8141,7 @@
    },
    "corretta": 1,
    "it": {
-    "testo": "Kruskal sul grafo con spigoli e pesi $w_{12}=4$, $w_{13}=1$, $w_{23}=3$, $w_{24}=6$, $w_{34}=5$, $w_{35}=8$, $w_{45}=2$ ($w_{uv}$ è il peso di $\\{u,v\\}$) esamina gli spigoli per peso crescente. Quale spigolo è il primo a essere rifiutato?",
+    "testo": "Kruskal sul grafo con spigoli e pesi $w_{1,2}=4$, $w_{1,3}=1$, $w_{2,3}=3$, $w_{2,4}=6$, $w_{3,4}=5$, $w_{3,5}=8$, $w_{4,5}=2$ ($w_{uv}$ è il peso di $\\{u,v\\}$) esamina gli spigoli per peso crescente. Quale spigolo è il primo a essere rifiutato?",
     "opzioni": [
      "$\\{2,3\\}$",
      "$\\{1,2\\}$",
@@ -8151,7 +8151,7 @@
     "spiegazione": "Ordine: $\\{1,3\\}$ accetta, $\\{4,5\\}$ accetta, $\\{2,3\\}$ accetta, $\\{1,2\\}$ rifiuta, perché $1$ e $2$ stanno già nella componente $\\{1,2,3\\}$. $\\{2,4\\}$ viene rifiutato dopo, quando $\\{3,4\\}$ ha unito tutto."
    },
    "en": {
-    "testo": "Kruskal on the graph with edges and weights $w_{12}=4$, $w_{13}=1$, $w_{23}=3$, $w_{24}=6$, $w_{34}=5$, $w_{35}=8$, $w_{45}=2$ ($w_{uv}$ is the weight of $\\{u,v\\}$) examines the edges by increasing weight. Which edge is the first to be rejected?",
+    "testo": "Kruskal on the graph with edges and weights $w_{1,2}=4$, $w_{1,3}=1$, $w_{2,3}=3$, $w_{2,4}=6$, $w_{3,4}=5$, $w_{3,5}=8$, $w_{4,5}=2$ ($w_{uv}$ is the weight of $\\{u,v\\}$) examines the edges by increasing weight. Which edge is the first to be rejected?",
     "opzioni": [
      "$\\{2,3\\}$",
      "$\\{1,2\\}$",
@@ -8231,7 +8231,7 @@
    },
    "corretta": 0,
    "it": {
-    "testo": "Prim da $s=1$ sul grafo con pesi $w_{12}=4$, $w_{13}=1$, $w_{23}=3$, $w_{24}=6$, $w_{34}=5$, $w_{35}=8$, $w_{45}=2$ ($w_{uv}$ è il peso di $\\{u,v\\}$) aggiunge a ogni passo lo spigolo più leggero fra l'albero e il resto. Qual è il terzo spigolo aggiunto?",
+    "testo": "Prim da $s=1$ sul grafo con pesi $w_{1,2}=4$, $w_{1,3}=1$, $w_{2,3}=3$, $w_{2,4}=6$, $w_{3,4}=5$, $w_{3,5}=8$, $w_{4,5}=2$ ($w_{uv}$ è il peso di $\\{u,v\\}$) aggiunge a ogni passo lo spigolo più leggero fra l'albero e il resto. Qual è il terzo spigolo aggiunto?",
     "opzioni": [
      "$\\{3,4\\}$",
      "$\\{4,5\\}$",
@@ -8241,7 +8241,7 @@
     "spiegazione": "Da $\\{1\\}$: $\\{1,3\\}$ ($1$); da $\\{1,3\\}$: $\\{2,3\\}$ ($3$); da $\\{1,2,3\\}$ gli spigoli uscenti pesano $6,5,8$: si aggiunge $\\{3,4\\}$. $\\{4,5\\}$ è il secondo spigolo di Kruskal, ma Prim lo raggiunge solo dopo $4$."
    },
    "en": {
-    "testo": "Prim from $s=1$ on the graph with weights $w_{12}=4$, $w_{13}=1$, $w_{23}=3$, $w_{24}=6$, $w_{34}=5$, $w_{35}=8$, $w_{45}=2$ ($w_{uv}$ is the weight of $\\{u,v\\}$) adds at every step the lightest edge between the tree and the rest. Which is the third added edge?",
+    "testo": "Prim from $s=1$ on the graph with weights $w_{1,2}=4$, $w_{1,3}=1$, $w_{2,3}=3$, $w_{2,4}=6$, $w_{3,4}=5$, $w_{3,5}=8$, $w_{4,5}=2$ ($w_{uv}$ is the weight of $\\{u,v\\}$) adds at every step the lightest edge between the tree and the rest. Which is the third added edge?",
     "opzioni": [
      "$\\{3,4\\}$",
      "$\\{4,5\\}$",
@@ -8591,7 +8591,7 @@
    },
    "corretta": 0,
    "it": {
-    "testo": "Kruskal sul grafo con pesi $w_{12}=2$, $w_{13}=2$, $w_{23}=1$, $w_{34}=3$ ($w_{uv}$ è il peso di $\\{u,v\\}$; a parità di peso gli spigoli si esaminano in ordine lessicografico) accetta quali spigoli?",
+    "testo": "Kruskal sul grafo con pesi $w_{1,2}=2$, $w_{1,3}=2$, $w_{2,3}=1$, $w_{3,4}=3$ ($w_{uv}$ è il peso di $\\{u,v\\}$; a parità di peso gli spigoli si esaminano in ordine lessicografico) accetta quali spigoli?",
     "opzioni": [
      "$\\{2,3\\}$, $\\{1,2\\}$, $\\{3,4\\}$",
      "$\\{2,3\\}$, $\\{1,3\\}$, $\\{3,4\\}$",
@@ -8601,7 +8601,7 @@
     "spiegazione": "Ordine: $\\{2,3\\}$, poi $\\{1,2\\}$ (prima di $\\{1,3\\}$ per la regola lessicografica), accettato; $\\{1,3\\}$ chiude un ciclo ed è rifiutato; $\\{3,4\\}$ accettato. Con l'altra regola di pareggio si otterrebbe il secondo albero, dello stesso peso."
    },
    "en": {
-    "testo": "Kruskal on the graph with weights $w_{12}=2$, $w_{13}=2$, $w_{23}=1$, $w_{34}=3$ ($w_{uv}$ is the weight of $\\{u,v\\}$; edges of equal weight are examined in lexicographic order) accepts which edges?",
+    "testo": "Kruskal on the graph with weights $w_{1,2}=2$, $w_{1,3}=2$, $w_{2,3}=1$, $w_{3,4}=3$ ($w_{uv}$ is the weight of $\\{u,v\\}$; edges of equal weight are examined in lexicographic order) accepts which edges?",
     "opzioni": [
      "$\\{2,3\\}$, $\\{1,2\\}$, $\\{3,4\\}$",
      "$\\{2,3\\}$, $\\{1,3\\}$, $\\{3,4\\}$",
@@ -8621,7 +8621,7 @@
    },
    "corretta": 1,
    "it": {
-    "testo": "Prim da $s=4$ sul grafo con pesi $w_{12}=4$, $w_{13}=1$, $w_{23}=3$, $w_{24}=6$, $w_{34}=5$, $w_{45}=2$ ($w_{uv}$ è il peso di $\\{u,v\\}$) aggiunge a ogni passo lo spigolo più leggero fra l'albero e il resto. In quale ordine entrano i vertici?",
+    "testo": "Prim da $s=4$ sul grafo con pesi $w_{1,2}=4$, $w_{1,3}=1$, $w_{2,3}=3$, $w_{2,4}=6$, $w_{3,4}=5$, $w_{4,5}=2$ ($w_{uv}$ è il peso di $\\{u,v\\}$) aggiunge a ogni passo lo spigolo più leggero fra l'albero e il resto. In quale ordine entrano i vertici?",
     "opzioni": [
      "$5,3,1,2$",
      "$5,2,3,1$",
@@ -8631,7 +8631,7 @@
     "spiegazione": "Da $\\{4\\}$: $\\{4,5\\}$ ($2$), entra $5$; poi $\\{3,4\\}$ ($5$) contro $\\{2,4\\}$ ($6$): entra $3$; poi $\\{1,3\\}$ ($1$): entra $1$; infine $\\{2,3\\}$ ($3$): entra $2$. L'ultima opzione aggiunge $2$ prima di $1$, ignorando lo spigolo di peso $1$."
    },
    "en": {
-    "testo": "Prim from $s=4$ on the graph with weights $w_{12}=4$, $w_{13}=1$, $w_{23}=3$, $w_{24}=6$, $w_{34}=5$, $w_{45}=2$ ($w_{uv}$ is the weight of $\\{u,v\\}$) adds at every step the lightest edge between the tree and the rest. In which order do the vertices enter?",
+    "testo": "Prim from $s=4$ on the graph with weights $w_{1,2}=4$, $w_{1,3}=1$, $w_{2,3}=3$, $w_{2,4}=6$, $w_{3,4}=5$, $w_{4,5}=2$ ($w_{uv}$ is the weight of $\\{u,v\\}$) adds at every step the lightest edge between the tree and the rest. In which order do the vertices enter?",
     "opzioni": [
      "$5,3,1,2$",
      "$5,2,3,1$",
@@ -8711,7 +8711,7 @@
    },
    "corretta": 1,
    "it": {
-    "testo": "Un grafo orientato ha gli archi con lunghezze $d_{12}=7$, $d_{13}=2$, $d_{32}=3$, $d_{24}=3$, $d_{34}=9$. Qual è la lunghezza minima di un cammino orientato da $1$ a $4$?",
+    "testo": "Un grafo orientato ha gli archi con lunghezze $d_{1,2}=7$, $d_{1,3}=2$, $d_{3,2}=3$, $d_{2,4}=3$, $d_{3,4}=9$. Qual è la lunghezza minima di un cammino orientato da $1$ a $4$?",
     "opzioni": [
      "$10$",
      "$8$",
@@ -8721,7 +8721,7 @@
     "spiegazione": "I cammini da $1$ a $4$ sono $1,2,4$ ($10$), $1,3,4$ ($11$) e $1,3,2,4$ ($2+3+3=8$): il minimo è $8$. Il cammino con meno archi non è necessariamente il più corto."
    },
    "en": {
-    "testo": "A directed graph has the arcs with lengths $d_{12}=7$, $d_{13}=2$, $d_{32}=3$, $d_{24}=3$, $d_{34}=9$. What is the minimum length of a directed path from $1$ to $4$?",
+    "testo": "A directed graph has the arcs with lengths $d_{1,2}=7$, $d_{1,3}=2$, $d_{3,2}=3$, $d_{2,4}=3$, $d_{3,4}=9$. What is the minimum length of a directed path from $1$ to $4$?",
     "opzioni": [
      "$10$",
      "$8$",
@@ -8801,7 +8801,7 @@
    },
    "corretta": 2,
    "it": {
-    "testo": "In un grafo orientato con lunghezze $d_{ij}$ la lunghezza di una passeggiata è la somma delle lunghezze dei suoi archi. Quanto è lunga la passeggiata $1,3,2,4,3,5$ con $d_{13}=2$, $d_{32}=3$, $d_{24}=3$, $d_{43}=1$, $d_{35}=8$?",
+    "testo": "In un grafo orientato con lunghezze $d_{ij}$ la lunghezza di una passeggiata è la somma delle lunghezze dei suoi archi. Quanto è lunga la passeggiata $1,3,2,4,3,5$ con $d_{1,3}=2$, $d_{3,2}=3$, $d_{2,4}=3$, $d_{4,3}=1$, $d_{3,5}=8$?",
     "opzioni": [
      "$5$",
      "$14$",
@@ -8811,7 +8811,7 @@
     "spiegazione": "$2+3+3+1+8=17$. La passeggiata ripete il nodo $3$: togliendo il ciclo $3,2,4,3$ (lunghezza $7$) resta il cammino $1,3,5$ di lunghezza $10$."
    },
    "en": {
-    "testo": "In a directed graph with lengths $d_{ij}$ the length of a walk is the sum of the lengths of its arcs. How long is the walk $1,3,2,4,3,5$ with $d_{13}=2$, $d_{32}=3$, $d_{24}=3$, $d_{43}=1$, $d_{35}=8$?",
+    "testo": "In a directed graph with lengths $d_{ij}$ the length of a walk is the sum of the lengths of its arcs. How long is the walk $1,3,2,4,3,5$ with $d_{1,3}=2$, $d_{3,2}=3$, $d_{2,4}=3$, $d_{4,3}=1$, $d_{3,5}=8$?",
     "opzioni": [
      "$5$",
      "$14$",
@@ -8831,24 +8831,24 @@
    },
    "corretta": 0,
    "it": {
-    "testo": "Un ciclo negativo è un ciclo orientato di lunghezza totale negativa. Il grafo ha gli archi $(2,3)$, $(3,4)$, $(4,2)$ con $d_{23}=4$, $d_{34}=-6$, $d_{42}=1$. È un ciclo negativo?",
+    "testo": "Un ciclo negativo è un ciclo orientato di lunghezza totale negativa. Il grafo ha gli archi $(2,3)$, $(3,4)$, $(4,2)$ con $d_{2,3}=4$, $d_{3,4}=-6$, $d_{4,2}=1$. È un ciclo negativo?",
     "opzioni": [
      "Sì: $4-6+1=-1<0$",
      "No: contiene due archi positivi",
      "Sì, perché contiene un arco negativo",
      "No: un ciclo non può avere lunghezza negativa"
     ],
-    "spiegazione": "Conta la somma: $4-6+1=-1$, quindi il ciclo è negativo. Un arco negativo da solo non basta (con $d_{42}=3$ la somma sarebbe $1$), e il numero di archi positivi non conta."
+    "spiegazione": "Conta la somma: $4-6+1=-1$, quindi il ciclo è negativo. Un arco negativo da solo non basta (con $d_{4,2}=3$ la somma sarebbe $1$), e il numero di archi positivi non conta."
    },
    "en": {
-    "testo": "A negative cycle is a directed cycle of negative total length. The graph has the arcs $(2,3)$, $(3,4)$, $(4,2)$ with $d_{23}=4$, $d_{34}=-6$, $d_{42}=1$. Is it a negative cycle?",
+    "testo": "A negative cycle is a directed cycle of negative total length. The graph has the arcs $(2,3)$, $(3,4)$, $(4,2)$ with $d_{2,3}=4$, $d_{3,4}=-6$, $d_{4,2}=1$. Is it a negative cycle?",
     "opzioni": [
      "Yes: $4-6+1=-1<0$",
      "No: it contains two positive arcs",
      "Yes, because it contains a negative arc",
      "No: a cycle cannot have negative length"
     ],
-    "spiegazione": "The sum counts: $4-6+1=-1$, so the cycle is negative. A negative arc alone is not enough (with $d_{42}=3$ the sum would be $1$), and the number of positive arcs does not matter."
+    "spiegazione": "The sum counts: $4-6+1=-1$, so the cycle is negative. A negative arc alone is not enough (with $d_{4,2}=3$ the sum would be $1$), and the number of positive arcs does not matter."
    }
   },
   {
@@ -8951,24 +8951,24 @@
    },
    "corretta": 2,
    "it": {
-    "testo": "Il grafo orientato ha i cicli $2,4,3,2$ con lunghezze $d_{24}=3$, $d_{43}=1$, $d_{32}=3$ e $3,5,4,3$ con $d_{35}=8$, $d_{54}=2$, $d_{43}=1$. Quale valore di $d_{54}$, al posto di $2$, rende negativo un ciclo?",
+    "testo": "Il grafo orientato ha i cicli $2,4,3,2$ con lunghezze $d_{2,4}=3$, $d_{4,3}=1$, $d_{3,2}=3$ e $3,5,4,3$ con $d_{3,5}=8$, $d_{5,4}=2$, $d_{4,3}=1$. Quale valore di $d_{5,4}$, al posto di $2$, rende negativo un ciclo?",
     "opzioni": [
      "$-3$",
      "$-8$",
      "$-10$",
      "$0$"
     ],
-    "spiegazione": "Il ciclo $3,5,4,3$ ha lunghezza $8+d_{54}+1$, negativa se $d_{54}<-9$: con $-10$ vale $-1$. Con $-3$ vale $6$, con $-8$ vale $1$; il ciclo $2,4,3,2$ non usa $d_{54}$."
+    "spiegazione": "Il ciclo $3,5,4,3$ ha lunghezza $8+d_{5,4}+1$, negativa se $d_{5,4}<-9$: con $-10$ vale $-1$. Con $-3$ vale $6$, con $-8$ vale $1$; il ciclo $2,4,3,2$ non usa $d_{5,4}$."
    },
    "en": {
-    "testo": "The directed graph has the cycles $2,4,3,2$ with lengths $d_{24}=3$, $d_{43}=1$, $d_{32}=3$ and $3,5,4,3$ with $d_{35}=8$, $d_{54}=2$, $d_{43}=1$. Which value of $d_{54}$, instead of $2$, makes a cycle negative?",
+    "testo": "The directed graph has the cycles $2,4,3,2$ with lengths $d_{2,4}=3$, $d_{4,3}=1$, $d_{3,2}=3$ and $3,5,4,3$ with $d_{3,5}=8$, $d_{5,4}=2$, $d_{4,3}=1$. Which value of $d_{5,4}$, instead of $2$, makes a cycle negative?",
     "opzioni": [
      "$-3$",
      "$-8$",
      "$-10$",
      "$0$"
     ],
-    "spiegazione": "The cycle $3,5,4,3$ has length $8+d_{54}+1$, negative if $d_{54}<-9$: with $-10$ it is $-1$. With $-3$ it is $6$, with $-8$ it is $1$; the cycle $2,4,3,2$ does not use $d_{54}$."
+    "spiegazione": "The cycle $3,5,4,3$ has length $8+d_{5,4}+1$, negative if $d_{5,4}<-9$: with $-10$ it is $-1$. With $-3$ it is $6$, with $-8$ it is $1$; the cycle $2,4,3,2$ does not use $d_{5,4}$."
    }
   },
   {
@@ -8981,24 +8981,24 @@
    },
    "corretta": 0,
    "it": {
-    "testo": "Con le lunghezze $d_{12}=4$, $d_{13}=1$, $d_{32}=2$, $d_{24}=3$ e le etichette $d=(0,3,1,6)$ (per i nodi $1,\\dots,4$), si usano i potenziali $\\pi_i=-d(i)$ e i costi ridotti $\\bar{c}_{ij}=d_{ij}-\\pi_i+\\pi_j$. Quanto vale $\\bar{c}_{12}$, e che cosa indica?",
+    "testo": "Con le lunghezze $d_{1,2}=4$, $d_{1,3}=1$, $d_{3,2}=2$, $d_{2,4}=3$ e le etichette $d=(0,3,1,6)$ (per i nodi $1,\\dots,4$), si usano i potenziali $\\pi_i=-d(i)$ e i costi ridotti $\\bar{c}_{ij}=d_{ij}-\\pi_i+\\pi_j$. Quanto vale $\\bar{c}_{1,2}$, e che cosa indica?",
     "opzioni": [
      "$1$: l'arco $(1,2)$ non è stretto e non sta in alcun cammino minimo",
      "$0$: l'arco è stretto",
      "$-1$: le etichette violano le condizioni",
      "$7$: è la lunghezza del cammino $1,2$ più $d(2)$"
     ],
-    "spiegazione": "$\\bar{c}_{12}=d_{12}+d(1)-d(2)=4+0-3=1>0$: l'arco non è stretto, e un cammino che lo usa è più lungo del minimo (si arriva a $2$ con $3$ lungo $1,3,2$)."
+    "spiegazione": "$\\bar{c}_{1,2}=d_{1,2}+d(1)-d(2)=4+0-3=1>0$: l'arco non è stretto, e un cammino che lo usa è più lungo del minimo (si arriva a $2$ con $3$ lungo $1,3,2$)."
    },
    "en": {
-    "testo": "With lengths $d_{12}=4$, $d_{13}=1$, $d_{32}=2$, $d_{24}=3$ and labels $d=(0,3,1,6)$ (for nodes $1,\\dots,4$), the potentials $\\pi_i=-d(i)$ and the reduced costs $\\bar{c}_{ij}=d_{ij}-\\pi_i+\\pi_j$ are used. What is $\\bar{c}_{12}$, and what does it indicate?",
+    "testo": "With lengths $d_{1,2}=4$, $d_{1,3}=1$, $d_{3,2}=2$, $d_{2,4}=3$ and labels $d=(0,3,1,6)$ (for nodes $1,\\dots,4$), the potentials $\\pi_i=-d(i)$ and the reduced costs $\\bar{c}_{ij}=d_{ij}-\\pi_i+\\pi_j$ are used. What is $\\bar{c}_{1,2}$, and what does it indicate?",
     "opzioni": [
      "$1$: the arc $(1,2)$ is not tight and lies on no shortest path",
      "$0$: the arc is tight",
      "$-1$: the labels violate the conditions",
      "$7$: it is the length of the path $1,2$ plus $d(2)$"
     ],
-    "spiegazione": "$\\bar{c}_{12}=d_{12}+d(1)-d(2)=4+0-3=1>0$: the arc is not tight, and a path using it is longer than the minimum ($2$ is reached with $3$ along $1,3,2$)."
+    "spiegazione": "$\\bar{c}_{1,2}=d_{1,2}+d(1)-d(2)=4+0-3=1>0$: the arc is not tight, and a path using it is longer than the minimum ($2$ is reached with $3$ along $1,3,2$)."
    }
   },
   {
@@ -9251,24 +9251,24 @@
    },
    "corretta": 1,
    "it": {
-    "testo": "Nell'albero dei cammini minimi da $s=1$ di un grafo con $5$ nodi, l'arco $(1,3)$ porta ai nodi $3$, $2$ e $4$ (i loro cammini nell'albero passano per $3$). Nella soluzione ottima del modello $\\mathrm{SP}(s)$ ($b_1=4$, $b_i=-1$ altrove), quanto vale $x_{13}$?",
+    "testo": "Nell'albero dei cammini minimi da $s=1$ di un grafo con $5$ nodi, l'arco $(1,3)$ porta ai nodi $3$, $2$ e $4$ (i loro cammini nell'albero passano per $3$). Nella soluzione ottima del modello $\\mathrm{SP}(s)$ ($b_1=4$, $b_i=-1$ altrove), quanto vale $x_{1,3}$?",
     "opzioni": [
      "$1$",
      "$3$",
      "$4$",
      "$\\tilde{d}(3)$"
     ],
-    "spiegazione": "Sull'arco $(i,j)$ dell'albero passa un'unità per ogni nodo di $T_j$, l'insieme dei nodi il cui cammino passa per $j$: qui $T_3=\\{3,2,4\\}$, quindi $x_{13}=3$. $1$ è il valore nel modello $\\mathrm{SP}(s,t)$."
+    "spiegazione": "Sull'arco $(i,j)$ dell'albero passa un'unità per ogni nodo di $T_j$, l'insieme dei nodi il cui cammino passa per $j$: qui $T_3=\\{3,2,4\\}$, quindi $x_{1,3}=3$. $1$ è il valore nel modello $\\mathrm{SP}(s,t)$."
    },
    "en": {
-    "testo": "In the shortest path tree from $s=1$ of a graph with $5$ nodes, the arc $(1,3)$ leads to nodes $3$, $2$ and $4$ (their tree paths pass through $3$). In the optimal solution of the model $\\mathrm{SP}(s)$ ($b_1=4$, $b_i=-1$ elsewhere), what is $x_{13}$?",
+    "testo": "In the shortest path tree from $s=1$ of a graph with $5$ nodes, the arc $(1,3)$ leads to nodes $3$, $2$ and $4$ (their tree paths pass through $3$). In the optimal solution of the model $\\mathrm{SP}(s)$ ($b_1=4$, $b_i=-1$ elsewhere), what is $x_{1,3}$?",
     "opzioni": [
      "$1$",
      "$3$",
      "$4$",
      "$\\tilde{d}(3)$"
     ],
-    "spiegazione": "On a tree arc $(i,j)$ one unit passes for every node of $T_j$, the set of nodes whose path passes through $j$: here $T_3=\\{3,2,4\\}$, so $x_{13}=3$. $1$ is the value in the model $\\mathrm{SP}(s,t)$."
+    "spiegazione": "On a tree arc $(i,j)$ one unit passes for every node of $T_j$, the set of nodes whose path passes through $j$: here $T_3=\\{3,2,4\\}$, so $x_{1,3}=3$. $1$ is the value in the model $\\mathrm{SP}(s,t)$."
    }
   },
   {
@@ -9371,7 +9371,7 @@
    },
    "corretta": 1,
    "it": {
-    "testo": "Il grafo aciclico con nodi in ordine topologico $1,2,3,4$ ha gli archi con lunghezze $d_{12}=2$, $d_{13}=5$, $d_{23}=-4$, $d_{24}=6$, $d_{34}=1$. Quanto vale la distanza $\\tilde{d}(4)$ da $s=1$?",
+    "testo": "Il grafo aciclico con nodi in ordine topologico $1,2,3,4$ ha gli archi con lunghezze $d_{1,2}=2$, $d_{1,3}=5$, $d_{2,3}=-4$, $d_{2,4}=6$, $d_{3,4}=1$. Quanto vale la distanza $\\tilde{d}(4)$ da $s=1$?",
     "opzioni": [
      "$6$",
      "$-1$",
@@ -9381,7 +9381,7 @@
     "spiegazione": "In ordine topologico: $d(2)=2$, $d(3)=\\min\\{5,2-4\\}=-2$, $d(4)=\\min\\{2+6,-2+1\\}=-1$. $6$ ignora l'arco negativo (passa per $1,3,4$), $8$ usa $1,2,4$."
    },
    "en": {
-    "testo": "The acyclic graph with nodes in topological order $1,2,3,4$ has the arcs with lengths $d_{12}=2$, $d_{13}=5$, $d_{23}=-4$, $d_{24}=6$, $d_{34}=1$. What is the distance $\\tilde{d}(4)$ from $s=1$?",
+    "testo": "The acyclic graph with nodes in topological order $1,2,3,4$ has the arcs with lengths $d_{1,2}=2$, $d_{1,3}=5$, $d_{2,3}=-4$, $d_{2,4}=6$, $d_{3,4}=1$. What is the distance $\\tilde{d}(4)$ from $s=1$?",
     "opzioni": [
      "$6$",
      "$-1$",
@@ -9401,7 +9401,7 @@
    },
    "corretta": 3,
    "it": {
-    "testo": "Bellman–Ford calcola, nella passata $k$, $d^k(j)=\\min\\{d^{k-1}(j),\\ \\min_{(i,j)}\\{d^{k-1}(i)+d_{ij}\\}\\}$. Con $d^2(2)=5$, $d^2(5)=10$, $d^2(4)=10$ e gli archi entranti in $4$ $(2,4)$ con $d_{24}=3$ e $(5,4)$ con $d_{54}=-3$, quanto vale $d^3(4)$?",
+    "testo": "Bellman–Ford calcola, nella passata $k$, $d^k(j)=\\min\\{d^{k-1}(j),\\ \\min_{(i,j)}\\{d^{k-1}(i)+d_{ij}\\}\\}$. Con $d^2(2)=5$, $d^2(5)=10$, $d^2(4)=10$ e gli archi entranti in $4$ $(2,4)$ con $d_{2,4}=3$ e $(5,4)$ con $d_{5,4}=-3$, quanto vale $d^3(4)$?",
     "opzioni": [
      "$10$",
      "$8$",
@@ -9411,7 +9411,7 @@
     "spiegazione": "$d^3(4)=\\min\\{10,\\ 5+3,\\ 10-3\\}=\\min\\{10,8,7\\}=7$, con predecessore $5$. $8$ dimentica l'arco $(5,4)$; $2=d^2(2)-3$ attacca la lunghezza di $(5,4)$ al nodo sbagliato."
    },
    "en": {
-    "testo": "Bellman–Ford computes, in pass $k$, $d^k(j)=\\min\\{d^{k-1}(j),\\ \\min_{(i,j)}\\{d^{k-1}(i)+d_{ij}\\}\\}$. With $d^2(2)=5$, $d^2(5)=10$, $d^2(4)=10$ and the arcs entering $4$ $(2,4)$ with $d_{24}=3$ and $(5,4)$ with $d_{54}=-3$, what is $d^3(4)$?",
+    "testo": "Bellman–Ford computes, in pass $k$, $d^k(j)=\\min\\{d^{k-1}(j),\\ \\min_{(i,j)}\\{d^{k-1}(i)+d_{ij}\\}\\}$. With $d^2(2)=5$, $d^2(5)=10$, $d^2(4)=10$ and the arcs entering $4$ $(2,4)$ with $d_{2,4}=3$ and $(5,4)$ with $d_{5,4}=-3$, what is $d^3(4)$?",
     "opzioni": [
      "$10$",
      "$8$",
@@ -9521,7 +9521,7 @@
    },
    "corretta": 0,
    "it": {
-    "testo": "Dijkstra da $s=1$ con $d_{12}=7$, $d_{13}=2$, $d_{32}=3$, $d_{24}=3$, $d_{35}=8$, $d_{54}=2$, $d_{46}=5$, $d_{56}=7$, $d_{43}=1$ rende permanente a ogni passo il nodo temporaneo con etichetta minima. In quale ordine i nodi diventano permanenti?",
+    "testo": "Dijkstra da $s=1$ con $d_{1,2}=7$, $d_{1,3}=2$, $d_{3,2}=3$, $d_{2,4}=3$, $d_{3,5}=8$, $d_{5,4}=2$, $d_{4,6}=5$, $d_{5,6}=7$, $d_{4,3}=1$ rende permanente a ogni passo il nodo temporaneo con etichetta minima. In quale ordine i nodi diventano permanenti?",
     "opzioni": [
      "$1,3,2,4,5,6$",
      "$1,3,5,2,4,6$",
@@ -9531,7 +9531,7 @@
     "spiegazione": "Etichette: dopo $1$, $d(2)=7$, $d(3)=2$; dopo $3$, $d(2)=5$, $d(5)=10$; dopo $2$, $d(4)=8$; dopo $4$, $d(6)=13$; poi $5$ ($10$) e $6$ ($13$). Ordine $1,3,2,4,5,6$ con $\\tilde{d}=(0,5,2,8,10,13)$."
    },
    "en": {
-    "testo": "Dijkstra from $s=1$ with $d_{12}=7$, $d_{13}=2$, $d_{32}=3$, $d_{24}=3$, $d_{35}=8$, $d_{54}=2$, $d_{46}=5$, $d_{56}=7$, $d_{43}=1$ makes permanent at every step the temporary node with the smallest label. In which order do the nodes become permanent?",
+    "testo": "Dijkstra from $s=1$ with $d_{1,2}=7$, $d_{1,3}=2$, $d_{3,2}=3$, $d_{2,4}=3$, $d_{3,5}=8$, $d_{5,4}=2$, $d_{4,6}=5$, $d_{5,6}=7$, $d_{4,3}=1$ makes permanent at every step the temporary node with the smallest label. In which order do the nodes become permanent?",
     "opzioni": [
      "$1,3,2,4,5,6$",
      "$1,3,5,2,4,6$",
@@ -9641,7 +9641,7 @@
    },
    "corretta": 0,
    "it": {
-    "testo": "Nel grafo con archi $d_{12}=2$, $d_{13}=3$, $d_{32}=-2$ e $s=1$, Dijkstra rende permanente $2$ con $d(2)=2$, poi $3$ con $d(3)=3$, e ignora l'arco $(3,2)$ perché $2$ è già permanente. Qual è la vera distanza $\\tilde{d}(2)$?",
+    "testo": "Nel grafo con archi $d_{1,2}=2$, $d_{1,3}=3$, $d_{3,2}=-2$ e $s=1$, Dijkstra rende permanente $2$ con $d(2)=2$, poi $3$ con $d(3)=3$, e ignora l'arco $(3,2)$ perché $2$ è già permanente. Qual è la vera distanza $\\tilde{d}(2)$?",
     "opzioni": [
      "$1$",
      "$2$",
@@ -9651,7 +9651,7 @@
     "spiegazione": "Il cammino $1,3,2$ è lungo $3-2=1<2$: Dijkstra sbaglia perché ha reso permanente $2$ prima di vedere l'arco negativo. Bellman–Ford, che ammette lunghezze negative, trova $\\tilde{d}(2)=1$."
    },
    "en": {
-    "testo": "In the graph with arcs $d_{12}=2$, $d_{13}=3$, $d_{32}=-2$ and $s=1$, Dijkstra makes $2$ permanent with $d(2)=2$, then $3$ with $d(3)=3$, and ignores the arc $(3,2)$ because $2$ is already permanent. What is the true distance $\\tilde{d}(2)$?",
+    "testo": "In the graph with arcs $d_{1,2}=2$, $d_{1,3}=3$, $d_{3,2}=-2$ and $s=1$, Dijkstra makes $2$ permanent with $d(2)=2$, then $3$ with $d(3)=3$, and ignores the arc $(3,2)$ because $2$ is already permanent. What is the true distance $\\tilde{d}(2)$?",
     "opzioni": [
      "$1$",
      "$2$",
@@ -9973,22 +9973,22 @@
    "it": {
     "testo": "Nel modello $\\mathrm{MCF}$ di una rete, il nodo $2$ ha l'arco entrante $(1,2)$, l'arco uscente $(2,4)$ e l'arco entrante $(3,2)$, e bilancio $b_2=2$. Qual è il suo vincolo di conservazione?",
     "opzioni": [
-     "$x_{12}+x_{24}+x_{32}=2$",
-     "$-x_{12}+x_{24}-x_{32}=2$",
-     "$x_{12}-x_{24}+x_{32}=2$",
-     "$x_{24}=2$"
+     "$x_{1,2}+x_{2,4}+x_{3,2}=2$",
+     "$-x_{1,2}+x_{2,4}-x_{3,2}=2$",
+     "$x_{1,2}-x_{2,4}+x_{3,2}=2$",
+     "$x_{2,4}=2$"
     ],
-    "spiegazione": "Uscente meno entrante: $x_{24}-x_{12}-x_{32}=2$. La terza opzione è entrante meno uscente, cioè il vincolo con i segni invertiti."
+    "spiegazione": "Uscente meno entrante: $x_{2,4}-x_{1,2}-x_{3,2}=2$. La terza opzione è entrante meno uscente, cioè il vincolo con i segni invertiti."
    },
    "en": {
     "testo": "In the $\\mathrm{MCF}$ model of a network, node $2$ has the incoming arc $(1,2)$, the outgoing arc $(2,4)$ and the incoming arc $(3,2)$, and balance $b_2=2$. What is its conservation constraint?",
     "opzioni": [
-     "$x_{12}+x_{24}+x_{32}=2$",
-     "$-x_{12}+x_{24}-x_{32}=2$",
-     "$x_{12}-x_{24}+x_{32}=2$",
-     "$x_{24}=2$"
+     "$x_{1,2}+x_{2,4}+x_{3,2}=2$",
+     "$-x_{1,2}+x_{2,4}-x_{3,2}=2$",
+     "$x_{1,2}-x_{2,4}+x_{3,2}=2$",
+     "$x_{2,4}=2$"
     ],
-    "spiegazione": "Outflow minus inflow: $x_{24}-x_{12}-x_{32}=2$. The third option is inflow minus outflow, that is, the constraint with reversed signs."
+    "spiegazione": "Outflow minus inflow: $x_{2,4}-x_{1,2}-x_{3,2}=2$. The third option is inflow minus outflow, that is, the constraint with reversed signs."
    }
   },
   {
@@ -10031,7 +10031,7 @@
    },
    "corretta": 2,
    "it": {
-    "testo": "Nella rete sostituita che elimina i limiti inferiori si pone $\\vet{b}'=\\vet{b}-\\mat{B}\\vet{l}$ e $u'_{ij}=u_{ij}-l_{ij}$. L'arco $(3,2)$ ha $l_{32}=1$, $u_{32}=2$; tutti gli altri limiti inferiori sono nulli, e $b_3=0$, $b_2=2$. Quanto valgono $b'_3$, $b'_2$, $u'_{32}$?",
+    "testo": "Nella rete sostituita che elimina i limiti inferiori si pone $\\vet{b}'=\\vet{b}-\\mat{B}\\vet{l}$ e $u'_{ij}=u_{ij}-l_{ij}$. L'arco $(3,2)$ ha $l_{3,2}=1$, $u_{3,2}=2$; tutti gli altri limiti inferiori sono nulli, e $b_3=0$, $b_2=2$. Quanto valgono $b'_3$, $b'_2$, $u'_{32}$?",
     "opzioni": [
      "$b'_3=1$, $b'_2=1$, $u'_{32}=2$",
      "$b'_3=0$, $b'_2=2$, $u'_{32}=1$",
@@ -10041,7 +10041,7 @@
     "spiegazione": "L'unità obbligata parte in anticipo: la coda $3$ ha un'unità in meno da inviare ($b'_3=0-1=-1$), la testa $2$ un'unità in meno da ricevere ($b'_2=2+1=3$), e l'arco un'unità in meno di capacità ($u'_{32}=1$)."
    },
    "en": {
-    "testo": "In the substituted network that removes the lower bounds one sets $\\vet{b}'=\\vet{b}-\\mat{B}\\vet{l}$ and $u'_{ij}=u_{ij}-l_{ij}$. The arc $(3,2)$ has $l_{32}=1$, $u_{32}=2$; all other lower bounds are zero, and $b_3=0$, $b_2=2$. What are $b'_3$, $b'_2$, $u'_{32}$?",
+    "testo": "In the substituted network that removes the lower bounds one sets $\\vet{b}'=\\vet{b}-\\mat{B}\\vet{l}$ and $u'_{ij}=u_{ij}-l_{ij}$. The arc $(3,2)$ has $l_{3,2}=1$, $u_{3,2}=2$; all other lower bounds are zero, and $b_3=0$, $b_2=2$. What are $b'_3$, $b'_2$, $u'_{32}$?",
     "opzioni": [
      "$b'_3=1$, $b'_2=1$, $u'_{32}=2$",
      "$b'_3=0$, $b'_2=2$, $u'_{32}=1$",
@@ -10091,24 +10091,24 @@
    },
    "corretta": 0,
    "it": {
-    "testo": "Si eliminano i limiti inferiori di una rete con la rete sostituita. L'unico limite positivo è $l_{32}=1$, con costo $c_{32}=2$, e il valore ottimo della rete sostituita è $58$. Qual è il valore ottimo della rete originale?",
+    "testo": "Si eliminano i limiti inferiori di una rete con la rete sostituita. L'unico limite positivo è $l_{3,2}=1$, con costo $c_{3,2}=2$, e il valore ottimo della rete sostituita è $58$. Qual è il valore ottimo della rete originale?",
     "opzioni": [
      "$60$",
      "$58$",
      "$56$",
      "$59$"
     ],
-    "spiegazione": "I costi differiscono per la costante $\\vet{c}'\\vet{l}=c_{32}l_{32}=2$, da aggiungere: $58+2=60$. $59$ aggiunge solo $l_{32}$, dimenticando il costo."
+    "spiegazione": "I costi differiscono per la costante $\\vet{c}'\\vet{l}=c_{3,2}l_{3,2}=2$, da aggiungere: $58+2=60$. $59$ aggiunge solo $l_{3,2}$, dimenticando il costo."
    },
    "en": {
-    "testo": "The lower bounds of a network are removed with the substituted network. The only positive bound is $l_{32}=1$, with cost $c_{32}=2$, and the optimal value of the substituted network is $58$. What is the optimal value of the original network?",
+    "testo": "The lower bounds of a network are removed with the substituted network. The only positive bound is $l_{3,2}=1$, with cost $c_{3,2}=2$, and the optimal value of the substituted network is $58$. What is the optimal value of the original network?",
     "opzioni": [
      "$60$",
      "$58$",
      "$56$",
      "$59$"
     ],
-    "spiegazione": "The costs differ by the constant $\\vet{c}'\\vet{l}=c_{32}l_{32}=2$, to be added: $58+2=60$. $59$ adds only $l_{32}$, forgetting the cost."
+    "spiegazione": "The costs differ by the constant $\\vet{c}'\\vet{l}=c_{3,2}l_{3,2}=2$, to be added: $58+2=60$. $59$ adds only $l_{3,2}$, forgetting the cost."
    }
   },
   {
@@ -10391,24 +10391,24 @@
    },
    "corretta": 1,
    "it": {
-    "testo": "Per certificare un flusso ottimo si impone costo ridotto nullo, $\\pi_i-\\pi_j=c_{ij}$, sugli archi liberi, che formano un albero ricoprente, con $\\pi_6=0$. Gli archi $(4,6)$ e $(5,4)$ sono liberi, con $c_{46}=5$, $c_{54}=5$. Quanto valgono $\\pi_4$ e $\\pi_5$?",
+    "testo": "Per certificare un flusso ottimo si impone costo ridotto nullo, $\\pi_i-\\pi_j=c_{ij}$, sugli archi liberi, che formano un albero ricoprente, con $\\pi_6=0$. Gli archi $(4,6)$ e $(5,4)$ sono liberi, con $c_{4,6}=5$, $c_{5,4}=5$. Quanto valgono $\\pi_4$ e $\\pi_5$?",
     "opzioni": [
      "$\\pi_4=-5$, $\\pi_5=-10$",
      "$\\pi_4=5$, $\\pi_5=10$",
      "$\\pi_4=5$, $\\pi_5=5$",
      "$\\pi_4=5$, $\\pi_5=0$"
     ],
-    "spiegazione": "$\\pi_4=\\pi_6+c_{46}=5$ e $\\pi_5=\\pi_4+c_{54}=10$: il potenziale è il costo del cammino dell'albero verso il nodo $6$. La prima opzione inverte il segno di $\\pi_i-\\pi_j=c_{ij}$."
+    "spiegazione": "$\\pi_4=\\pi_6+c_{4,6}=5$ e $\\pi_5=\\pi_4+c_{5,4}=10$: il potenziale è il costo del cammino dell'albero verso il nodo $6$. La prima opzione inverte il segno di $\\pi_i-\\pi_j=c_{ij}$."
    },
    "en": {
-    "testo": "To certify an optimal flow one imposes zero reduced cost, $\\pi_i-\\pi_j=c_{ij}$, on the free arcs, which form a spanning tree, with $\\pi_6=0$. The arcs $(4,6)$ and $(5,4)$ are free, with $c_{46}=5$, $c_{54}=5$. What are $\\pi_4$ and $\\pi_5$?",
+    "testo": "To certify an optimal flow one imposes zero reduced cost, $\\pi_i-\\pi_j=c_{ij}$, on the free arcs, which form a spanning tree, with $\\pi_6=0$. The arcs $(4,6)$ and $(5,4)$ are free, with $c_{4,6}=5$, $c_{5,4}=5$. What are $\\pi_4$ and $\\pi_5$?",
     "opzioni": [
      "$\\pi_4=-5$, $\\pi_5=-10$",
      "$\\pi_4=5$, $\\pi_5=10$",
      "$\\pi_4=5$, $\\pi_5=5$",
      "$\\pi_4=5$, $\\pi_5=0$"
     ],
-    "spiegazione": "$\\pi_4=\\pi_6+c_{46}=5$ and $\\pi_5=\\pi_4+c_{54}=10$: the potential is the cost of the tree path to node $6$. The first option reverses the sign of $\\pi_i-\\pi_j=c_{ij}$."
+    "spiegazione": "$\\pi_4=\\pi_6+c_{4,6}=5$ and $\\pi_5=\\pi_4+c_{5,4}=10$: the potential is the cost of the tree path to node $6$. The first option reverses the sign of $\\pi_i-\\pi_j=c_{ij}$."
    }
   },
   {
@@ -10481,22 +10481,22 @@
    },
    "corretta": 0,
    "it": {
-    "testo": "In un flusso ottimo di costo minimo, l'arco $(3,2)$ ha costo ridotto $\\bar{c}_{32}=c_{32}-\\pi_3+\\pi_2=2>0$ rispetto ai potenziali ottimi. Quanto vale $x_{32}$ in ogni flusso ottimo?",
+    "testo": "In un flusso ottimo di costo minimo, l'arco $(3,2)$ ha costo ridotto $\\bar{c}_{3,2}=c_{3,2}-\\pi_3+\\pi_2=2>0$ rispetto ai potenziali ottimi. Quanto vale $x_{3,2}$ in ogni flusso ottimo?",
     "opzioni": [
      "$0$",
-     "$u_{32}$",
+     "$u_{3,2}$",
      "$2$",
-     "Qualsiasi valore fra $0$ e $u_{32}$"
+     "Qualsiasi valore fra $0$ e $u_{3,2}$"
     ],
     "spiegazione": "Per gli scarti complementari un arco con costo ridotto positivo è vuoto in ogni soluzione ottima: mandarci flusso aumenterebbe il costo. Gli archi con costo ridotto negativo sono invece saturi."
    },
    "en": {
-    "testo": "In an optimal minimum cost flow, the arc $(3,2)$ has reduced cost $\\bar{c}_{32}=c_{32}-\\pi_3+\\pi_2=2>0$ with respect to the optimal potentials. What is $x_{32}$ in every optimal flow?",
+    "testo": "In an optimal minimum cost flow, the arc $(3,2)$ has reduced cost $\\bar{c}_{3,2}=c_{3,2}-\\pi_3+\\pi_2=2>0$ with respect to the optimal potentials. What is $x_{3,2}$ in every optimal flow?",
     "opzioni": [
      "$0$",
-     "$u_{32}$",
+     "$u_{3,2}$",
      "$2$",
-     "Any value between $0$ and $u_{32}$"
+     "Any value between $0$ and $u_{3,2}$"
     ],
     "spiegazione": "By complementary slackness an arc with positive reduced cost is empty in every optimal solution: sending flow on it would increase the cost. Arcs with negative reduced cost are instead saturated."
    }
@@ -10541,7 +10541,7 @@
    },
    "corretta": 0,
    "it": {
-    "testo": "Nel problema del flusso massimo da una sorgente $s$ a un pozzo $t$, con capacità $u_{ij}$ sugli archi, dalla sorgente $s=1$ escono gli archi $(1,2)$ con $x_{12}=3$ e $(1,3)$ con $x_{13}=4$, e non entra alcun arco. Quanto vale il flusso?",
+    "testo": "Nel problema del flusso massimo da una sorgente $s$ a un pozzo $t$, con capacità $u_{ij}$ sugli archi, dalla sorgente $s=1$ escono gli archi $(1,2)$ con $x_{1,2}=3$ e $(1,3)$ con $x_{1,3}=4$, e non entra alcun arco. Quanto vale il flusso?",
     "opzioni": [
      "$7$",
      "$4$",
@@ -10551,7 +10551,7 @@
     "spiegazione": "Il valore è il deflusso netto della sorgente: $3+4-0=7$. Per il lemma del taglio è anche l'afflusso netto di $t$, quindi non serve guardare $t$."
    },
    "en": {
-    "testo": "In the maximum flow problem from a source $s$ to a sink $t$, with capacities $u_{ij}$ on the arcs, the arcs $(1,2)$ with $x_{12}=3$ and $(1,3)$ with $x_{13}=4$ leave the source $s=1$, and no arc enters it. What is the value of the flow?",
+    "testo": "In the maximum flow problem from a source $s$ to a sink $t$, with capacities $u_{ij}$ on the arcs, the arcs $(1,2)$ with $x_{1,2}=3$ and $(1,3)$ with $x_{1,3}=4$ leave the source $s=1$, and no arc enters it. What is the value of the flow?",
     "opzioni": [
      "$7$",
      "$4$",
@@ -10721,7 +10721,7 @@
    },
    "corretta": 3,
    "it": {
-    "testo": "Nel flusso massimo, la rete residua di un flusso $\\vet{x}$ ha l'arco in avanti $(i,j)$ con capacità $u_{ij}-x_{ij}$ se positiva, e l'arco all'indietro $(j,i)$ con capacità $x_{ij}$ se positiva. Un arco $(2,4)$ ha $u_{24}=3$ e $x_{24}=3$. Quali archi residui genera?",
+    "testo": "Nel flusso massimo, la rete residua di un flusso $\\vet{x}$ ha l'arco in avanti $(i,j)$ con capacità $u_{ij}-x_{ij}$ se positiva, e l'arco all'indietro $(j,i)$ con capacità $x_{ij}$ se positiva. Un arco $(2,4)$ ha $u_{2,4}=3$ e $x_{2,4}=3$. Quali archi residui genera?",
     "opzioni": [
      "$(2,4)$ con capacità $3$",
      "$(2,4)$ con capacità $0$ e $(4,2)$ con capacità $3$",
@@ -10731,7 +10731,7 @@
     "spiegazione": "Un arco saturo non può portare altro flusso, quindi non dà l'arco in avanti; dà l'arco all'indietro $(4,2)$, perché si possono togliere fino a $3$ unità. Gli archi di capacità residua nulla non stanno nella rete residua."
    },
    "en": {
-    "testo": "In maximum flow, the residual network of a flow $\\vet{x}$ has the forward arc $(i,j)$ with capacity $u_{ij}-x_{ij}$ if positive, and the backward arc $(j,i)$ with capacity $x_{ij}$ if positive. An arc $(2,4)$ has $u_{24}=3$ and $x_{24}=3$. Which residual arcs does it generate?",
+    "testo": "In maximum flow, the residual network of a flow $\\vet{x}$ has the forward arc $(i,j)$ with capacity $u_{ij}-x_{ij}$ if positive, and the backward arc $(j,i)$ with capacity $x_{ij}$ if positive. An arc $(2,4)$ has $u_{2,4}=3$ and $x_{2,4}=3$. Which residual arcs does it generate?",
     "opzioni": [
      "$(2,4)$ with capacity $3$",
      "$(2,4)$ with capacity $0$ and $(4,2)$ with capacity $3$",
@@ -10753,20 +10753,20 @@
    "it": {
     "testo": "Ford–Fulkerson aumenta il flusso lungo un cammino $P$ della rete residua di $\\delta$, la minima capacità residua su $P$. Il cammino $1,3,4,6$ ha capacità residue $4,2,3$, e il suo arco residuo $(3,4)$ è l'arco all'indietro dell'arco $(4,3)$ della rete. Che cosa succede dopo l'aumento?",
     "opzioni": [
-     "$\\delta=2$; $x_{13}$ e $x_{46}$ crescono di $2$ e $x_{43}$ diminuisce di $2$",
+     "$\\delta=2$; $x_{1,3}$ e $x_{4,6}$ crescono di $2$ e $x_{4,3}$ diminuisce di $2$",
      "$\\delta=4$; tutti i flussi del cammino crescono di $4$",
-     "$\\delta=2$; anche $x_{43}$ cresce di $2$",
-     "$\\delta=3$; $x_{43}$ diminuisce di $3$"
+     "$\\delta=2$; anche $x_{4,3}$ cresce di $2$",
+     "$\\delta=3$; $x_{4,3}$ diminuisce di $3$"
     ],
     "spiegazione": "Il collo di bottiglia è $\\min\\{4,2,3\\}=2$. Sugli archi in avanti il flusso cresce, sull'arco all'indietro il flusso dell'arco originale $(4,3)$ diminuisce: è così che Ford–Fulkerson corregge scelte precedenti."
    },
    "en": {
     "testo": "Ford–Fulkerson augments the flow along a path $P$ of the residual network by $\\delta$, the minimum residual capacity on $P$. The path $1,3,4,6$ has residual capacities $4,2,3$, and its residual arc $(3,4)$ is the backward arc of the network arc $(4,3)$. What happens after the augmentation?",
     "opzioni": [
-     "$\\delta=2$; $x_{13}$ and $x_{46}$ grow by $2$ and $x_{43}$ decreases by $2$",
+     "$\\delta=2$; $x_{1,3}$ and $x_{4,6}$ grow by $2$ and $x_{4,3}$ decreases by $2$",
      "$\\delta=4$; all flows of the path grow by $4$",
-     "$\\delta=2$; $x_{43}$ also grows by $2$",
-     "$\\delta=3$; $x_{43}$ decreases by $3$"
+     "$\\delta=2$; $x_{4,3}$ also grows by $2$",
+     "$\\delta=3$; $x_{4,3}$ decreases by $3$"
     ],
     "spiegazione": "The bottleneck is $\\min\\{4,2,3\\}=2$. On forward arcs the flow grows, on the backward arc the flow of the original arc $(4,3)$ decreases: this is how Ford–Fulkerson corrects earlier choices."
    }
@@ -10811,7 +10811,7 @@
    },
    "corretta": 3,
    "it": {
-    "testo": "Ford–Fulkerson si è fermato: nella rete residua del flusso finale da $s=1$ si raggiungono solo i nodi $S=\\{1,2\\}$. Gli archi della rete da $S$ verso gli altri nodi sono $(1,3)$ con $u_{13}=4$ e $(2,4)$ con $u_{24}=3$. Che cosa si conclude?",
+    "testo": "Ford–Fulkerson si è fermato: nella rete residua del flusso finale da $s=1$ si raggiungono solo i nodi $S=\\{1,2\\}$. Gli archi della rete da $S$ verso gli altri nodi sono $(1,3)$ con $u_{1,3}=4$ e $(2,4)$ con $u_{2,4}=3$. Che cosa si conclude?",
     "opzioni": [
      "Il flusso non è ancora massimo",
      "Il flusso massimo vale $4$",
@@ -10821,7 +10821,7 @@
     "spiegazione": "Senza cammini residui da $s$ a $t$ gli archi in avanti del taglio sono saturi e quelli all'indietro vuoti: $v=u(S,N \\setminus S)=4+3=7$, e il taglio è minimo per il teorema flusso massimo–taglio minimo."
    },
    "en": {
-    "testo": "Ford–Fulkerson has stopped: in the residual network of the final flow only the nodes $S=\\{1,2\\}$ are reachable from $s=1$. The network arcs from $S$ to the other nodes are $(1,3)$ with $u_{13}=4$ and $(2,4)$ with $u_{24}=3$. What is concluded?",
+    "testo": "Ford–Fulkerson has stopped: in the residual network of the final flow only the nodes $S=\\{1,2\\}$ are reachable from $s=1$. The network arcs from $S$ to the other nodes are $(1,3)$ with $u_{1,3}=4$ and $(2,4)$ with $u_{2,4}=3$. What is concluded?",
     "opzioni": [
      "The flow is not maximum yet",
      "The maximum flow is $4$",
@@ -11471,7 +11471,7 @@
    },
    "corretta": 2,
    "it": {
-    "testo": "Nel flusso di costo minimo, l'arco $(1,2)$ ha $l_{12}=0$, $u_{12}=4$, costo $c_{12}=2$ e flusso $x_{12}=3$. Quali archi genera nella rete residua $G(\\vet{x})$, con quali capacità residue $r$ e costi $c^x$?",
+    "testo": "Nel flusso di costo minimo, l'arco $(1,2)$ ha $l_{1,2}=0$, $u_{1,2}=4$, costo $c_{1,2}=2$ e flusso $x_{1,2}=3$. Quali archi genera nella rete residua $G(\\vet{x})$, con quali capacità residue $r$ e costi $c^x$?",
     "opzioni": [
      "Solo $(1,2)$, con $r=1$ e $c^x=2$",
      "$(1,2)$ con $r=3$, $c^x=2$ e $(2,1)$ con $r=1$, $c^x=-2$",
@@ -11481,7 +11481,7 @@
     "spiegazione": "In avanti restano $u-x=1$ unità al costo $2$; all'indietro si possono togliere $x-l=3$ unità, risparmiando $2$ ciascuna: costo $-2$. L'ultima opzione dimentica il segno del costo all'indietro."
    },
    "en": {
-    "testo": "In minimum cost flow, the arc $(1,2)$ has $l_{12}=0$, $u_{12}=4$, cost $c_{12}=2$ and flow $x_{12}=3$. Which arcs does it generate in the residual network $G(\\vet{x})$, with which residual capacities $r$ and costs $c^x$?",
+    "testo": "In minimum cost flow, the arc $(1,2)$ has $l_{1,2}=0$, $u_{1,2}=4$, cost $c_{1,2}=2$ and flow $x_{1,2}=3$. Which arcs does it generate in the residual network $G(\\vet{x})$, with which residual capacities $r$ and costs $c^x$?",
     "opzioni": [
      "Only $(1,2)$, with $r=1$ and $c^x=2$",
      "$(1,2)$ with $r=3$, $c^x=2$ and $(2,1)$ with $r=1$, $c^x=-2$",
@@ -11501,24 +11501,24 @@
    },
    "corretta": 0,
    "it": {
-    "testo": "Una circolazione (flusso uscente uguale a entrante in ogni nodo, valori $\\ge 0$) ha $y_{12}=3$, $y_{23}=3$, $y_{31}=2$, $y_{34}=1$, $y_{41}=1$. Come si scompone in cicli orientati?",
+    "testo": "Una circolazione (flusso uscente uguale a entrante in ogni nodo, valori $\\ge 0$) ha $y_{1,2}=3$, $y_{2,3}=3$, $y_{3,1}=2$, $y_{3,4}=1$, $y_{4,1}=1$. Come si scompone in cicli orientati?",
     "opzioni": [
      "$2$ volte il ciclo $1,2,3,1$ più $1$ volta il ciclo $1,2,3,4,1$",
      "$3$ volte il ciclo $1,2,3,1$",
      "$1$ volta il ciclo $1,2,3,1$ più $2$ volte il ciclo $1,2,3,4,1$",
      "Non si scompone: non è una circolazione"
     ],
-    "spiegazione": "Il ciclo $1,2,3,1$ si può prendere $\\min\\{3,3,2\\}=2$ volte; resta $y_{12}=y_{23}=y_{34}=y_{41}=1$, il ciclo $1,2,3,4,1$. La verifica: in $3$ entrano $3$ ed escono $2+1$."
+    "spiegazione": "Il ciclo $1,2,3,1$ si può prendere $\\min\\{3,3,2\\}=2$ volte; resta $y_{1,2}=y_{2,3}=y_{3,4}=y_{4,1}=1$, il ciclo $1,2,3,4,1$. La verifica: in $3$ entrano $3$ ed escono $2+1$."
    },
    "en": {
-    "testo": "A circulation (outflow equal to inflow at every node, values $\\ge 0$) has $y_{12}=3$, $y_{23}=3$, $y_{31}=2$, $y_{34}=1$, $y_{41}=1$. How does it decompose into directed cycles?",
+    "testo": "A circulation (outflow equal to inflow at every node, values $\\ge 0$) has $y_{1,2}=3$, $y_{2,3}=3$, $y_{3,1}=2$, $y_{3,4}=1$, $y_{4,1}=1$. How does it decompose into directed cycles?",
     "opzioni": [
      "$2$ times the cycle $1,2,3,1$ plus $1$ time the cycle $1,2,3,4,1$",
      "$3$ times the cycle $1,2,3,1$",
      "$1$ time the cycle $1,2,3,1$ plus $2$ times the cycle $1,2,3,4,1$",
      "It does not decompose: it is not a circulation"
     ],
-    "spiegazione": "The cycle $1,2,3,1$ can be taken $\\min\\{3,3,2\\}=2$ times; what remains is $y_{12}=y_{23}=y_{34}=y_{41}=1$, the cycle $1,2,3,4,1$. Check: $3$ units enter node $3$ and $2+1$ leave."
+    "spiegazione": "The cycle $1,2,3,1$ can be taken $\\min\\{3,3,2\\}=2$ times; what remains is $y_{1,2}=y_{2,3}=y_{3,4}=y_{4,1}=1$, the cycle $1,2,3,4,1$. Check: $3$ units enter node $3$ and $2+1$ leave."
    }
   },
   {
@@ -12341,7 +12341,7 @@
    },
    "corretta": 2,
    "it": {
-    "testo": "Nel problema di trasporto con origini $i$ (offerte $a_i$), destinazioni $j$ (domande $d_j$) e costi unitari $c_{ij}$, una soluzione ha $x_{14}=10$, $x_{15}=20$, $x_{25}=5$ e costi $c_{14}=1$, $c_{15}=9$, $c_{25}=4$ (le altre celle usate non sono in questione). Quanto costano queste tre celle?",
+    "testo": "Nel problema di trasporto con origini $i$ (offerte $a_i$), destinazioni $j$ (domande $d_j$) e costi unitari $c_{ij}$, una soluzione ha $x_{1,4}=10$, $x_{1,5}=20$, $x_{2,5}=5$ e costi $c_{1,4}=1$, $c_{1,5}=9$, $c_{2,5}=4$ (le altre celle usate non sono in questione). Quanto costano queste tre celle?",
     "opzioni": [
      "$14$",
      "$35$",
@@ -12351,7 +12351,7 @@
     "spiegazione": "Il costo è $\\sum c_{ij}x_{ij}$: $1 \\cdot 10+9 \\cdot 20+4 \\cdot 5=10+180+20=210$. $35$ somma le quantità, $14$ i costi."
    },
    "en": {
-    "testo": "In the transportation problem with origins $i$ (supplies $a_i$), destinations $j$ (demands $d_j$) and unit costs $c_{ij}$, a solution has $x_{14}=10$, $x_{15}=20$, $x_{25}=5$ and costs $c_{14}=1$, $c_{15}=9$, $c_{25}=4$ (the other used cells are not in question). What do these three cells cost?",
+    "testo": "In the transportation problem with origins $i$ (supplies $a_i$), destinations $j$ (demands $d_j$) and unit costs $c_{ij}$, a solution has $x_{1,4}=10$, $x_{1,5}=20$, $x_{2,5}=5$ and costs $c_{1,4}=1$, $c_{1,5}=9$, $c_{2,5}=4$ (the other used cells are not in question). What do these three cells cost?",
     "opzioni": [
      "$14$",
      "$35$",
@@ -12461,7 +12461,7 @@
    },
    "corretta": 2,
    "it": {
-    "testo": "Nel problema di trasporto con origini $i$ (offerte $a_i$), destinazioni $j$ (domande $d_j$) e costi unitari $c_{ij}$, un'istanza con offerta in eccesso è stata bilanciata con la destinazione fittizia $8$ (costo $0$). Nella soluzione ottima $x_{18}=10$ e $x_{28}=x_{38}=0$. Che cosa significa?",
+    "testo": "Nel problema di trasporto con origini $i$ (offerte $a_i$), destinazioni $j$ (domande $d_j$) e costi unitari $c_{ij}$, un'istanza con offerta in eccesso è stata bilanciata con la destinazione fittizia $8$ (costo $0$). Nella soluzione ottima $x_{1,8}=10$ e $x_{2,8}=x_{3,8}=0$. Che cosa significa?",
     "opzioni": [
      "La destinazione $8$ riceve $10$ unità a costo $10$",
      "Le origini $2$ e $3$ sono inutilizzate",
@@ -12471,7 +12471,7 @@
     "spiegazione": "La quantità inviata alla destinazione fittizia è l'offerta non usata: l'origine $1$ ne tiene $10$, le altre spediscono tutta l'offerta. Il costo di quelle celle è $0$."
    },
    "en": {
-    "testo": "In the transportation problem with origins $i$ (supplies $a_i$), destinations $j$ (demands $d_j$) and unit costs $c_{ij}$, an instance with excess supply has been balanced with the dummy destination $8$ (cost $0$). In the optimal solution $x_{18}=10$ and $x_{28}=x_{38}=0$. What does it mean?",
+    "testo": "In the transportation problem with origins $i$ (supplies $a_i$), destinations $j$ (demands $d_j$) and unit costs $c_{ij}$, an instance with excess supply has been balanced with the dummy destination $8$ (cost $0$). In the optimal solution $x_{1,8}=10$ and $x_{2,8}=x_{3,8}=0$. What does it mean?",
     "opzioni": [
      "Destination $8$ receives $10$ units at cost $10$",
      "Origins $2$ and $3$ are unused",
@@ -12581,24 +12581,24 @@
    },
    "corretta": 3,
    "it": {
-    "testo": "In una rete di trasbordo senza capacità la distanza dal nodo di offerta $1$ al nodo di domanda $6$ è $\\tilde{d}(1,6)=13$, lungo il cammino $1,3,2,4,6$. Nella soluzione dell'istanza di trasporto equivalente $y_{16}=2$. Che flusso corrisponde?",
+    "testo": "In una rete di trasbordo senza capacità la distanza dal nodo di offerta $1$ al nodo di domanda $6$ è $\\tilde{d}(1,6)=13$, lungo il cammino $1,3,2,4,6$. Nella soluzione dell'istanza di trasporto equivalente $y_{1,6}=2$. Che flusso corrisponde?",
     "opzioni": [
      "$2$ unità su ogni arco uscente da $1$",
      "$13$ unità sull'arco $(1,6)$",
      "$1$ unità per ciascuno dei due cammini da $1$ a $6$",
      "$2$ unità lungo il cammino $1,3,2,4,6$, di costo $2 \\cdot 13=26$"
     ],
-    "spiegazione": "Le $y_{16}$ unità si mandano lungo un cammino minimo da $1$ a $6$: ogni arco del cammino porta $2$ unità in più, e il costo è $y_{16}\\tilde{d}(1,6)$. L'arco $(1,6)$ potrebbe non esistere."
+    "spiegazione": "Le $y_{1,6}$ unità si mandano lungo un cammino minimo da $1$ a $6$: ogni arco del cammino porta $2$ unità in più, e il costo è $y_{1,6}\\tilde{d}(1,6)$. L'arco $(1,6)$ potrebbe non esistere."
    },
    "en": {
-    "testo": "In a transshipment network without capacities the distance from supply node $1$ to demand node $6$ is $\\tilde{d}(1,6)=13$, along the path $1,3,2,4,6$. In the solution of the equivalent transportation instance $y_{16}=2$. Which flow corresponds?",
+    "testo": "In a transshipment network without capacities the distance from supply node $1$ to demand node $6$ is $\\tilde{d}(1,6)=13$, along the path $1,3,2,4,6$. In the solution of the equivalent transportation instance $y_{1,6}=2$. Which flow corresponds?",
     "opzioni": [
      "$2$ units on every arc leaving $1$",
      "$13$ units on the arc $(1,6)$",
      "$1$ unit on each of two paths from $1$ to $6$",
      "$2$ units along the path $1,3,2,4,6$, of cost $2 \\cdot 13=26$"
     ],
-    "spiegazione": "The $y_{16}$ units are sent along a shortest path from $1$ to $6$: every arc of the path carries $2$ more units, and the cost is $y_{16}\\tilde{d}(1,6)$. The arc $(1,6)$ might not exist."
+    "spiegazione": "The $y_{1,6}$ units are sent along a shortest path from $1$ to $6$: every arc of the path carries $2$ more units, and the cost is $y_{1,6}\\tilde{d}(1,6)$. The arc $(1,6)$ might not exist."
    }
   },
   {
@@ -12793,20 +12793,20 @@
    "it": {
     "testo": "Nel problema di trasporto con origini $i$ (offerte $a_i$), destinazioni $j$ (domande $d_j$) e costi unitari $c_{ij}$, con $a=(20,15)$ e $d=(10,10,15)$, quale soluzione dà la regola dell'angolo nord-ovest (celle $(i,j)$ con $i \\in \\{1,2\\}$, $j \\in \\{3,4,5\\}$)?",
     "opzioni": [
-     "$x_{13}=10$, $x_{14}=10$, $x_{25}=15$",
-     "$x_{13}=20$, $x_{24}=10$, $x_{25}=5$",
-     "$x_{13}=10$, $x_{15}=10$, $x_{24}=10$, $x_{25}=5$",
-     "$x_{13}=10$, $x_{14}=10$, $x_{24}=0$, $x_{25}=15$"
+     "$x_{1,3}=10$, $x_{1,4}=10$, $x_{2,5}=15$",
+     "$x_{1,3}=20$, $x_{2,4}=10$, $x_{2,5}=5$",
+     "$x_{1,3}=10$, $x_{1,5}=10$, $x_{2,4}=10$, $x_{2,5}=5$",
+     "$x_{1,3}=10$, $x_{1,4}=10$, $x_{2,4}=0$, $x_{2,5}=15$"
     ],
     "spiegazione": "$(1,3)=10$ barra la colonna $3$; $(1,4)=10$ esaurisce insieme la riga $1$ e la colonna $4$: si barra solo la riga, e $(2,4)$ riceve $0$; infine $(2,5)=15$. Sono $m+n-1=4$ celle, una nulla: soluzione degenere."
    },
    "en": {
     "testo": "In the transportation problem with origins $i$ (supplies $a_i$), destinations $j$ (demands $d_j$) and unit costs $c_{ij}$, with $a=(20,15)$ and $d=(10,10,15)$, which solution does the northwest corner rule give (cells $(i,j)$ with $i \\in \\{1,2\\}$, $j \\in \\{3,4,5\\}$)?",
     "opzioni": [
-     "$x_{13}=10$, $x_{14}=10$, $x_{25}=15$",
-     "$x_{13}=20$, $x_{24}=10$, $x_{25}=5$",
-     "$x_{13}=10$, $x_{15}=10$, $x_{24}=10$, $x_{25}=5$",
-     "$x_{13}=10$, $x_{14}=10$, $x_{24}=0$, $x_{25}=15$"
+     "$x_{1,3}=10$, $x_{1,4}=10$, $x_{2,5}=15$",
+     "$x_{1,3}=20$, $x_{2,4}=10$, $x_{2,5}=5$",
+     "$x_{1,3}=10$, $x_{1,5}=10$, $x_{2,4}=10$, $x_{2,5}=5$",
+     "$x_{1,3}=10$, $x_{1,4}=10$, $x_{2,4}=0$, $x_{2,5}=15$"
     ],
     "spiegazione": "$(1,3)=10$ crosses out column $3$; $(1,4)=10$ exhausts row $1$ and column $4$ together: only the row is crossed out, and $(2,4)$ gets $0$; finally $(2,5)=15$. There are $m+n-1=4$ cells, one zero: a degenerate solution."
    }
@@ -12851,7 +12851,7 @@
    },
    "corretta": 2,
    "it": {
-    "testo": "Nel problema di trasporto con origini $i$ (offerte $a_i$), destinazioni $j$ (domande $d_j$) e costi unitari $c_{ij}$, con $a=(20,15)$, $d=(10,10,15)$ e costi $c_{13}=4$, $c_{14}=1$, $c_{15}=3$, $c_{23}=2$, $c_{24}=5$, $c_{25}=6$, qual è la prima cella scelta dalla regola del costo minimo, e quanto riceve?",
+    "testo": "Nel problema di trasporto con origini $i$ (offerte $a_i$), destinazioni $j$ (domande $d_j$) e costi unitari $c_{ij}$, con $a=(20,15)$, $d=(10,10,15)$ e costi $c_{1,3}=4$, $c_{1,4}=1$, $c_{1,5}=3$, $c_{2,3}=2$, $c_{2,4}=5$, $c_{2,5}=6$, qual è la prima cella scelta dalla regola del costo minimo, e quanto riceve?",
     "opzioni": [
      "$(2,3)$, $10$ unità",
      "$(1,3)$, $10$ unità",
@@ -12861,7 +12861,7 @@
     "spiegazione": "La cella più economica è $(1,4)$ con costo $1$; riceve $\\min\\{a_1,d_4\\}=\\min\\{20,10\\}=10$ e la colonna $4$ viene barrata. $20$ supera la domanda della colonna."
    },
    "en": {
-    "testo": "In the transportation problem with origins $i$ (supplies $a_i$), destinations $j$ (demands $d_j$) and unit costs $c_{ij}$, with $a=(20,15)$, $d=(10,10,15)$ and costs $c_{13}=4$, $c_{14}=1$, $c_{15}=3$, $c_{23}=2$, $c_{24}=5$, $c_{25}=6$, which is the first cell chosen by the minimum cost rule, and how much does it get?",
+    "testo": "In the transportation problem with origins $i$ (supplies $a_i$), destinations $j$ (demands $d_j$) and unit costs $c_{ij}$, with $a=(20,15)$, $d=(10,10,15)$ and costs $c_{1,3}=4$, $c_{1,4}=1$, $c_{1,5}=3$, $c_{2,3}=2$, $c_{2,4}=5$, $c_{2,5}=6$, which is the first cell chosen by the minimum cost rule, and how much does it get?",
     "opzioni": [
      "$(2,3)$, $10$ units",
      "$(1,3)$, $10$ units",
@@ -12911,24 +12911,24 @@
    },
    "corretta": 1,
    "it": {
-    "testo": "Nel problema di trasporto con origini $i$ (offerte $a_i$), destinazioni $j$ (domande $d_j$) e costi unitari $c_{ij}$, nel metodo dei potenziali le celle di base hanno costo ridotto nullo, $\\pi_i-\\pi_j=c_{ij}$, con $\\pi_7=0$ (ultima destinazione). Le celle di base $(2,7)$ e $(2,5)$ hanno $c_{27}=2$, $c_{25}=4$. Quanto valgono $\\pi_2$ e $\\pi_5$?",
+    "testo": "Nel problema di trasporto con origini $i$ (offerte $a_i$), destinazioni $j$ (domande $d_j$) e costi unitari $c_{ij}$, nel metodo dei potenziali le celle di base hanno costo ridotto nullo, $\\pi_i-\\pi_j=c_{ij}$, con $\\pi_7=0$ (ultima destinazione). Le celle di base $(2,7)$ e $(2,5)$ hanno $c_{2,7}=2$, $c_{2,5}=4$. Quanto valgono $\\pi_2$ e $\\pi_5$?",
     "opzioni": [
      "$\\pi_2=-2$, $\\pi_5=2$",
      "$\\pi_2=2$, $\\pi_5=-2$",
      "$\\pi_2=2$, $\\pi_5=6$",
      "$\\pi_2=2$, $\\pi_5=2$"
     ],
-    "spiegazione": "$\\pi_2=\\pi_7+c_{27}=2$ e $\\pi_5=\\pi_2-c_{25}=-2$. La terza opzione somma invece di sottrarre per una destinazione; la prima inverte tutti i segni."
+    "spiegazione": "$\\pi_2=\\pi_7+c_{2,7}=2$ e $\\pi_5=\\pi_2-c_{2,5}=-2$. La terza opzione somma invece di sottrarre per una destinazione; la prima inverte tutti i segni."
    },
    "en": {
-    "testo": "In the transportation problem with origins $i$ (supplies $a_i$), destinations $j$ (demands $d_j$) and unit costs $c_{ij}$, in the potential method the basic cells have zero reduced cost, $\\pi_i-\\pi_j=c_{ij}$, with $\\pi_7=0$ (last destination). The basic cells $(2,7)$ and $(2,5)$ have $c_{27}=2$, $c_{25}=4$. What are $\\pi_2$ and $\\pi_5$?",
+    "testo": "In the transportation problem with origins $i$ (supplies $a_i$), destinations $j$ (demands $d_j$) and unit costs $c_{ij}$, in the potential method the basic cells have zero reduced cost, $\\pi_i-\\pi_j=c_{ij}$, with $\\pi_7=0$ (last destination). The basic cells $(2,7)$ and $(2,5)$ have $c_{2,7}=2$, $c_{2,5}=4$. What are $\\pi_2$ and $\\pi_5$?",
     "opzioni": [
      "$\\pi_2=-2$, $\\pi_5=2$",
      "$\\pi_2=2$, $\\pi_5=-2$",
      "$\\pi_2=2$, $\\pi_5=6$",
      "$\\pi_2=2$, $\\pi_5=2$"
     ],
-    "spiegazione": "$\\pi_2=\\pi_7+c_{27}=2$ and $\\pi_5=\\pi_2-c_{25}=-2$. The third option adds instead of subtracting for a destination; the first reverses all signs."
+    "spiegazione": "$\\pi_2=\\pi_7+c_{2,7}=2$ and $\\pi_5=\\pi_2-c_{2,5}=-2$. The third option adds instead of subtracting for a destination; the first reverses all signs."
    }
   },
   {
@@ -12971,24 +12971,24 @@
    },
    "corretta": 2,
    "it": {
-    "testo": "Nel problema di trasporto con origini $i$ (offerte $a_i$), destinazioni $j$ (domande $d_j$) e costi unitari $c_{ij}$, con i potenziali $\\pi_3=6$ (origine $3$) e $\\pi_5=-2$ (destinazione $5$) e il costo $c_{35}=1$, quanto vale il costo ridotto $\\bar{c}_{35}=c_{35}-\\pi_3+\\pi_5$, e che cosa indica?",
+    "testo": "Nel problema di trasporto con origini $i$ (offerte $a_i$), destinazioni $j$ (domande $d_j$) e costi unitari $c_{ij}$, con i potenziali $\\pi_3=6$ (origine $3$) e $\\pi_5=-2$ (destinazione $5$) e il costo $c_{3,5}=1$, quanto vale il costo ridotto $\\bar{c}_{3,5}=c_{3,5}-\\pi_3+\\pi_5$, e che cosa indica?",
     "opzioni": [
      "$9$: la cella non conviene",
      "$-5$: la cella conviene",
      "$-7$: la cella è candidata a entrare in base",
      "$0$: la cella è di base"
     ],
-    "spiegazione": "$\\bar{c}_{35}=1-6-2=-7<0$: spostare flusso su $(3,5)$ abbassa il costo di $7$ per unità, quindi la base non è ottima e $(3,5)$ può entrare. $9$ sbaglia il segno di $\\pi_5$."
+    "spiegazione": "$\\bar{c}_{3,5}=1-6-2=-7<0$: spostare flusso su $(3,5)$ abbassa il costo di $7$ per unità, quindi la base non è ottima e $(3,5)$ può entrare. $9$ sbaglia il segno di $\\pi_5$."
    },
    "en": {
-    "testo": "In the transportation problem with origins $i$ (supplies $a_i$), destinations $j$ (demands $d_j$) and unit costs $c_{ij}$, with the potentials $\\pi_3=6$ (origin $3$) and $\\pi_5=-2$ (destination $5$) and the cost $c_{35}=1$, what is the reduced cost $\\bar{c}_{35}=c_{35}-\\pi_3+\\pi_5$, and what does it indicate?",
+    "testo": "In the transportation problem with origins $i$ (supplies $a_i$), destinations $j$ (demands $d_j$) and unit costs $c_{ij}$, with the potentials $\\pi_3=6$ (origin $3$) and $\\pi_5=-2$ (destination $5$) and the cost $c_{3,5}=1$, what is the reduced cost $\\bar{c}_{3,5}=c_{3,5}-\\pi_3+\\pi_5$, and what does it indicate?",
     "opzioni": [
      "$9$: the cell is not convenient",
      "$-5$: the cell is convenient",
      "$-7$: the cell is a candidate to enter the basis",
      "$0$: the cell is basic"
     ],
-    "spiegazione": "$\\bar{c}_{35}=1-6-2=-7<0$: moving flow onto $(3,5)$ lowers the cost by $7$ per unit, so the basis is not optimal and $(3,5)$ may enter. $9$ gets the sign of $\\pi_5$ wrong."
+    "spiegazione": "$\\bar{c}_{3,5}=1-6-2=-7<0$: moving flow onto $(3,5)$ lowers the cost by $7$ per unit, so the basis is not optimal and $(3,5)$ may enter. $9$ gets the sign of $\\pi_5$ wrong."
    }
   },
   {
@@ -13001,24 +13001,24 @@
    },
    "corretta": 0,
    "it": {
-    "testo": "Nel problema di trasporto con origini $i$ (offerte $a_i$), destinazioni $j$ (domande $d_j$) e costi unitari $c_{ij}$, nel metodo dei potenziali entra la cella $(3,5)$, con $\\bar{c}_{35}=-7$. Il suo ciclo è $(3,5)^+,(2,5)^-,(2,7)^+,(3,7)^-$, con $\\bar{x}_{25}=5$ e $\\bar{x}_{37}=30$. La soluzione costa $440$. Quanto vale $\\theta$, e quanto costa la nuova soluzione?",
+    "testo": "Nel problema di trasporto con origini $i$ (offerte $a_i$), destinazioni $j$ (domande $d_j$) e costi unitari $c_{ij}$, nel metodo dei potenziali entra la cella $(3,5)$, con $\\bar{c}_{3,5}=-7$. Il suo ciclo è $(3,5)^+,(2,5)^-,(2,7)^+,(3,7)^-$, con $\\bar{x}_{2,5}=5$ e $\\bar{x}_{3,7}=30$. La soluzione costa $440$. Quanto vale $\\theta$, e quanto costa la nuova soluzione?",
     "opzioni": [
      "$\\theta=5$, costo $405$",
      "$\\theta=30$, costo $230$",
      "$\\theta=5$, costo $475$",
      "$\\theta=10$, costo $370$"
     ],
-    "spiegazione": "$\\theta$ è il minimo sulle celle con segno meno: $\\min\\{5,30\\}=5$, e $(2,5)$ esce. Il costo cambia di $\\theta\\,\\bar{c}_{35}=-35$: $440-35=405$. $475$ sbaglia il segno."
+    "spiegazione": "$\\theta$ è il minimo sulle celle con segno meno: $\\min\\{5,30\\}=5$, e $(2,5)$ esce. Il costo cambia di $\\theta\\,\\bar{c}_{3,5}=-35$: $440-35=405$. $475$ sbaglia il segno."
    },
    "en": {
-    "testo": "In the transportation problem with origins $i$ (supplies $a_i$), destinations $j$ (demands $d_j$) and unit costs $c_{ij}$, in the potential method the cell $(3,5)$ enters, with $\\bar{c}_{35}=-7$. Its cycle is $(3,5)^+,(2,5)^-,(2,7)^+,(3,7)^-$, with $\\bar{x}_{25}=5$ and $\\bar{x}_{37}=30$. The solution costs $440$. What is $\\theta$, and what does the new solution cost?",
+    "testo": "In the transportation problem with origins $i$ (supplies $a_i$), destinations $j$ (demands $d_j$) and unit costs $c_{ij}$, in the potential method the cell $(3,5)$ enters, with $\\bar{c}_{3,5}=-7$. Its cycle is $(3,5)^+,(2,5)^-,(2,7)^+,(3,7)^-$, with $\\bar{x}_{2,5}=5$ and $\\bar{x}_{3,7}=30$. The solution costs $440$. What is $\\theta$, and what does the new solution cost?",
     "opzioni": [
      "$\\theta=5$, cost $405$",
      "$\\theta=30$, cost $230$",
      "$\\theta=5$, cost $475$",
      "$\\theta=10$, cost $370$"
     ],
-    "spiegazione": "$\\theta$ is the minimum over the cells with a minus sign: $\\min\\{5,30\\}=5$, and $(2,5)$ leaves. The cost changes by $\\theta\\,\\bar{c}_{35}=-35$: $440-35=405$. $475$ gets the sign wrong."
+    "spiegazione": "$\\theta$ is the minimum over the cells with a minus sign: $\\min\\{5,30\\}=5$, and $(2,5)$ leaves. The cost changes by $\\theta\\,\\bar{c}_{3,5}=-35$: $440-35=405$. $475$ gets the sign wrong."
    }
   },
   {
@@ -13248,7 +13248,7 @@
      "$9$",
      "$7$"
     ],
-    "spiegazione": "$c_{12}+c_{21}+c_{33}=2+3+3=8$. È anche il minimo: ogni riga usa il suo elemento minimo, e i tre minimi stanno in colonne diverse."
+    "spiegazione": "$c_{1,2}+c_{2,1}+c_{3,3}=2+3+3=8$. È anche il minimo: ogni riga usa il suo elemento minimo, e i tre minimi stanno in colonne diverse."
    },
    "en": {
     "testo": "A $3 \\times 3$ assignment instance has costs with rows $(4,2,5)$, $(3,6,4)$, $(7,5,3)$ (rows = workers, columns = jobs). What does the assignment worker $1 \\to$ job $2$, $2 \\to 1$, $3 \\to 3$ cost?",
@@ -13258,7 +13258,7 @@
      "$9$",
      "$7$"
     ],
-    "spiegazione": "$c_{12}+c_{21}+c_{33}=2+3+3=8$. It is also the minimum: every row uses its smallest entry, and the three minima are in different columns."
+    "spiegazione": "$c_{1,2}+c_{2,1}+c_{3,3}=2+3+3=8$. It is also the minimum: every row uses its smallest entry, and the three minima are in different columns."
    }
   },
   {
@@ -13608,7 +13608,7 @@
      "$10$",
      "$0$"
     ],
-    "spiegazione": "Alla fine resta attiva solo la riga $3$, con offerta $30$, e la colonna $7$, a cui mancano $40-10=30$ unità (le prime $10$ vengono dalla riga $2$): $x_{37}=30$, e si barrano riga e colonna insieme."
+    "spiegazione": "Alla fine resta attiva solo la riga $3$, con offerta $30$, e la colonna $7$, a cui mancano $40-10=30$ unità (le prime $10$ vengono dalla riga $2$): $x_{3,7}=30$, e si barrano riga e colonna insieme."
    },
    "en": {
     "testo": "In the transportation problem with supplies $a=(30,30,30)$ (origins $1,2,3$) and demands $d=(10,25,15,40)$ (destinations $4,5,6,7$), the northwest corner rule fills the cell $(3,7)$ last. With what amount?",
@@ -13618,7 +13618,7 @@
      "$10$",
      "$0$"
     ],
-    "spiegazione": "At the end only row $3$, with supply $30$, and column $7$ are active; column $7$ still needs $40-10=30$ units (the first $10$ come from row $2$): $x_{37}=30$, and row and column are crossed out together."
+    "spiegazione": "At the end only row $3$, with supply $30$, and column $7$ are active; column $7$ still needs $40-10=30$ units (the first $10$ come from row $2$): $x_{3,7}=30$, and row and column are crossed out together."
    }
   },
   {
@@ -14051,24 +14051,24 @@
    },
    "corretta": 3,
    "it": {
-    "testo": "Nel simplesso su reti per il flusso di costo minimo (rete connessa con $n$ nodi, bilanci $b_i$ a somma nulla, capacità $u_{ij}$, costi $c_{ij}$), senza capacità, la struttura iniziale manda le $5$ unità del nodo $1$ lungo $1,3,5,4$ e le $2$ del nodo $2$ lungo $(2,4)$; il nodo $4$ ha $b_4=-3$ e inoltra il resto al nodo $6$. Quanto vale $x_{46}$?",
+    "testo": "Nel simplesso su reti per il flusso di costo minimo (rete connessa con $n$ nodi, bilanci $b_i$ a somma nulla, capacità $u_{ij}$, costi $c_{ij}$), senza capacità, la struttura iniziale manda le $5$ unità del nodo $1$ lungo $1,3,5,4$ e le $2$ del nodo $2$ lungo $(2,4)$; il nodo $4$ ha $b_4=-3$ e inoltra il resto al nodo $6$. Quanto vale $x_{4,6}$?",
     "opzioni": [
      "$7$",
      "$3$",
      "$2$",
      "$4$"
     ],
-    "spiegazione": "In $4$ entrano $5+2=7$ unità, ne restano $3$ (la domanda), quindi $x_{46}=7-3=4$, uguale alla domanda del nodo $6$. $7$ dimentica la domanda di $4$."
+    "spiegazione": "In $4$ entrano $5+2=7$ unità, ne restano $3$ (la domanda), quindi $x_{4,6}=7-3=4$, uguale alla domanda del nodo $6$. $7$ dimentica la domanda di $4$."
    },
    "en": {
-    "testo": "In the network simplex for minimum cost flow (connected network with $n$ nodes, balances $b_i$ summing to zero, capacities $u_{ij}$, costs $c_{ij}$), without capacities, the initial structure sends the $5$ units of node $1$ along $1,3,5,4$ and the $2$ of node $2$ along $(2,4)$; node $4$ has $b_4=-3$ and forwards the rest to node $6$. What is $x_{46}$?",
+    "testo": "In the network simplex for minimum cost flow (connected network with $n$ nodes, balances $b_i$ summing to zero, capacities $u_{ij}$, costs $c_{ij}$), without capacities, the initial structure sends the $5$ units of node $1$ along $1,3,5,4$ and the $2$ of node $2$ along $(2,4)$; node $4$ has $b_4=-3$ and forwards the rest to node $6$. What is $x_{4,6}$?",
     "opzioni": [
      "$7$",
      "$3$",
      "$2$",
      "$4$"
     ],
-    "spiegazione": "$5+2=7$ units enter $4$, $3$ stay (the demand), so $x_{46}=7-3=4$, equal to the demand of node $6$. $7$ forgets the demand of $4$."
+    "spiegazione": "$5+2=7$ units enter $4$, $3$ stay (the demand), so $x_{4,6}=7-3=4$, equal to the demand of node $6$. $7$ forgets the demand of $4$."
    }
   },
   {
@@ -14141,24 +14141,24 @@
    },
    "corretta": 0,
    "it": {
-    "testo": "Nel simplesso su reti per il flusso di costo minimo (rete connessa con $n$ nodi, bilanci $b_i$ a somma nulla, capacità $u_{ij}$, costi $c_{ij}$), con potenziali $\\vet{\\pi}=(12,10,12,5,10,0)$ e costo $c_{56}=3$, l'arco $(5,6)$ è in $U$ (saturo). Quanto vale $\\bar{c}_{56}=c_{56}-\\pi_5+\\pi_6$, ed è un arco entrante ammissibile?",
+    "testo": "Nel simplesso su reti per il flusso di costo minimo (rete connessa con $n$ nodi, bilanci $b_i$ a somma nulla, capacità $u_{ij}$, costi $c_{ij}$), con potenziali $\\vet{\\pi}=(12,10,12,5,10,0)$ e costo $c_{5,6}=3$, l'arco $(5,6)$ è in $U$ (saturo). Quanto vale $\\bar{c}_{5,6}=c_{5,6}-\\pi_5+\\pi_6$, ed è un arco entrante ammissibile?",
     "opzioni": [
      "$-7$: no, un arco di $U$ entra solo con $\\bar{c}>0$",
      "$-7$: sì, perché è negativo",
      "$13$: sì",
      "$7$: sì, perché è positivo"
     ],
-    "spiegazione": "$\\bar{c}_{56}=3-10+0=-7$. Per un arco saturo conviene diminuire il flusso solo se $\\bar{c}>0$; con $\\bar{c}<0$ l'arco è già nella posizione ottima."
+    "spiegazione": "$\\bar{c}_{5,6}=3-10+0=-7$. Per un arco saturo conviene diminuire il flusso solo se $\\bar{c}>0$; con $\\bar{c}<0$ l'arco è già nella posizione ottima."
    },
    "en": {
-    "testo": "In the network simplex for minimum cost flow (connected network with $n$ nodes, balances $b_i$ summing to zero, capacities $u_{ij}$, costs $c_{ij}$), with potentials $\\vet{\\pi}=(12,10,12,5,10,0)$ and cost $c_{56}=3$, the arc $(5,6)$ is in $U$ (saturated). What is $\\bar{c}_{56}=c_{56}-\\pi_5+\\pi_6$, and is it an eligible entering arc?",
+    "testo": "In the network simplex for minimum cost flow (connected network with $n$ nodes, balances $b_i$ summing to zero, capacities $u_{ij}$, costs $c_{ij}$), with potentials $\\vet{\\pi}=(12,10,12,5,10,0)$ and cost $c_{5,6}=3$, the arc $(5,6)$ is in $U$ (saturated). What is $\\bar{c}_{5,6}=c_{5,6}-\\pi_5+\\pi_6$, and is it an eligible entering arc?",
     "opzioni": [
      "$-7$: no, an arc of $U$ enters only with $\\bar{c}>0$",
      "$-7$: yes, since it is negative",
      "$13$: yes",
      "$7$: yes, since it is positive"
     ],
-    "spiegazione": "$\\bar{c}_{56}=3-10+0=-7$. For a saturated arc it pays to decrease the flow only if $\\bar{c}>0$; with $\\bar{c}<0$ the arc is already in its optimal position."
+    "spiegazione": "$\\bar{c}_{5,6}=3-10+0=-7$. For a saturated arc it pays to decrease the flow only if $\\bar{c}>0$; with $\\bar{c}<0$ the arc is already in its optimal position."
    }
   },
   {
@@ -14171,7 +14171,7 @@
    },
    "corretta": 3,
    "it": {
-    "testo": "Nel simplesso su reti per il flusso di costo minimo (rete connessa con $n$ nodi, bilanci $b_i$ a somma nulla, capacità $u_{ij}$, costi $c_{ij}$), entra l'arco $(1,3) \\in U$ con $\\bar{c}_{13}=2>0$, e il suo flusso diminuisce lungo il ciclo. Il passo è $\\theta=0$ perché un arco bloccante dell'albero ha già capacità residua nulla. Che cosa cambia?",
+    "testo": "Nel simplesso su reti per il flusso di costo minimo (rete connessa con $n$ nodi, bilanci $b_i$ a somma nulla, capacità $u_{ij}$, costi $c_{ij}$), entra l'arco $(1,3) \\in U$ con $\\bar{c}_{1,3}=2>0$, e il suo flusso diminuisce lungo il ciclo. Il passo è $\\theta=0$ perché un arco bloccante dell'albero ha già capacità residua nulla. Che cosa cambia?",
     "opzioni": [
      "Il costo scende di $2$",
      "Niente: si sceglie un altro arco entrante",
@@ -14181,7 +14181,7 @@
     "spiegazione": "In un pivot degenere entra un arco ed esce un arco bloccante, ma nessun flusso si sposta: il costo resta $63$. I nuovi potenziali possono rendere il pivot successivo non degenere."
    },
    "en": {
-    "testo": "In the network simplex for minimum cost flow (connected network with $n$ nodes, balances $b_i$ summing to zero, capacities $u_{ij}$, costs $c_{ij}$), the arc $(1,3) \\in U$ with $\\bar{c}_{13}=2>0$ enters, and its flow decreases along the cycle. The step is $\\theta=0$ because a blocking tree arc already has zero residual capacity. What changes?",
+    "testo": "In the network simplex for minimum cost flow (connected network with $n$ nodes, balances $b_i$ summing to zero, capacities $u_{ij}$, costs $c_{ij}$), the arc $(1,3) \\in U$ with $\\bar{c}_{1,3}=2>0$ enters, and its flow decreases along the cycle. The step is $\\theta=0$ because a blocking tree arc already has zero residual capacity. What changes?",
     "opzioni": [
      "The cost drops by $2$",
      "Nothing: another entering arc is chosen",
@@ -16091,7 +16091,7 @@
    },
    "corretta": 0,
    "it": {
-    "testo": "Nel simplesso su reti per il flusso di costo minimo (struttura ad albero $(T,L,U)$: $T$ albero ricoprente, $L$ archi fuori base a flusso $0$, $U$ archi fuori base alla capacità; radice $n$, $\\pi_n=0$; $\\bar{c}_{ij}=c_{ij}-\\pi_i+\\pi_j$), l'arco $(1,3) \\in U$ ha capacità $u_{13}=4$, e il nodo $1$ ha bilancio $b_1=5$. Prima di calcolare i flussi dell'albero, quanto vale il bilancio residuo $\\hat{b}_1=b_1-\\sum_{(1,j) \\in U}u_{1j}+\\sum_{(j,1) \\in U}u_{j1}$, se nessun altro arco di $U$ tocca il nodo $1$?",
+    "testo": "Nel simplesso su reti per il flusso di costo minimo (struttura ad albero $(T,L,U)$: $T$ albero ricoprente, $L$ archi fuori base a flusso $0$, $U$ archi fuori base alla capacità; radice $n$, $\\pi_n=0$; $\\bar{c}_{ij}=c_{ij}-\\pi_i+\\pi_j$), l'arco $(1,3) \\in U$ ha capacità $u_{1,3}=4$, e il nodo $1$ ha bilancio $b_1=5$. Prima di calcolare i flussi dell'albero, quanto vale il bilancio residuo $\\hat{b}_1=b_1-\\sum_{(1,j) \\in U}u_{1j}+\\sum_{(j,1) \\in U}u_{j1}$, se nessun altro arco di $U$ tocca il nodo $1$?",
     "opzioni": [
      "$1$",
      "$9$",
@@ -16101,7 +16101,7 @@
     "spiegazione": "Le $4$ unità sull'arco saturo $(1,3)$ escono già dal nodo $1$: restano $5-4=1$ unità da mandare lungo l'albero. $9$ somma invece di sottrarre."
    },
    "en": {
-    "testo": "In the network simplex for minimum cost flow (tree structure $(T,L,U)$: $T$ spanning tree, $L$ nonbasic arcs at flow $0$, $U$ nonbasic arcs at capacity; root $n$, $\\pi_n=0$; $\\bar{c}_{ij}=c_{ij}-\\pi_i+\\pi_j$), the arc $(1,3) \\in U$ has capacity $u_{13}=4$, and node $1$ has balance $b_1=5$. Before computing the tree flows, what is the residual balance $\\hat{b}_1=b_1-\\sum_{(1,j) \\in U}u_{1j}+\\sum_{(j,1) \\in U}u_{j1}$, if no other arc of $U$ touches node $1$?",
+    "testo": "In the network simplex for minimum cost flow (tree structure $(T,L,U)$: $T$ spanning tree, $L$ nonbasic arcs at flow $0$, $U$ nonbasic arcs at capacity; root $n$, $\\pi_n=0$; $\\bar{c}_{ij}=c_{ij}-\\pi_i+\\pi_j$), the arc $(1,3) \\in U$ has capacity $u_{1,3}=4$, and node $1$ has balance $b_1=5$. Before computing the tree flows, what is the residual balance $\\hat{b}_1=b_1-\\sum_{(1,j) \\in U}u_{1j}+\\sum_{(j,1) \\in U}u_{j1}$, if no other arc of $U$ touches node $1$?",
     "opzioni": [
      "$1$",
      "$9$",
@@ -16121,7 +16121,7 @@
    },
    "corretta": 1,
    "it": {
-    "testo": "Nel simplesso su reti per il flusso di costo minimo (struttura ad albero $(T,L,U)$: $T$ albero ricoprente, $L$ archi fuori base a flusso $0$, $U$ archi fuori base alla capacità; radice $n$, $\\pi_n=0$; $\\bar{c}_{ij}=c_{ij}-\\pi_i+\\pi_j$), l'albero ha gli archi $(4,5)$ con $c_{45}=5$ e $(3,4)$ con $c_{34}=2$, e la radice è $5$. Quanto valgono $\\pi_4$ e $\\pi_3$?",
+    "testo": "Nel simplesso su reti per il flusso di costo minimo (struttura ad albero $(T,L,U)$: $T$ albero ricoprente, $L$ archi fuori base a flusso $0$, $U$ archi fuori base alla capacità; radice $n$, $\\pi_n=0$; $\\bar{c}_{ij}=c_{ij}-\\pi_i+\\pi_j$), l'albero ha gli archi $(4,5)$ con $c_{4,5}=5$ e $(3,4)$ con $c_{3,4}=2$, e la radice è $5$. Quanto valgono $\\pi_4$ e $\\pi_3$?",
     "opzioni": [
      "$\\pi_4=-5$, $\\pi_3=-7$",
      "$\\pi_4=5$, $\\pi_3=7$",
@@ -16131,7 +16131,7 @@
     "spiegazione": "Su un arco dell'albero $\\pi_i-\\pi_j=c_{ij}$: $\\pi_4=\\pi_5+5=5$ e $\\pi_3=\\pi_4+2=7$, il costo del cammino $3,4,5$. $\\pi_3=2$ dimentica di sommare il potenziale di $4$."
    },
    "en": {
-    "testo": "In the network simplex for minimum cost flow (tree structure $(T,L,U)$: $T$ spanning tree, $L$ nonbasic arcs at flow $0$, $U$ nonbasic arcs at capacity; root $n$, $\\pi_n=0$; $\\bar{c}_{ij}=c_{ij}-\\pi_i+\\pi_j$), the tree has the arcs $(4,5)$ with $c_{45}=5$ and $(3,4)$ with $c_{34}=2$, and the root is $5$. What are $\\pi_4$ and $\\pi_3$?",
+    "testo": "In the network simplex for minimum cost flow (tree structure $(T,L,U)$: $T$ spanning tree, $L$ nonbasic arcs at flow $0$, $U$ nonbasic arcs at capacity; root $n$, $\\pi_n=0$; $\\bar{c}_{ij}=c_{ij}-\\pi_i+\\pi_j$), the tree has the arcs $(4,5)$ with $c_{4,5}=5$ and $(3,4)$ with $c_{3,4}=2$, and the root is $5$. What are $\\pi_4$ and $\\pi_3$?",
     "opzioni": [
      "$\\pi_4=-5$, $\\pi_3=-7$",
      "$\\pi_4=5$, $\\pi_3=7$",

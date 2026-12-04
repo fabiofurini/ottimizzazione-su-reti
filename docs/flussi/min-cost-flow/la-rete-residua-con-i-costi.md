@@ -178,7 +178,7 @@ title: "La rete residua con i costi"
         c(W)=-5-3-3=-11, \qquad r(W)=\min\{3,4,1\}=1.
         $$
 
-    - Aumentando di $\theta=1$, $x_{54}$, $x_{35}$ e $x_{43}$ diminuiscono di un'unità. Il nuovo flusso $\vet{x}^1=(1,4,4,1,3,0,3,2,1)$ è ammissibile e costa $80-11=69$: l'unità che girava lungo il ciclo orientato $3,5,4,3$ di $G$ costava $11$ e non consegnava nulla.
+    - Aumentando di $\theta=1$, $x_{5,4}$, $x_{3,5}$ e $x_{4,3}$ diminuiscono di un'unità. Il nuovo flusso $\vet{x}^1=(1,4,4,1,3,0,3,2,1)$ è ammissibile e costa $80-11=69$: l'unità che girava lungo il ciclo orientato $3,5,4,3$ di $G$ costava $11$ e non consegnava nulla.
 
 !!! chiave ""
 

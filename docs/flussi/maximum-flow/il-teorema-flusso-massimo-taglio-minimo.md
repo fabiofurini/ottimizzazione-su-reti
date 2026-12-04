@@ -93,10 +93,10 @@ title: "Il teorema flusso massimo-taglio minimo"
     </tr>
     </table></div>
 
-    è ammissibile, con valore $\tilde{x}_{12}+\tilde{x}_{13}=7$. Per $S=\{1,2\}$ gli archi in avanti $(1,3)$, $(2,4)$ sono saturi e l'arco all'indietro $(3,2)$ è vuoto, quindi
+    è ammissibile, con valore $\tilde{x}_{1,2}+\tilde{x}_{1,3}=7$. Per $S=\{1,2\}$ gli archi in avanti $(1,3)$, $(2,4)$ sono saturi e l'arco all'indietro $(3,2)$ è vuoto, quindi
 
     $$
-    u(S,N \setminus S)=u_{13}+u_{24}=4+3=7=v .
+    u(S,N \setminus S)=u_{1,3}+u_{2,4}=4+3=7=v .
     $$
 
     Per il <span style="color:#1971c2">[Teorema 5.8](#box-12-mf-th-mfmc)</span>, $\tilde{\vet{x}}$ è un flusso massimo, $\tilde{v}=7$, e $(\{1,2\},\{3,4,5,6\})$ è un taglio minimo. In $G(\tilde{\vet{x}})$ i nodi raggiungibili da $1$ sono esattamente $1$ e $2$. Nella figura, $S$ è ombreggiato e gli archi in avanti del taglio sono verdi.
@@ -107,13 +107,13 @@ title: "Il teorema flusso massimo-taglio minimo"
 
     $$
     \begin{aligned}
-    S=\{1,2\}: &\quad x_{13}=4,~ x_{24}=3,~ x_{32}=0,\\
-    S=\{1,2,3\}: &\quad x_{35}=4,~ x_{43}=0,\\
-    S=\{1,2,3,4,5\}: &\quad x_{46}=4,~ x_{56}=3.
+    S=\{1,2\}: &\quad x_{1,3}=4,~ x_{2,4}=3,~ x_{3,2}=0,\\
+    S=\{1,2,3\}: &\quad x_{3,5}=4,~ x_{4,3}=0,\\
+    S=\{1,2,3,4,5\}: &\quad x_{4,6}=4,~ x_{5,6}=3.
     \end{aligned}
     $$
 
-    La conservazione nei nodi $1$ e $4$ dà allora $x_{12}=7-x_{13}=3$ e $x_{54}=x_{43}+x_{46}-x_{24}=1$: $\tilde{\vet{x}}$ è l'unico flusso massimo, mentre il taglio minimo non è unico.
+    La conservazione nei nodi $1$ e $4$ dà allora $x_{1,2}=7-x_{1,3}=3$ e $x_{5,4}=x_{4,3}+x_{4,6}-x_{2,4}=1$: $\tilde{\vet{x}}$ è l'unico flusso massimo, mentre il taglio minimo non è unico.
 
 !!! attenzione "Archi saturi e tagli"
 

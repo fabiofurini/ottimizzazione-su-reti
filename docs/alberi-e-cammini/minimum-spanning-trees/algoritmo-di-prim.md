@@ -149,7 +149,7 @@ title: "Algoritmo di Prim"
     </tr>
     </table></div>
 
-    All'iterazione $1$ l'etichetta di $2$ scende da $4$ a $3$, perché $w_{32}=3<4$; all'iterazione $3$ l'etichetta di $5$ scende da $8$ a $2$. La figura mostra lo stato dopo l'iterazione $2$: il taglio $\delta(\{1,2,3\})$ è attraversato da $\{2,4\}$, $\{3,4\}$, $\{3,5\}$, e il prossimo spigolo è $\{3,4\}$, con $d(4)=5$.
+    All'iterazione $1$ l'etichetta di $2$ scende da $4$ a $3$, perché $w_{3,2}=3<4$; all'iterazione $3$ l'etichetta di $5$ scende da $8$ a $2$. La figura mostra lo stato dopo l'iterazione $2$: il taglio $\delta(\{1,2,3\})$ è attraversato da $\{2,4\}$, $\{3,4\}$, $\{3,5\}$, e il prossimo spigolo è $\{3,4\}$, con $d(4)=5$.
 
     ![Figura 5](../../img/minimum-spanning-trees/fig05.svg){ .fig loading=lazy  }
 
